@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fafafb">
+<meta name="description" content="Alex Be Bright — моушен-дизайнер и нейрокреатор. Анимация продуктов и интерфейсов, AI-персонажи, короткие фильмы и монтаж.">
+<link rel="icon" href="./mark.svg">
+<title>Alex Be Bright — моушен-дизайнер и нейрокреатор</title>
+  <script type="module" crossorigin src="./assets/index-C5F22kTf.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DpxE68mv.css">
+</head>
+<body>
+<svg aria-hidden="true" style="display:none">
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+ <symbol id="grid" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M3 3h7.6v7.6H3zm10.4 0H21v7.6h-7.6zM3 13.4h7.6V21H3zm10.4 0H21V21h-7.6z"/></symbol>
+ <symbol id="chevron" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+ <symbol id="plane" viewBox="0 0 24 24" stroke="none" fill="currentColor"><path d="M21.9 3.8c-.1-.8-.9-.9-1.6-.7L2.6 10.2c-1.3.5-1.4 1.1-.1 1.6l4.6 1.5 10.7-6.6c.5-.3.7 0 .3.4l-8.6 7.7-.3 4.8c.5 0 .7-.2 1-.5l2.3-2.2 4.9 3.5c1 .6 1.6.3 1.9-.9z"/></symbol>
+</svg>
+<main id="home">
+ <header>
+  <a class="brand" href="#home" aria-label="Alex Be Bright — в начало"><img src="./mark.svg" width="59" height="31" alt=""></a>
+  <nav aria-label="Разделы"><a href="#ai">AI-видео</a><a href="#motion">Motion</a>
+  <a class="all" href="#works"><svg><use href="#grid"/></svg>Все работы</a></nav>
+  <a class="contact" href="https://t.me/Meganers" target="_blank" rel="noopener"><svg><use href="#plane"/></svg>Обсудить проект</a>
+ </header>
+ <section id="intro">
+  <div class="title"><h1>Alex Be Bright</h1><p>Моушен-дизайнер и нейрокреатор</p></div>
+  <div class="doors">
+   <a href="#ai" class="door">
+    <span class="pack">
+     <img class="leaf" src="./media/concert.webp" alt="">
+     <img class="leaf" src="./media/winter.webp" alt="">
+     <img class="keyart" src="./media/portrait.webp" alt="">
+     <span class="glyph" aria-hidden="true"><img src="./ai-symbol.webp" alt=""><canvas></canvas></span>
+    </span>
+    <span class="label">AI-видео<svg><use href="#arrow"/></svg></span>
+   </a>
+   <a href="#motion" class="door">
+    <span class="pack">
+     <img class="leaf" src="./media/224333897.webp" alt="">
+     <img class="leaf" src="./media/227456137.webp" alt="">
+     <img class="keyart" src="./media/224477917.webp" alt="">
+     <span class="glyph" aria-hidden="true"><img src="./motion-symbol.webp" alt=""><canvas></canvas></span>
+    </span>
+    <span class="label">Motion<svg><use href="#arrow"/></svg></span>
+   </a>
+  </div>
+  <a href="#works" class="browse">Все работы <svg><use href="#chevron"/></svg></a>
+ </section>
+ <section id="works" tabindex="-1" aria-labelledby="head"></section>
+ <footer><span>Alex Be Bright</span><a href="https://t.me/Meganers" target="_blank" rel="noopener">Обсудить проект ↗</a><a href="#home">Наверх ↑</a></footer>
+</main>
+<section id="screen" hidden role="dialog" aria-modal="true" aria-labelledby="screen-title">
+ <video playsinline controls preload="none"></video>
+ <div class="photo" hidden></div>
+ <div class="hud">
+  <button class="leave" type="button"><svg class="back"><use href="#arrow"/></svg>Назад</button>
+  <div class="now"><strong id="screen-title"></strong><span></span></div>
+  <div class="controls">
+   <button class="prev" type="button" aria-label="Предыдущая работа"><svg class="back"><use href="#arrow"/></svg></button>
+   <button class="next" type="button" aria-label="Следующая работа"><svg><use href="#arrow"/></svg></button>
+  </div>
+ </div>
+ <button class="resume" type="button" hidden>▶ Воспроизвести</button>
+</section>
+</body></html>

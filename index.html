@@ -2,66 +2,884 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#fafafb">
-<meta name="description" content="Alex Be Bright — моушен-дизайнер и нейрокреатор. Анимация продуктов и интерфейсов, AI-персонажи, короткие фильмы и монтаж.">
-<link rel="icon" href="./mark.svg">
-<title>Alex Be Bright — моушен-дизайнер и нейрокреатор</title>
-  <script type="module" crossorigin src="./assets/index-C5F22kTf.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DpxE68mv.css">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0c">
+<script>
+try{if(localStorage.getItem('alex-bebright-theme')==='light')document.documentElement.dataset.theme='light'}catch{}
+</script>
+<title>Alex BeBright — AI-видео, моушен-дизайн и монтаж</title>
+<meta name="description" content="Портфолио Alex BeBright. Режиссура AI-видео, моушен-дизайн и монтаж. Авторский мини-сериал «Грозная бабуля», реклама, заставки и предметная анимация.">
+<link rel="icon" href="./assets/brand-favicon.svg">
+<link rel="preload" as="image" href="./assets/reels-poster.webp" fetchpriority="high">
+<link rel="preload" as="font" crossorigin href="./assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2" type="font/woff2">
+<style>@font-face{font-family:Manrope;src:url(./assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Manrope;src:url(./assets/manrope-cyrillic-wght-normal-DfGDO6bq.woff2) format("woff2");font-weight:200 800;unicode-range:U+0400-04FF,U+2116;font-display:swap}
+:root{color-scheme:dark;--paper:#fafafb;--ash:#aaaab0;--bg:#0b0b0c;--signal:#e8372a;--hair:#ffffff26;--gap:clamp(25px,5.55vw,130px);--mono:'SFMono-Regular',Consolas,monospace;--ease:240ms cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box}html{background:var(--bg);color:var(--paper);scrollbar-color:#49494a #101011}body,h1,h2,h3,p,ol{margin:0;padding:0}body,button,input{font-family:Manrope,Arial,sans-serif}body{font-weight:500;-webkit-font-smoothing:antialiased}a,button{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent;cursor:pointer}button{border:0;background:transparent;padding:0;font-size:inherit;font-weight:inherit}a,button,svg{transition:color var(--ease),opacity var(--ease),background-color var(--ease),transform var(--ease),border-color var(--ease)}
+[hidden]{display:none!important}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid white;outline-offset:5px}::selection{background:#b62a21;color:white}.ic,.topic{width:1.3em;height:1.3em;flex:none;stroke:currentColor;stroke-width:1.9;stroke-linejoin:round;stroke-linecap:round;fill:none}.topic{stroke:none;fill:currentColor}.skip{position:absolute;left:10%;top:-100px;z-index:10}.skip:focus{top:12px;background:black;padding:12px}
+.hero{isolation:isolate;min-height:max(620px,86svh);position:relative;display:flex;align-items:center;background:#090909;overflow:hidden;padding:118px var(--gap) 104px}
+.film,.shade{position:absolute;inset:0;overflow:hidden}
+.film video{display:block;position:absolute;top:0;right:0;width:69%;height:100%;object-fit:cover;object-position:50% 44%;filter:saturate(.74) contrast(1.09) brightness(.92)}
+.shade{background:linear-gradient(90deg,#090909 12%,#090909 31%,rgba(9,9,9,.89) 38%,rgba(9,9,9,.54) 48%,rgba(9,9,9,.08) 68%,transparent 86%,#06060629),linear-gradient(180deg,#08080abd 0%,#09090922 26%,transparent 53%,#09090938 69%,#090909f5 100%)}
+.shade:after,.stats .still:after{content:'';inset:0;position:absolute;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='145' height='145'%3E%3Cfilter id='g'%3E%3CfeTurbulence baseFrequency='.89' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23fff' filter='url(%23g)' d='M0 0h145v145H0z'/%3E%3C/svg%3E");opacity:.045}
+header,.transport{display:flex;align-items:center;justify-content:space-between;position:absolute;left:var(--gap);right:var(--gap);z-index:3}
+header{top:clamp(22px,4.1vh,58px)}.wordmark svg{display:block;width:clamp(175px,15vw,252px);height:auto}.rec{transform-box:fill-box;transform-origin:center;animation:record 3s ease-in-out infinite}
+@keyframes record{0%,100%,43%{transform:scale(1)}52%{transform:scale(.75)}62%{transform:scale(1.08)}}
+nav,.filters,.actions,.after,.simple,.contact,.solid,.watch,.back,footer>div{display:flex;align-items:center}
+nav{gap:clamp(20px,3.2vw,60px);font-size:clamp(14px,1.07vw,19px);position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap}
+nav a,.filters a{display:inline-flex;align-items:center;gap:9px;font-weight:650}
+.after a:hover,.simple:hover,footer a:hover{opacity:.75}
+nav .edit,.filters .edit{width:1.14em}.topic path{transform-origin:center;transform-box:fill-box}
+
+.contact,.solid,.watch,.simple,.back{gap:14px;font-size:clamp(14px,1.04vw,18px);font-weight:700;letter-spacing:-.02em;justify-content:center;white-space:nowrap}
+.contact{padding:13px 22px;border:1px solid #ffffff6b;border-radius:50px}
+.contact:hover{color:#101011;background:white}.contact .ic{width:1.1em}.contact:hover .ic,footer>a:hover .ic{transform:translate(2px,-2px)}
+.message{position:relative;z-index:1;pointer-events:none;margin-top:-1.5vh}.message>*{pointer-events:auto}
+h1,h2,h3,.numbers strong,footer>a{letter-spacing:-.045em;font-weight:700;text-wrap:balance}
+h1{font-size:clamp(54px,min(5.6vw,10.4vh),112px);letter-spacing:-.05em;line-height:1.03;font-weight:730;white-space:nowrap;margin-left:-.045em}
+h1 span{font-weight:450;letter-spacing:-.046em;color:#e1dfdf}
+.message p{font-size:clamp(15px,1.07vw,18px);line-height:1.46;color:#cccacd;letter-spacing:-.023em;margin:clamp(23px,3.5vh,46px) 0 clamp(28px,5.1vh,66px)}
+.actions{gap:31px}.solid{padding:18px 26px;background:#fafafb;color:#101010;border-radius:80px;gap:24px}.solid:hover{background:#e2e2e2;transform:translateY(-2px)}.solid:hover svg{transform:translateY(3px)}
+.watch{gap:12px}.watch svg{height:2.6em;width:2.6em;border:1px solid #ffffff6b;border-radius:50%;padding:.72em}.watch:hover svg{transform:scale(1.1);background:white;color:#101010}
+.transport{bottom:clamp(22px,4.6vh,65px);gap:clamp(14px,1.65vw,38px);font:500 13px var(--mono);font-variant-numeric:tabular-nums}
+.transport button,.switch button{width:38px;height:44px;display:grid;place-items:center}.transport .ic{width:22px;height:22px}.transport button:hover{transform:scale(1.12)}.transport .pause{margin-left:-8px}.transport .expand{margin-right:-8px}
+.reel-label,.small,.tags,.eyebrow{text-transform:uppercase;font:500 12px/1.4 var(--mono);letter-spacing:.105em}
+.ruler{height:48px;flex:1;position:relative;--pos:0%}.ruler input{position:absolute;margin:0;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize}.ruler:focus-within{outline:1px solid #fff6}
+.ticks{position:absolute;inset:0;background:linear-gradient(90deg,#fff var(--pos),#ffffff70 var(--pos));mask:repeating-linear-gradient(90deg,#000 0 1px,transparent 1px 7px) left center/100% 8px no-repeat,repeating-linear-gradient(90deg,#000 0 1px,transparent 1px 35px) left center/100% 17px no-repeat}
+.ruler i{position:absolute;top:8px;bottom:8px;left:var(--pos);width:2px;background:var(--signal);pointer-events:none}.ruler i:before{content:'';display:block;width:10px;height:8px;clip-path:polygon(0 0,100% 0,100% 50%,50% 100%,0 50%);background:inherit;transform:translateX(-4px)}
+.counter{color:#bababf;white-space:nowrap}.counter span{color:white}.counter em{font-style:normal;opacity:.6}
+.film:fullscreen,.film.big{position:fixed;inset:0;background:#050505;z-index:12}.film:is(:fullscreen,.big) .shade{background:linear-gradient(transparent 80%,#000b)}.film:is(:fullscreen,.big) video{width:100%;object-fit:contain;filter:none;object-position:center}.film.big~*{visibility:hidden}
+.section,footer{padding:clamp(96px,10vw,190px) var(--gap);max-width:2160px;margin:auto}.section-head{display:flex;align-items:center;justify-content:space-between;gap:22px;margin-bottom:3.4vw}
+h2{font-size:clamp(34px,3.8vw,78px);line-height:1.08}sup{font:500 .25em var(--mono);letter-spacing:0;margin-left:.65em;vertical-align:top;position:relative;top:.5em;color:#acacb0}.filters{gap:4px}.filters a{color:#b9b9bd;border-radius:48px;font-size:15px;padding:12px 17px}.filters a:hover{color:#fff}.filters [aria-current=true]{background:#fafafb;color:#101011!important}
+#grid{display:flex;align-items:start;gap:clamp(24px,3vw,72px)}.col{flex:1;min-width:0}.card{display:block;margin-bottom:clamp(48px,6vw,118px)}.tile{position:relative;overflow:hidden;background:#151516;aspect-ratio:1.66;border-radius:12px;isolation:isolate;content-visibility:auto}
+.col:first-child .card:nth-child(odd) .tile,.col:nth-child(2) .card:nth-child(even) .tile{aspect-ratio:1.16}
+.tile img,.tile video,.frame img,.frame video,.still img,.otherPoster{display:block;width:100%;height:100%;object-fit:cover}.tile img,.tile video,.frame img,.frame video{position:absolute;inset:0;transition:opacity var(--ease),transform .6s ease}
+.tile video,.frame video{opacity:0}.live video{opacity:1}.tile:after,.frame:after{content:'';position:absolute;inset:0;background:linear-gradient(#0005,transparent 24%,transparent 70%,#0007);pointer-events:none}
+.tile .length,.tile .corner,.frame .play{border-radius:50%;display:grid;place-items:center;position:absolute;z-index:1}
+.length{left:21px;bottom:19px;font:13px var(--mono);display:flex!important;gap:6px;text-shadow:0 1px 4px #000}.length svg{width:12px}.corner{right:18px;top:18px;background:#10101288;backdrop-filter:blur(12px);width:42px;height:42px}.corner svg{width:17px}
+.copy{padding:20px 0 0}.copy h3,.after{font-size:clamp(22px,2.13vw,40px);line-height:1.13;letter-spacing:-.04em}.tags{display:flex;gap:10px;align-items:center;margin:0 0 12px;color:#bebec4;font-size:11px;flex-wrap:wrap}.tags span+span:before{content:'/';padding-right:10px;color:#747479}.copy p,.process p,.numbers p,.story p{display:block;margin-top:11px;color:var(--ash);line-height:1.52;font-size:clamp(16px,1.22vw,22px);letter-spacing:-.015em}
+.card:hover .tile :is(img,video){transform:scale(1.045)}.card:hover .tile.static img{transform:scale(1.09);transition:transform 2.4s ease-out}
+.more{display:flex;justify-content:center}.after{border-top:1px solid var(--hair);padding-top:3vw;justify-content:space-between;gap:18px;margin-top:6vw}.after a,.simple,footer>a{display:inline-flex;align-items:center;gap:12px}.after a .ic,footer>a .ic{width:1em;height:1em}.after p{color:var(--ash)}
+#cursor{position:fixed;z-index:7;pointer-events:none;top:0;left:0;width:98px;aspect-ratio:1;border-radius:50%;background:#fafafb;color:#101012;display:grid;place-items:center;font-size:14px;font-weight:750;letter-spacing:-.025em;opacity:0;scale:.76;transition:opacity .2s,scale .2s;translate:-50% -50%}#cursor.show{opacity:1;scale:1}
+.stats{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding-block:0;position:relative;background:#141414;overflow:hidden}.stats .still{align-self:stretch;position:relative;margin-left:calc(-1 * var(--gap))}.still img{position:absolute;inset:0;filter:saturate(.6);mask:linear-gradient(90deg,black 55%,transparent)}.small{color:#bbb}.numbers{padding:6vw 0 6vw 1.5vw}.numbers h2{margin:22px 0;font-size:clamp(32px,4.35vw,82px)}.numbers p{max-width:38ch}
+.views{display:flex;gap:4vw;margin:36px 0 18px}.views span{font-size:14px;color:#bababe}.views strong{font-size:clamp(24px,3.2vw,60px);display:block;color:white;margin-bottom:4px;white-space:nowrap}small{font-size:13px;color:#bbb;display:block}.simple{margin-top:34px;border-bottom:1px solid #888;padding-bottom:6px;font-size:17px}
+.process{display:grid;grid-template-columns:1fr 1fr;gap:5vw}.process p{max-width:37ch;margin-top:20px}.process ol{list-style:none;counter-reset:step}.process li{counter-increment:step;position:relative;padding:26px 0 30px 12%;border-top:1px solid var(--hair)}.process li:before{content:'0' counter(step);position:absolute;left:0;top:32px;font:15px var(--mono);color:#aaa}.process h3,.story h3{font-size:clamp(24px,2vw,45px);letter-spacing:-.035em}.process li p{margin-top:8px;max-width:49ch}
+footer{border-top:1px solid var(--hair);padding-bottom:36px;padding-top:clamp(52px,6vw,104px)}footer>p{color:#bdbdc1;font-size:clamp(15px,1.22vw,20px);letter-spacing:-.02em}footer>a{font-size:clamp(18px,2.48vw,46px);letter-spacing:-.035em;margin:12px 0 clamp(52px,6vw,112px)}footer>a svg{stroke:var(--signal)!important;stroke-width:1.4!important}footer>div{justify-content:space-between;color:#bbb;font-size:14px}
+dialog{position:fixed;inset:0;margin:0;max-width:none;max-height:none;width:100%;height:100%;padding:0;border:0;color:inherit;background:var(--bg);overscroll-behavior:contain}
+dialog::backdrop{background:#090909}body:has(dialog[open]),body:has(.film.big){overflow:hidden}
+dialog[open]{animation:enter .24s ease-out}@keyframes enter{from{opacity:0;transform:translateY(10px)}}
+.casebar,.playerbar{display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:0;z-index:4;padding:18px var(--gap);background:#0b0b0cf0;backdrop-filter:blur(14px);min-height:74px}.back{min-height:44px;gap:9px}.casebar .back:hover .ic{transform:translateX(-4px)}
+.caseIntro,.story,.episodes{padding:4vw var(--gap);margin:auto;max-width:1700px}.caseIntro{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}.caseIntro h2{font-size:clamp(36px,4.7vw,87px);overflow-wrap:anywhere}.caseIntro p{font-size:clamp(17px,1.48vw,28px);color:#ccc;margin-top:24px;max-width:44ch}.caseIntro .tags{margin-bottom:24px}
+.frame{position:relative;display:block;isolation:isolate;border-radius:14px;overflow:hidden;background:#171717;width:100%;aspect-ratio:1.35}.frame .play{background:white;color:#111;width:72px;height:72px;inset:0;margin:auto}.frame .play svg{width:25px;height:25px}.frame:hover .play{scale:1.06}.frame.still-frame img{object-fit:contain}.frame.still-frame:after{background:none}
+.episodes{padding-top:0}.episodes h3{font-size:26px;margin:0 0 18px}.episodegrid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}.episodegrid .tile{aspect-ratio:3/4;border-radius:9px}.episodegrid b{display:block;margin:8px 0 4px;letter-spacing:-.02em}.episodegrid span{color:#bcbcc2;font:12px var(--mono)}.episodegrid a:hover img{transform:scale(1.06)}
+.story{border-top:1px solid var(--hair);display:grid;grid-template-columns:1fr 1fr;gap:3vw 6vw}.story>div{padding-bottom:2vw}.story h3{margin-bottom:12px}.story .material{width:100%;display:block;text-align:left;align-self:start}.material img{width:100%;max-height:560px;object-fit:contain;border-radius:9px;background:#171717}.material span{display:flex;align-items:center;justify-content:space-between;color:#bbb;margin-top:8px}.story .result{grid-column:1/-1;border-top:1px solid var(--hair);padding-top:34px}.story .result p{font-size:clamp(22px,2.25vw,48px);max-width:40ch;color:white}.story small{margin-top:15px}
+#zoom{background:#080809}#zoom img{display:block;width:100%;height:calc(100% - 80px);object-fit:contain}#zoom .back{margin:15px auto}
+#player{background:#030304;overflow:hidden}#movie{position:absolute;inset:0;height:100%;width:100%;object-fit:contain}.playerbar{position:absolute;left:0;right:0;background:linear-gradient(#000b,transparent);backdrop-filter:none;padding:12px clamp(15px,3vw,70px) 25px}.switch{display:flex}.playerbar button{border-radius:90px;background:#101010a8}.playerbar .back{padding:0 16px}.switch button{width:44px;margin-left:5px}.switch button:disabled{opacity:.3}#playing{font-size:14px;text-align:center;text-shadow:0 1px 6px black}#problem,#outro{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px;background:#0b0b0c}#problem a{text-decoration:underline}#outro svg{width:86px;height:86px;animation:burst 1.2s ease both}#outro b{font-size:clamp(28px,4vw,88px);letter-spacing:-.05em;animation:enter .4s .4s both}#outro a{font:18px var(--mono);animation:enter .5s .72s both}
+@keyframes burst{0%{opacity:0;transform:scale(.46)}45%{opacity:1;filter:drop-shadow(0 0 20px #e8372a);transform:scale(1.15)}100%{transform:scale(1)}}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.tile{cursor:none}.episodegrid .tile{cursor:pointer}}
+@media(max-width:1000px){:root{--gap:4.5vw}.wordmark svg{width:162px}nav{gap:18px}nav a{gap:6px}.contact{padding:12px 15px;gap:9px}.hero{min-height:max(600px,96svh)}h1{font-size:7.55vw}.message p{font-size:17px}.wide{display:none}.message p{max-width:37vw}.filters a{padding:10px 13px;font-size:14px}.stats .views{gap:2vw}.caseIntro{gap:4vw}.episodegrid{grid-template-columns:repeat(3,1fr)}.episodegrid .tile{aspect-ratio:1.25}}
+@media(max-width:760px){
+:root{--gap:5.35vw}.hero{min-height:max(628px,100svh);align-items:flex-end;padding-top:max(41svh,280px);padding-bottom:clamp(97px,13svh,144px)}
+header{top:20px;flex-wrap:wrap;gap:19px}.wordmark svg{width:clamp(129px,38vw,172px)}header .contact{font-size:12px;padding:10px 12px;gap:6px}nav{order:3;position:static;transform:none;width:100%;justify-content:space-between;font-size:14px;gap:0;background:transparent}nav a{padding-block:5px;text-shadow:0 1px 8px #000}
+.film video{width:100%;height:69%;object-position:center 45%}.shade{background:linear-gradient(180deg,#090909ee,#08080977 14%,transparent 27%,#09090928 37%,#090909fa 66%,#090909 69%)}
+.message{margin-top:0}.message p{font-size:clamp(16px,3.85vw,20px);max-width:34ch;line-height:1.43;margin:20px 0 26px}
+h1{font-size:min(11.6vw,8.4svh);letter-spacing:-.048em}.actions{gap:21px}.solid{padding:15px 18px;gap:13px}.watch{gap:8px}.transport{bottom:19px;gap:11px;font-size:11px}.transport button{width:30px}.transport .ic{width:19px}.reel-label{display:none}.ruler i{top:11px;bottom:11px}
+.section{padding-block:60px}.section-head{align-items:flex-start;flex-direction:column;gap:18px;margin-bottom:24px}.filters{width:100%;justify-content:space-between;gap:0}.filters a{gap:4px;font-size:clamp(12px,3.25vw,16px);padding:10px 2.25vw}.filters svg{width:1.1em}
+#grid{display:block}.col .card .tile{aspect-ratio:1.35!important}.copy{padding-top:15px}.copy p{margin-top:8px;font-size:15px}.tags{margin-bottom:8px}.more{margin-top:5px}.after{margin-top:40px;padding-top:24px;align-items:flex-start;flex-direction:column;font-size:22px;gap:8px}
+.stats,.process,.caseIntro,.story{grid-template-columns:1fr}.stats{padding-top:0}.stats .still{height:74vw;margin-right:calc(-1 * var(--gap))}.still img{mask:linear-gradient(black 57%,transparent);object-position:center 32%}.numbers{padding:0;margin-top:-8vw;position:relative}.numbers h2{font-size:10vw;margin:14px 0}.views{justify-content:flex-start;gap:9vw!important}.views strong{font-size:8.15vw}small{font-size:12px}
+.process{gap:40px}.process li{padding-block:20px}.process li:before{top:27px}.process li p{font-size:15px}footer{padding-block:48px 26px}footer>a{font-size:7.7vw;gap:6px;margin:16px 0 46px}footer>div{font-size:12px}
+.casebar{padding-block:10px;min-height:60px}.caseIntro{gap:24px;padding:24px var(--gap) 32px}.caseIntro h2{font-size:9vw}.caseIntro p,.caseIntro .tags{margin:12px 0 0}.caseIntro .tags{margin:0 0 12px}.caseIntro .simple{margin-top:18px}.frame{aspect-ratio:1.44}.frame .play{width:54px;height:54px}.story{padding-block:30px;gap:28px}.story .result{padding-top:24px}.episodegrid .tile{aspect-ratio:3/4}.episodegrid b{font-size:14px}.episodegrid{gap:16px 9px}.episodegrid .length{left:10px;bottom:10px}.episodes{padding-bottom:36px}.playerbar{padding:8px 12px 18px}.playerbar .back{padding:0 10px;font-size:13px;gap:5px}.switch button{width:34px}#playing{font-size:11px}.film.big video{height:100%}
+}
+@media(max-width:365px){.filters .topic{display:none}.filters a{font-size:13px}.contact{font-size:11px}.wordmark svg{width:120px}.solid,.watch{font-size:13px}.actions{gap:14px}.solid{padding:14px}.episodegrid{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}#cursor{display:none}}
+#grid .card[data-key="ice"] .tile{aspect-ratio:1.07!important}
+
+
+.wordmark{position:relative;display:block;isolation:isolate}
+.wordmark svg{width:clamp(194px,16.8vw,285px)}
+
+#outro svg{width:min(62vw,540px);height:auto;animation:none}
+#outro a{font:500 clamp(15px,1.5vw,26px) Manrope,Arial,sans-serif;letter-spacing:-.01em;color:#bbb}
+.message p{margin:clamp(18px,2.8vh,36px) 0 0}
+.hero-stats{color:#bcbcc0;display:flex;align-items:baseline;gap:.38em;font-size:clamp(13px,1vw,18px);letter-spacing:-.012em;width:max-content;max-width:100%;margin:15px 0 clamp(28px,4.4vh,58px);white-space:nowrap}
+.hero-stats span{margin-right:.62em}.hero-stats strong{font-weight:670;color:#f5f5f6}
+.hero-stats i{align-self:center;background:#777;height:3px;width:3px;margin:0 .32em;border-radius:50%}
+.hero-stats:hover span{color:white;text-decoration:underline;text-underline-offset:3px}
+.hero{background:#0b0b0c}
+@media(min-width:761px){
+ .hero{min-height:max(620px,86svh);padding:118px var(--gap) 104px}
+ h1{font-size:clamp(54px,min(5.6vw,10.4vh),112px)}
+ .film:not(.big) video{width:56%;height:84%;top:8%;right:0;border-radius:14px 0 0 14px;object-position:center 39%}
+ .film:not(.big) .shade{background:linear-gradient(90deg,#0b0b0c 26%,#0b0b0cde 44%,transparent 62%),linear-gradient(180deg,#0b0b0c 0%,#0b0b0c99 8%,#0b0b0c0d 23%,transparent 63%,#0b0b0ca8 91%,#0b0b0c 94%)}
+ .film:not(.big) .transport{bottom:clamp(16px,3.5vh,56px)}
+ #works{padding-top:clamp(36px,6.3svh,84px)}
+ .film:not(.big) video,.message{transition:translate .4s cubic-bezier(.23,.62,.24,1)}
+ @media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .film:not(.big) video{translate:var(--vx,0) var(--vy,0)}
+ .message{translate:var(--tx,0) var(--ty,0)}
+ }
+}
+@media(min-width:761px) and (max-width:1024px){
+ nav{font-size:13px;gap:16px}.wordmark svg{width:165px}
+ header .contact{padding:12px;font-size:13px}.hero-stats span{display:none}
+ .message p{max-width:40vw}.message h1{font-size:5.95vw}
+ .actions{gap:18px}.solid{padding:15px 17px;gap:12px}
+}
+.film.big video{height:100%;width:100%;top:0;right:0;translate:0 0;border-radius:0}
+.stats,footer{background-image:radial-gradient(ellipse 70% 40% at 50% 0,#ffffff0a,transparent)}
+.card,.album a{perspective:1200px}
+.card .tile,.album .tile{box-shadow:0 18px 40px #0000007a;transition:transform .4s cubic-bezier(.2,.75,.21,1),box-shadow .45s}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ :is(.card,.album a):hover .tile{transform:translateY(-6px) rotateX(1.6deg) rotateY(-2deg) scale(1.012);box-shadow:0 26px 50px #000b}
+ .card:hover .tile :is(img,video){transform:scale(1.014)}
+}
+.collection{max-width:1680px;margin:auto;padding:clamp(34px,5vw,92px) var(--gap) 100px}
+.collection h2{font-size:clamp(36px,5vw,86px);line-height:1.08;margin:16px 0 clamp(38px,5vw,76px)}
+.album{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(33px,4vw,65px) clamp(19px,2.2vw,52px)}
+.album .tile{aspect-ratio:1.28;cursor:pointer}
+.album h3{font-size:clamp(18px,1.5vw,30px);letter-spacing:-.03em;margin:16px 0 6px}
+.album p{font:13px Manrope,Arial,sans-serif;color:#acacb1}
+.album .tile:after{background:none}
+.stack{position:absolute;inset:0;display:grid;gap:3px;grid-template:1fr 1fr/1.27fr 1fr}
+.stack img{min-height:0;min-width:0;position:relative;object-fit:cover}
+.stack img:first-child{grid-row:1/span 2}
+#grid .card .group{aspect-ratio:1.42}
+.card:hover .group .stack img{transform:none}
+.storyboard,.edit-step,.wide-step{grid-column:1/-1}
+.storyboard{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.storyboard img{aspect-ratio:16/9}
+.compare{--wipe:50%;position:relative;overflow:hidden;aspect-ratio:16/9;border-radius:12px;margin-top:22px;background:#151516}
+.compare img,.compare input{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain}
+.compare img:nth-child(2){clip-path:inset(0 calc(100% - var(--wipe)) 0 0)}
+.compare input{margin:0;cursor:ew-resize;opacity:0;touch-action:pan-y}
+.compare:focus-within{outline:2px solid white;outline-offset:5px}
+.compare i{position:absolute;left:var(--wipe);top:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:white;color:black;font:24px Arial}
+.compare i:before,.compare i:after{content:"";width:2px;height:100vh;background:white;position:absolute;bottom:100%;left:calc(50% - 1px)}
+.compare i:after{top:100%;bottom:auto}
+.compare span{position:absolute;left:3%;top:6%;padding:6px 12px;background:#0b0b0cbf;border-radius:25px;font-size:14px}
+.compare span:nth-of-type(2){left:auto;right:3%}
+@media(prefers-reduced-motion:no-preference){
+ :is(.wordmark,#outro) .glass{stroke-dasharray:260;animation:drawbulb .82s cubic-bezier(.25,.5,.24,1) both}
+ :is(.wordmark,#outro) .base{animation:shine .34s .42s both}
+ :is(.wordmark,#outro) .rays,:is(.wordmark,#outro) .red-dot{animation:shine .44s .60s both}
+ @keyframes drawbulb{from{stroke-dashoffset:260}to{stroke-dashoffset:0}}
+ @keyframes shine{from{opacity:0}to{opacity:1}}
+ .lit:before{content:"";position:absolute;z-index:1;inset:0;pointer-events:none;mix-blend-mode:screen;background:linear-gradient(112deg,transparent 32%,#fff1 46%,#fff3 50%,transparent 60%);animation:sweep 2.8s ease-in-out infinite;translate:-100% 0}
+ .lit:is(.style0,.style3,.style4,.style6):before{background:radial-gradient(ellipse at center,#ffd7b333,transparent 60%);translate:none;animation:pulse 2.6s ease-in-out infinite}
+ .lit.style4:before{background:radial-gradient(ellipse 52% 9% at 50% 70%,#d2edff7d,transparent)}
+ .lit.style6:before{background:radial-gradient(ellipse 49% 48% at 45% 48%,#51ff4140,transparent)}
+ .lit.style1:before,.lit.style7:before{animation-duration:2.4s}
+ .lit.style2:before{animation-direction:reverse}
+ @keyframes sweep{0%,12%{translate:-105% 0}78%,100%{translate:105% 0}}
+ @keyframes pulse{0%,100%{opacity:.08}50%{opacity:1}}
+}
+@media(max-width:1000px){.album{grid-template-columns:repeat(2,minmax(0,1fr))}.storyboard{gap:12px}.storyboard span{font-size:14px}}
+@media(max-width:760px){
+ .hero{min-height:max(660px,97svh);padding-top:max(36svh,244px);padding-bottom:clamp(85px,11.7svh,125px)}
+ .wordmark svg{width:clamp(142px,41vw,185px)}.hero-stats{font-size:clamp(12px,3.35vw,15px);margin:14px 0 24px}
+ .hero-stats span{display:none}.message p{margin-top:15px}
+ .film:not(.big) .shade{background:linear-gradient(180deg,#090909ee,#08080980 15%,transparent 27%,#09090950 36%,#090909f0 59%,#0b0b0c 69%)}
+ #works{padding-top:36px}.caseIntro .tags{margin-bottom:8px}
+ .storyboard{grid-template-columns:1fr;gap:22px}.compare i{width:35px;height:35px;font-size:20px}
+ .compare span{font-size:12px}.album .corner{width:30px;height:30px;right:8px;top:8px}
+ .album h3{font-size:16px;line-height:1.24}.collection .small{font-size:12px}
+}
+@media(max-width:510px){.album{grid-template-columns:1fr}.album h3{font-size:20px}}
+@media(max-width:365px){.wordmark svg{width:131px}.hero-stats{font-size:11px}.hero{min-height:max(632px,100svh)}}
+
+/* The reel is a bounded screen. No tint or glow behind the logo. */
+.wordmark:before,.film:not(.big) .shade{display:none}
+@media(min-width:761px){
+ .hero{--screen:min(36.4vw,58svh,725px);min-height:max(620px,86svh)}
+ .film:not(.big) video{width:var(--screen);height:var(--screen);top:calc(50% + 4px - var(--screen) / 2);right:var(--gap);border-radius:clamp(16px,1.7vw,34px);object-fit:contain;filter:none}
+ .message{max-width:53vw}
+ .message h1{font-size:clamp(36px,min(4.18vw,8.1vh),86px)}
+ html[lang=ru] .message h1{font-size:clamp(30px,min(3.6vw,7.35vh),74px);line-height:1.1}
+ .hero-stats span{display:none}
+ .message p{max-width:41vw}
+}
+@media(min-width:761px) and (max-height:740px){
+ .hero{--screen:min(36.4vw,385px)}
+}
+@media(max-width:760px){
+ .hero{--screen:min(64vw,32svh,302px);align-items:center;justify-content:center;min-height:max(650px,96svh);padding-top:calc(137px + var(--screen));padding-bottom:93px}
+ .film:not(.big) video{top:115px;right:calc(50% - var(--screen)/2);height:var(--screen);width:var(--screen);border-radius:18px;object-fit:contain;filter:none}
+ .message{margin-top:0;text-align:center;max-width:100%}
+ .message h1{font-size:min(9vw,5.8svh,48px);letter-spacing:-.05em}
+ html[lang=ru] .message h1{font-size:min(7.13vw,5.1svh,43px);line-height:1.08}
+ .message p{margin:15px auto 0;max-width:34ch}
+ .hero-stats{margin:13px auto 22px}
+ .actions{justify-content:center}
+}
+@media(max-width:365px){.hero{--screen:min(61vw,28svh)}}
+
+.header-actions,.language{display:flex;align-items:center}
+.header-actions{gap:clamp(15px,1.8vw,36px)}
+.language{border:1px solid #ffffff30;border-radius:50px;padding:3px;gap:1px;background:#ffffff06}
+.language button{font:650 12px Manrope,Arial,sans-serif;padding:7px 10px;line-height:1.1;color:#aaaab0;border-radius:24px}
+.language button:hover{color:white}.language button[aria-pressed=true]{color:#111;background:#f6f6f6}
+.casebar .language{margin-left:auto}.casebar{gap:20px}
+#jump{display:flex;align-items:center;gap:8px;color:#b8b8bd;font-weight:600;font-size:14px;margin:-1.4vw 0 2.4vw auto}
+#jump:hover{color:white}
+#jump svg{width:16px}
+#folderSection{padding-top:clamp(38px,5vw,94px);border-top:1px solid var(--hair)}
+#folderSection h2{font-size:clamp(30px,3.8vw,76px);margin-bottom:clamp(44px,4vw,82px);outline:none}
+#folders{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:60px 3vw}
+#folders .card{margin:0}
+.folder .tile{aspect-ratio:1.48;overflow:visible;content-visibility:visible;isolation:isolate}
+.folder .tile:before{content:"";position:absolute;z-index:-1;top:-15px;bottom:26%;inset-inline:0;border-radius:13px;background:linear-gradient(130deg,#58595d,#28292c);clip-path:polygon(0 0,35% 0,42% 12px,100% 12px,100% 100%,0 100%);transition:transform .35s}
+.folder .tile:after{display:none}
+.folder .stack{overflow:hidden;border-radius:12px;transition:transform .38s;transform-origin:bottom;box-shadow:inset 0 0 1px white}
+.folder .tab-folder{position:absolute;inset:-6px 5% 5px;border-radius:10px 10px 0 0;background:#bdbec5;transition:transform .35s}
+.folder .copy h3{font-size:clamp(21px,1.7vw,32px)}
+.folder .copy p{font-size:clamp(15px,1vw,21px)}
+.folder .tile .corner{top:11px;right:11px}
+.album .tile{cursor:pointer}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+.folder:hover .stack{transform:rotateX(-12deg) translateY(4px)}
+.folder:hover .tab-folder{transform:translateY(-8px) rotate(-1.2deg)}
+.folder:hover .tile:before{transform:translateY(-5px)}
+}
+@media(min-width:761px) and (max-width:1140px){
+ header nav{left:46%;gap:14px;font-size:13px}
+ .header-actions{gap:10px}.header-actions .contact{padding:11px 12px;font-size:12px}
+ .wordmark svg{width:162px}
+ .language button{padding:6px 8px;font-size:11px}
+ #folders{grid-template-columns:1fr 1fr}
+}
+@media(min-width:761px) and (max-width:899px){
+ header nav{left:47%;font-size:12.5px}
+ .header-actions .contact{width:37px;height:37px;font-size:0;gap:0;padding:0}
+ .header-actions .contact svg{width:17px;height:17px}
+ .wordmark svg{width:151px}
+}
+@media(max-width:760px){
+ header{top:18px;gap:14px}
+ .header-actions{gap:9px}
+ .language button{padding:7px 8px;font-size:11px}
+ header .wordmark svg{width:clamp(150px,43vw,208px)}
+ .casebar .language{margin-left:auto}
+ .casebar{gap:10px}
+ #jump{margin:0 0 22px 0;font-size:13px}
+ .section-head{margin-bottom:17px}
+ #folders{grid-template-columns:1fr 1fr;gap:50px 18px}
+ .folder .copy p{display:none}
+ .message h1{white-space:normal}
+ .hero .message h1 span{white-space:nowrap}
+ .hero .message p{font-size:clamp(14px,3.65vw,17px);max-width:30ch}
+}
+@media(max-width:565px){
+ .header-actions .contact,.casebar .contact{height:36px;width:36px;font-size:0;padding:0;gap:0}
+ .header-actions .contact .ic,.casebar .contact .ic{width:16px;height:16px}
+ .casebar .back{font-size:13px}
+ #folders{grid-template-columns:1fr;gap:50px}
+ .folder .copy p{display:block}
+}
+@media(max-width:375px){
+ header .wordmark svg{width:43vw}
+ .header-actions{gap:6px}.language button{padding:6px}
+ .language{padding:2px}
+ .casebar .back{gap:5px}
+}
+
+@media(min-width:1040px){
+ .hero-stats span{display:inline;font-weight:600;color:#d5d5da;border-right:1px solid #48484b;padding-right:.86em}
+}
+@media(min-width:761px) and (max-width:1000px) and (orientation:portrait){
+ .hero{min-height:72svh}
+}
+@media(max-width:565px),(min-width:761px) and (max-width:899px){
+ .header-actions .contact svg,.casebar .contact svg{display:none}
+ .header-actions .contact:after,.casebar .contact:after{content:'';height:18px;width:18px;background:currentColor;clip-path:polygon(0 45%,98% 5%,81% 93%,48% 69%,33% 84%,30% 63%,76% 25%,23% 57%)}
+}
+
+/* Header light switch */
+:root{--accent:#ff382f;--muted:#b5b5bc;--switch-border:#ffffff42;--switch-fill:#ffffff06}
+.brand-lockup,.nav-item{display:inline-flex;align-items:center}
+.brand-lockup{gap:clamp(8px,.74vw,14px);flex:none}
+header .brand-lockup .wordmark svg{width:clamp(154px,14.2vw,242px)}
+.bulb-switch{
+ position:relative;display:grid;place-items:center;isolation:isolate;
+ width:clamp(44px,3.62vw,60px);aspect-ratio:1;flex:none;border-radius:50%;
+ border:1px solid var(--switch-border);background:var(--switch-fill);
+}
+.bulb-switch:before{content:"";position:absolute;inset:-4px;border-radius:50%}
+.bulb-switch .bulb{width:62%;height:auto;overflow:visible;translate:3% 0;transform-origin:46% 82%}
+.bulb-switch .orbit{position:absolute;inset:-1px;pointer-events:none;border-radius:50%;transform:rotate(0deg)}
+.bulb-switch .orbit:after{
+ content:"";position:absolute;bottom:4%;right:4%;width:18%;aspect-ratio:1;border-radius:50%;
+ border:1px solid currentColor;box-shadow:0 0 0 2px var(--bg);
+ background:linear-gradient(90deg,currentColor 50%,var(--bg) 50%);transition:transform .38s ease
+}
+.bulb-switch[aria-checked=true] .orbit:after{transform:rotate(180deg)}
+.bulb-switch:is(:hover,:focus-visible){border-color:currentColor}
+#theme-hint{
+ position:absolute;z-index:3;top:calc(100% + 12px);left:0;width:max-content;
+ padding:9px 13px;border-radius:9px;background:var(--paper);color:var(--bg);
+ font:600 13px/1.3 Manrope,Arial,sans-serif;pointer-events:none;opacity:0;
+ visibility:hidden;transform:translateY(-3px);transition:opacity .15s,transform .15s,visibility .15s
+}
+.bulb-switch[aria-checked=false] #theme-hint span:last-child,.bulb-switch[aria-checked=true] #theme-hint span:first-child{display:none}
+.bulb-switch:focus-visible #theme-hint{visibility:visible;opacity:1;transform:none}
+@media(hover:hover){
+ .bulb-switch:hover #theme-hint{visibility:visible;opacity:1;transform:none;transition-delay:.28s}
+}
+header nav a{min-height:42px}
+.nav-item{gap:clamp(6px,.62vw,12px);pointer-events:none}
+.nav-item .topic{width:1.45em;height:1.45em;overflow:visible}
+.nav-item .topic.edit{width:1.32em;height:1.32em}
+.topic .accent{fill:var(--accent)}
+.topic>*{transform-origin:center;transform-box:fill-box}
+header nav a:focus-visible{border-radius:5px}
+@media(max-width:1140px){
+ header .brand-lockup .wordmark svg{width:137px}
+ .bulb-switch{width:39px}
+}
+@media(min-width:761px) and (max-width:899px){
+ header .brand-lockup .wordmark svg{width:124px}
+ header nav{left:48%;gap:14px}
+ .nav-item{gap:5px}
+}
+@media(max-width:760px){
+ header{gap:9px;top:15px}
+ header .brand-lockup .wordmark svg{width:clamp(112px,34vw,178px)}
+ .bulb-switch{width:40px}
+ .brand-lockup{gap:7px}
+ .nav-item{gap:6px}
+ header nav a{text-shadow:none;min-height:38px}
+ #theme-hint{top:calc(100% + 4px)}
+}
+@media(max-width:365px){
+ header .brand-lockup .wordmark svg{width:32.8vw}
+ .bulb-switch{width:36px}
+ header nav{font-size:13px}
+ .nav-item{gap:4px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .bulb-switch .orbit{animation:tilt-orbit 5.2s 1.3s ease-in-out infinite}
+ .bulb-switch .bulb{transition:transform .35s cubic-bezier(.2,1,.32,1)}
+ .bulb-switch:active .bulb{transform:scale(.88)}
+ .bulb-switch:focus-visible .bulb{transform:scale(1.06)}
+ @keyframes tilt-orbit{
+  0%,18%,100%{transform:rotate(0)}
+  5%{transform:rotate(-21deg)}10%{transform:rotate(11deg)}14%{transform:rotate(-5deg)}
+ }
+ .nav-item{transition:transform .34s cubic-bezier(.23,.88,.21,1)}
+ .nav-item .topic,.topic>*{transition:transform .36s cubic-bezier(.25,.84,.21,1)}
+ .nav-item .ai .accent{animation:star-breath 7s 1s ease-in-out infinite}
+ .nav-item .motion .accent{animation:bar-breath 7s 3.1s ease-in-out infinite}
+ .nav-item .edit .accent{animation:block-breath 7s 5.2s ease-in-out infinite}
+ @keyframes star-breath{0%,15%,100%{scale:1;rotate:0deg}7%{scale:1.26;rotate:45deg}}
+ @keyframes bar-breath{0%,15%,100%{translate:0 0}7%{translate:1.8px -2px}}
+ @keyframes block-breath{0%,15%,100%{translate:0 0}7%{translate:0 -2.5px}}
+ header nav a:active .nav-item{transform:scale(.96)}
+ html,body,.hero,.stats,.casebar,#detail,footer{transition:background-color .26s ease,color .26s ease}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ .bulb-switch:hover .bulb{transform:rotate(-8deg) scale(1.06)}
+ .bulb-switch:hover .orbit{animation-play-state:paused}
+ header nav a:is(:hover,:focus-visible) .nav-item{transform:translate(var(--dx,0px),calc(var(--dy,0px) - 2px)) scale(1.075)}
+ :is(nav,.filters) a:is(:hover,:focus-visible) .ai path:first-child{transform:rotate(-25deg) scale(1.08)}
+ :is(nav,.filters) a:is(:hover,:focus-visible) .ai .accent{transform:translate(1px,-1.5px) scale(1.23) rotate(46deg)}
+ :is(nav,.filters) a:is(:hover,:focus-visible) .motion path:first-child{transform:translate(-1px,2px)}
+ :is(nav,.filters) a:is(:hover,:focus-visible) .motion .accent{transform:translate(1px,-2px)}
+ :is(nav,.filters) a:is(:hover,:focus-visible) .edit rect:nth-child(-n+2){transform:translate(2px,-1px)}
+ :is(nav,.filters) a:is(:hover,:focus-visible) .edit rect:nth-child(n+3){transform:translate(-2px,1px)}
+}
+/* The player, zoom and controls over imagery always use white foreground. */
+:is(#player,#zoom,.film.big,.length,.corner,.compare span,.episodegrid .length){color:#fafafb}
+:root[data-theme=light]{
+ color-scheme:light;--paper:#161619;--ash:#505057;--muted:#595960;--bg:#f8f8fa;
+ --hair:#19191c27;--accent:#ec2f27;--signal:#dc3329;
+ --switch-border:#18181b48;--switch-fill:#fff9;scrollbar-color:#aeaeb4 #f8f8fa
+}
+[data-theme=light] .hero{background-color:var(--bg)}
+[data-theme=light] :is(h1 span,.message p,.caseIntro p,footer>p,.story p){color:#424248}
+[data-theme=light] :is(.hero-stats,.hero-stats span,.tags,.small,.views span,small,.material span,.episodegrid a>span,.album p,.filters a,.process li:before,footer>div,#jump,sup,.language button){color:var(--muted)}
+[data-theme=light] :is(.hero-stats strong,.views strong,.story .result p,.filters a:hover,.language button:hover,#jump:hover){color:var(--paper)}
+[data-theme=light] .hero-stats span{border-color:var(--hair)}
+[data-theme=light] .language{background:#10101406;border-color:var(--hair)}
+[data-theme=light] :is(.language button[aria-pressed=true],.solid,.filters [aria-current=true],.contact:hover,.watch:hover svg,#cursor){background:#19191c;color:#fff!important}
+[data-theme=light] .solid:hover{background:#38383d}
+[data-theme=light] :is(.contact,.watch svg){border-color:#19191c66}
+[data-theme=light] .film:not(.big) .ticks{background:linear-gradient(90deg,#18181b var(--pos),#18181b70 var(--pos))}
+[data-theme=light] .film:not(.big) .counter{color:#55555b}
+[data-theme=light] .film:not(.big) .counter span{color:#111114}
+[data-theme=light] .film:not(.big) .ruler:focus-within{outline-color:#0006}
+[data-theme=light] .stats{background-color:#ebebee}
+[data-theme=light] .casebar{background-color:#f8f8faf0}
+[data-theme=light] :is(.card,.album) .tile{box-shadow:0 14px 32px #1d1d2d16}
+[data-theme=light] :is(.card,.album a):hover .tile{box-shadow:0 19px 40px #19192425}
+[data-theme=light] :is(.card,.album,.episodegrid) .tile,[data-theme=light] :is(.frame,.material img){background-color:#e2e2e6}
+[data-theme=light] .folder .tile:before{background:linear-gradient(130deg,#a9a9b1,#d4d4da)}
+[data-theme=light] .folder .tab-folder{background:#fff}
+[data-theme=light] :is(.wordmark,.bulb-switch) .rays{stroke:var(--accent)}
+[data-theme=light] .wordmark .red-dot{fill:var(--accent)}
+[data-theme=light] #detail::backdrop{background:#f8f8fa}
+[data-theme=light] :is(.skip:focus,#player :focus-visible,#zoom :focus-visible){color:white;outline-color:white}
+
+
+/* Portrait uses the supplied full frame and never needs a remote URL. */
+.process{grid-template-columns:.83fr 1.17fr;grid-template-areas:"profile intro" "profile steps";gap:clamp(30px,3vw,54px) clamp(50px,8vw,156px);align-items:start}
+.process .intro{grid-area:intro}
+.process .intro p{max-width:46ch;margin-top:16px}
+.process ol{grid-area:steps}
+.profile{grid-area:profile;margin:0;max-width:494px;width:100%}
+.profile img{width:100%;height:auto;border-radius:clamp(14px,1.4vw,26px);display:block}
+.profile figcaption{margin-top:21px}
+.profile strong{display:block;font-size:clamp(22px,2.1vw,38px);line-height:1.2;font-weight:650;letter-spacing:-.042em}
+.profile span{display:block;margin-top:6px;font-size:clamp(14px,1.06vw,18px);line-height:1.5;color:var(--ash)}
+.process h2{font-size:clamp(34px,3.7vw,72px)}
+.process li:last-child{padding-bottom:0}
+@media(min-width:761px) and (max-width:1060px){
+ .process{column-gap:5vw}.process li p{font-size:15px}.process li{padding-block:20px}.process li:before{top:24px}
+}
+@media(max-width:760px){
+ .process{grid-template-columns:1fr;grid-template-areas:"profile" "intro" "steps";row-gap:32px}
+ .profile{max-width:360px}.profile figcaption{margin-top:15px}
+ .process h2{font-size:clamp(29px,6.4vw,42px)}
+ .process .intro p{margin-top:12px}
+ footer>a{font-size:clamp(17px,3.5vw,22px);margin:8px 0 34px;min-height:44px}
+ footer>p{font-size:15px}
+}
+@media(max-width:480px){
+ .profile{max-width:none;display:flex;gap:20px;align-items:center}
+ .profile img{width:38%;flex:none}.profile figcaption{margin:0}
+ .profile strong{font-size:clamp(19px,5.5vw,25px)}
+ .profile span{font-size:clamp(13px,3.4vw,15px)}
+}
+</style>
 </head>
 <body>
-<svg aria-hidden="true" style="display:none">
- <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
- <symbol id="grid" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M3 3h7.6v7.6H3zm10.4 0H21v7.6h-7.6zM3 13.4h7.6V21H3zm10.4 0H21V21h-7.6z"/></symbol>
- <symbol id="chevron" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
- <symbol id="plane" viewBox="0 0 24 24" stroke="none" fill="currentColor"><path d="M21.9 3.8c-.1-.8-.9-.9-1.6-.7L2.6 10.2c-1.3.5-1.4 1.1-.1 1.6l4.6 1.5 10.7-6.6c.5-.3.7 0 .3.4l-8.6 7.7-.3 4.8c.5 0 .7-.2 1-.5l2.3-2.2 4.9 3.5c1 .6 1.6.3 1.9-.9z"/></symbol>
-</svg>
-<main id="home">
- <header>
-  <a class="brand" href="#home" aria-label="Alex Be Bright — в начало"><img src="./mark.svg" width="59" height="31" alt=""></a>
-  <nav aria-label="Разделы"><a href="#ai">AI-видео</a><a href="#motion">Motion</a>
-  <a class="all" href="#works"><svg><use href="#grid"/></svg>Все работы</a></nav>
-  <a class="contact" href="https://t.me/Meganers" target="_blank" rel="noopener"><svg><use href="#plane"/></svg>Обсудить проект</a>
- </header>
- <section id="intro">
-  <div class="title"><h1>Alex Be Bright</h1><p>Моушен-дизайнер и нейрокреатор</p></div>
-  <div class="doors">
-   <a href="#ai" class="door">
-    <span class="pack">
-     <img class="leaf" src="./media/concert.webp" alt="">
-     <img class="leaf" src="./media/winter.webp" alt="">
-     <img class="keyart" src="./media/portrait.webp" alt="">
-     <span class="glyph" aria-hidden="true"><img src="./ai-symbol.webp" alt=""><canvas></canvas></span>
-    </span>
-    <span class="label">AI-видео<svg><use href="#arrow"/></svg></span>
-   </a>
-   <a href="#motion" class="door">
-    <span class="pack">
-     <img class="leaf" src="./media/224333897.webp" alt="">
-     <img class="leaf" src="./media/227456137.webp" alt="">
-     <img class="keyart" src="./media/224477917.webp" alt="">
-     <span class="glyph" aria-hidden="true"><img src="./motion-symbol.webp" alt=""><canvas></canvas></span>
-    </span>
-    <span class="label">Motion<svg><use href="#arrow"/></svg></span>
-   </a>
-  </div>
-  <a href="#works" class="browse">Все работы <svg><use href="#chevron"/></svg></a>
- </section>
- <section id="works" tabindex="-1" aria-labelledby="head"></section>
- <footer><span>Alex Be Bright</span><a href="https://t.me/Meganers" target="_blank" rel="noopener">Обсудить проект ↗</a><a href="#home">Наверх ↑</a></footer>
-</main>
-<section id="screen" hidden role="dialog" aria-modal="true" aria-labelledby="screen-title">
- <video playsinline controls preload="none"></video>
- <div class="photo" hidden></div>
- <div class="hud">
-  <button class="leave" type="button"><svg class="back"><use href="#arrow"/></svg>Назад</button>
-  <div class="now"><strong id="screen-title"></strong><span></span></div>
-  <div class="controls">
-   <button class="prev" type="button" aria-label="Предыдущая работа"><svg class="back"><use href="#arrow"/></svg></button>
-   <button class="next" type="button" aria-label="Следующая работа"><svg><use href="#arrow"/></svg></button>
-  </div>
- </div>
- <button class="resume" type="button" hidden>▶ Воспроизвести</button>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><symbol viewBox="0 0 24 24" id="i-arrow"><path d="M5 12h14m-6-6 6 6-6 6" /></symbol><symbol viewBox="0 0 24 24" id="i-up"><path d="M5 19 19 5M6 5h13v13" /></symbol><symbol viewBox="0 0 24 24" id="i-down"><path d="M12 3v18m-7-7 7 7 7-7" /></symbol><symbol viewBox="0 0 24 24" id="i-back"><path d="M20 12H4m7-7-7 7 7 7" /></symbol><symbol viewBox="0 0 24 24" id="i-close"><path d="M5 5l14 14M5 19 19 5" /></symbol><symbol viewBox="0 0 24 24" id="i-full"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6" /></symbol><symbol viewBox="0 0 24 24" id="i-plus"><path d="M12 4v16M4 12h16" /></symbol><symbol viewBox="0 0 24 24" id="i-minus"><path d="M4 12h16" /></symbol><symbol viewBox="0 0 24 24" id="i-pause"><path d="M8 5v14m8-14v14"  stroke-width="3.5"/></symbol><symbol viewBox="0 0 24 24" id="i-next"><path d="m9 5 7 7-7 7" /></symbol><symbol viewBox="0 0 24 24" id="i-prev"><path d="m15 5-7 7 7 7" /></symbol><symbol viewBox="0 0 24 24" id="i-play"><path d="M6 3.8v16.4L20 12Z" fill="currentColor"/></symbol><symbol viewBox="0 0 24 24" id="i-tg"><path d="M21 4 3 11.4l6.2 2.1L17 8l-6 6 6.8 5Z" fill="currentColor"/></symbol></defs></svg>
+<a class="skip" href="#works">К работам</a>
+<main>
+<section class="hero" id="home" aria-labelledby="title">
+<!-- Шоурил 1:1. Замените reels/showreel.mp4 и reels/poster.webp. Ключевой объект держите в центре. -->
+<div class="film" id="film">
+<video id="reel" poster="./assets/reels-poster.webp" muted playsinline loop preload="none" data-src="./assets/reels-showreel.mp4" aria-label="Шоурил Alex BeBright без звука"></video>
+<div class="shade"></div>
+<div class="transport">
+ <button class="pause" aria-label="Пауза" type="button"><svg class="ic" aria-hidden="true"><use href="#i-pause"/></svg></button>
+ <span class="reel-label">Шоурил ’26</span>
+ <div class="ruler"><div class="ticks"></div><i></i><input type="range" min="0" max="800" value="0" aria-label="Позиция в шоуриле"></div>
+ <span class="counter"><span id="time">00:00</span> <em>/</em> 00:08</span>
+ <button class="expand" aria-label="Шоурил на весь экран"><svg class="ic" aria-hidden="true"><use href="#i-full"/></svg></button>
+</div>
+</div>
+<header>
+<div class="brand-lockup">
+<button type="button" class="bulb-switch" role="switch" aria-label="Светлая тема" aria-checked="false" aria-describedby="theme-hint">
+<svg class="bulb" viewBox="-3 -3 102 113" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="currentColor" stroke-width="4.995"><path class="glass" d="M24.5 85 Q20.4 85 20.2 80.4 C19.4 65.8 5 64.6 5 45.8 A30.5 30.5 0 1 1 66 45.8 C66 64.6 51.6 65.8 50.8 80.4 Q50.6 85 46.5 85 Z"/><path class="base" d="M23 94H48 M30 103H41"/><g class="rays" stroke="#ff3028" stroke-width="4.995"><path d="M63 12V3"/><path d="M78 22L89 14"/><path d="M80 39L92 42"/></g></g></svg>
+<span class="orbit" aria-hidden="true"></span>
+<span id="theme-hint" role="tooltip"><span>Включить светлую тему</span><span>Включить тёмную тему</span></span>
+</button>
+<a href="#home" class="wordmark" aria-label="Alex BeBright, в начало"><svg viewBox="106 0 654 128" aria-hidden="true"><g fill="currentColor" fill-rule="evenodd" transform="translate(108 101) scale(.111)"><path transform="translate(0 0)" d="M20 0L310 -700L360 -700L650 0L595 0L510 -205L160 -205L75 0ZM180 -255L490 -255L335 -630Z"/><path transform="translate(653 0)" d="M90 0L90 -700L135 -700L135 0Z"/><path transform="translate(867 0)" d="M440 -120L475 -90Q457 -64 427 -40Q363 10 285 10Q190 10 120 -63Q50 -136 50 -240Q50 -347 117.5 -418.5Q185 -490 280 -490Q372 -490 436 -420Q500 -350 500 -240L500 -220L95 -220Q103 -141 157 -88Q211 -35 285 -35Q348 -35 402 -77Q426 -96 440 -120ZM95 -265L455 -265Q447 -348 399.5 -396.5Q352 -445 280 -445Q209 -445 154 -391Q99 -337 95 -265Z"/><path transform="translate(1409 0)" d="M10 0L190 -250L25 -480L80 -480L220 -285L360 -480L415 -480L250 -250L430 0L375 0L220 -215L65 0Z"/><path transform="translate(2006 0)" d="M110 0L110 -700L370 -700Q455 -700 507.5 -650.5Q560 -601 560 -525Q560 -452 515 -407Q495 -387 470 -375Q504 -362 532 -337Q595 -280 595 -195Q595 -111 535.5 -55.5Q476 0 380 0ZM160 -395L370 -395Q437 -395 473.5 -429.5Q510 -464 510 -525Q510 -583 473.5 -616.5Q437 -650 370 -650L160 -650ZM160 -50L380 -50Q457 -50 501 -90Q545 -130 545 -195Q545 -264 501.5 -304.5Q458 -345 380 -345L160 -345Z"/><path transform="translate(2650 0)" d="M440 -120L475 -90Q457 -64 427 -40Q363 10 285 10Q190 10 120 -63Q50 -136 50 -240Q50 -347 117.5 -418.5Q185 -490 280 -490Q372 -490 436 -420Q500 -350 500 -240L500 -220L95 -220Q103 -141 157 -88Q211 -35 285 -35Q348 -35 402 -77Q426 -96 440 -120ZM95 -265L455 -265Q447 -348 399.5 -396.5Q352 -445 280 -445Q209 -445 154 -391Q99 -337 95 -265Z"/><path transform="translate(3189 0)" d="M110 0L110 -700L370 -700Q455 -700 507.5 -650.5Q560 -601 560 -525Q560 -452 515 -407Q495 -387 470 -375Q504 -362 532 -337Q595 -280 595 -195Q595 -111 535.5 -55.5Q476 0 380 0ZM160 -395L370 -395Q437 -395 473.5 -429.5Q510 -464 510 -525Q510 -583 473.5 -616.5Q437 -650 370 -650L160 -650ZM160 -50L380 -50Q457 -50 501 -90Q545 -130 545 -195Q545 -264 501.5 -304.5Q458 -345 380 -345L160 -345Z"/><path transform="translate(3832 0)" d="M85 0L85 -480L130 -480L130 -395Q146 -422 170 -442Q224 -490 300 -490L320 -490L320 -445L300 -445Q228 -445 179 -395Q130 -345 130 -270L130 0Z"/><path class="red-dot" fill="#ff3028" transform="translate(4162 0)" d="M90 -625Q80 -635 80 -650Q80 -665 90 -675Q100 -685 115 -685Q130 -685 140 -675Q150 -665 150 -650Q150 -635 140 -625Q130 -615 115 -615Q100 -615 90 -625Z"/><path transform="translate(4162 0)" d="M90 0L90 -480L135 -480L135 0Z"/><path transform="translate(4377 0)" d="M75 110L110 80Q124 104 148 123Q202 165 265 165Q341 165 395.5 108.5Q450 52 450 -30L450 -115Q434 -86 407 -62Q351 -10 270 -10Q179 -10 114.5 -78.5Q50 -147 50 -250Q50 -353 114.5 -421.5Q179 -490 270 -490Q350 -490 407 -437Q433 -414 450 -385L450 -480L495 -480L495 -30Q495 70 427 140Q359 210 265 210Q187 210 123 160Q93 136 75 110ZM270 -55Q346 -55 398 -110Q450 -165 450 -250Q450 -335 398 -390Q346 -445 270 -445Q197 -445 146 -390Q95 -335 95 -250Q95 -165 146 -110Q197 -55 270 -55Z"/><path transform="translate(4948 0)" d="M90 0L90 -700L135 -700L135 -395Q151 -422 174 -442Q228 -490 300 -490Q383 -490 439 -432Q495 -374 495 -285L495 0L450 0L450 -285Q450 -356 407.5 -400.5Q365 -445 300 -445Q231 -445 183 -394.5Q135 -344 135 -270L135 0Z"/><path transform="translate(5511 0)" d="M125 -120L125 -435L30 -435L30 -480L95 -480Q110 -480 120 -491Q130 -502 130 -520L130 -640L170 -640L170 -480L280 -480L280 -435L170 -435L170 -120Q170 -79 190 -57Q210 -35 245 -35Q270 -35 291 -42Q292 -43 299.5 -45.5Q307 -48 310 -50L310 -5Q308 -4 305 -2.5Q302 -1 298 0.5Q294 2 291 3Q270 10 245 10Q188 10 156.5 -23.5Q125 -57 125 -120Z"/></g></svg></a>
+</div>
+<nav aria-label="Направления">
+<a href="#ai"><span class="nav-item"><svg class="topic ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4Q10 11 17 13Q10 14 9 22Q8 14 1 13Q8 11 9 4Z"/><path class="accent" d="M18.6 0Q19.2 4.7 24 5.4Q19.2 6 18.6 11Q18 6 13.2 5.4Q18 4.7 18.6 0Z"/></svg><span>AI-видео</span></span></a><a href="#motion"><span class="nav-item"><svg class="topic motion" viewBox="0 0 24 24" aria-hidden="true"><path d="M0 20L6 4H10L4 20Z"/><path d="M7 20L13 4H17L11 20Z"/><path class="accent" d="M14 20L20 4H24L18 20Z"/></svg><span>Моушн</span></span></a><a href="#edit"><span class="nav-item"><svg class="topic edit" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="13" height="7" rx="1"/><rect class="accent" x="16" y="4" width="7" height="7" rx="1"/><rect x="1" y="13" width="7" height="7" rx="1"/><rect x="10" y="13" width="13" height="7" rx="1"/></svg><span>Монтаж</span></span></a>
+</nav>
+<div class="header-actions"><div class="language" role="group" aria-label="Язык сайта"><button type="button" data-lang="ru" lang="ru" aria-label="Русский">RU</button><button type="button" data-lang="en" lang="en" aria-label="English">ENG</button></div>
+<a class="contact" href="https://t.me/Meganers" target="_blank" rel="noopener">Обсудить проект <svg class="ic" aria-hidden="true"><use href="#i-up"/></svg></a>
+</div></header>
+<div class="message">
+<h1 id="title" >Сначала идея.<br><span>Потом инструменты.</span></h1>
+<p>Режиссирую AI-видео, создаю моушен-графику<br class="wide"> и монтирую ролики.</p>
+<a class="hero-stats" href="?case=ai-character" aria-label="Грозная бабуля · просмотры шести серий на 16 декабря 2026"><span>Грозная бабуля</span><strong>633 731</strong> YouTube <i></i> <strong>≈509 тыс.</strong> Instagram</a>
+<div class="actions"><a class="solid" href="#works">Смотреть работы <svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></a><button class="watch"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg> Шоурил</button></div>
+</div>
 </section>
-</body></html>
+<section id="works" aria-labelledby="works-title" class="section">
+<div class="section-head"><h2 id="works-title">Работы<sup id="total"></sup></h2>
+<div class="filters" aria-label="Фильтр по направлениям"><a href="#works">Все</a><a href="#ai"><svg class="topic ai" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4Q10 11 17 13Q10 14 9 22Q8 14 1 13Q8 11 9 4Z"/><path class="accent" d="M18.6 0Q19.2 4.7 24 5.4Q19.2 6 18.6 11Q18 6 13.2 5.4Q18 4.7 18.6 0Z"/></svg>AI-видео</a><a href="#motion"><svg class="topic motion" viewBox="0 0 24 24" aria-hidden="true"><path d="M0 20L6 4H10L4 20Z"/><path d="M7 20L13 4H17L11 20Z"/><path class="accent" d="M14 20L20 4H24L18 20Z"/></svg>Моушн</a><a href="#edit"><svg class="topic edit" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="4" width="13" height="7" rx="1"/><rect class="accent" x="16" y="4" width="7" height="7" rx="1"/><rect x="1" y="13" width="7" height="7" rx="1"/><rect x="10" y="13" width="13" height="7" rx="1"/></svg>Монтаж</a></div></div>
+<button id="jump" hidden>К подборкам <svg class="ic" aria-hidden="true"><use href="#i-down"/></svg></button><div id="grid"></div>
+<div class="more"><button id="more" class="contact">Показать ещё <svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></button></div>
+<section id="folderSection" hidden><h2 tabindex="-1">Подборки по темам</h2><div id="folders"></div></section><div class="after"><p>Есть идея для ролика?</p><a href="https://t.me/Meganers" target="_blank" rel="noopener">Обсудить проект <svg class="ic" aria-hidden="true"><use href="#i-up"/></svg></a></div>
+</section>
+<section class="section stats" aria-labelledby="stat-title">
+<div class="still"><img loading="lazy" alt="Тамара Петровна" src="./media/portrait.webp"></div>
+<div class="numbers">
+<div class="small">Авторский AI-сериал / 6 серий</div>
+<h2 id="stat-title">Грозная бабуля</h2>
+<p>Один суровый взгляд, шесть историй. Тамара Петровна встречает скейтеров, заходит в аптеку и наводит порядок на остановке.</p>
+<div class="views"><span><strong>633 731</strong>YouTube</span><span><strong>≈509 тыс.</strong>Instagram</span></div>
+<small>Просмотры шести серий на 16 декабря 2026 года</small>
+<a class="simple" href="?case=ai-character">Смотреть сериал <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+</div>
+</section>
+<section class="section process" id="process">
+<figure class="profile">
+<img loading="lazy" decoding="async" width="928" height="1152" src="./assets/process-alex-bebright.png" alt="Alex BeBright">
+<figcaption><strong>Alex BeBright</strong><span>AI-креатор, моушн-дизайнер и монтажёр</span></figcaption>
+</figure>
+<div class="intro"><h2>Как я работаю</h2><p>Сначала решаю, что зритель должен почувствовать. Потом выбираю, как это снять, сгенерировать или анимировать.</p></div>
+<ol><li><h3>Задача</h3><p>Обсуждаем аудиторию, площадку и хронометраж. Договариваемся о смете, сроках и порядке правок.</p></li>
+<li><h3>Сценарий и раскадровка</h3><p>Нахожу драматургию, подбираю референсы и собираю ключевые кадры. Показываю, как история будет работать без звука.</p></li>
+<li><h3>Генерация и анимация</h3><p>Создаю сцены и графику. Слежу за внешностью персонажей, светом и движением от кадра к кадру.</p></li>
+<li><h3>Монтаж и звук</h3><p>Выстраиваю ритм, свожу музыку, голос и шумы. Готовлю версии под нужные экраны.</p></li></ol>
+</section>
+</main>
+<footer id="contacts">
+<p>Расскажите о задаче — оценю стоимость и срок.</p>
+<a href="https://t.me/Meganers" target="_blank" rel="noopener">Написать в Telegram <svg class="ic" aria-hidden="true"><use href="#i-up"/></svg></a>
+<div><span>© Alex BeBright 2026</span><a href="#home">Наверх ↑</a></div>
+</footer>
+<div id="cursor" aria-hidden="true">Смотреть</div>
+<dialog id="detail" aria-labelledby="caseTitle"><div id="caseBody"></div></dialog>
+<dialog id="player" aria-label="Видеоплеер">
+<div class="playerbar"><button class="back"><svg class="ic" aria-hidden="true"><use href="#i-back"/></svg> Назад</button><span id="playing"></span><div class="switch"><button aria-label="Предыдущая серия"><svg class="ic" aria-hidden="true"><use href="#i-prev"/></svg></button><button aria-label="Следующая серия"><svg class="ic" aria-hidden="true"><use href="#i-next"/></svg></button></div></div>
+<video controls playsinline preload="none" id="movie"></video>
+<div id="outro" hidden><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Alex BeBright" width="760" height="128" viewBox="0 0 760 128"><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#fafafb" stroke-width="4.995"><path class="glass" d="M24.5 85 Q20.4 85 20.2 80.4 C19.4 65.8 5 64.6 5 45.8 A30.5 30.5 0 1 1 66 45.8 C66 64.6 51.6 65.8 50.8 80.4 Q50.6 85 46.5 85 Z"/><path class="base" d="M23 94H48 M30 103H41"/><g class="rays" stroke="#ff3028" stroke-width="4.995"><path d="M63 12V3"/><path d="M78 22L89 14"/><path d="M80 39L92 42"/></g></g><g fill="#fafafb" fill-rule="evenodd" transform="translate(108 101) scale(.111)"><path transform="translate(0 0)" d="M20 0L310 -700L360 -700L650 0L595 0L510 -205L160 -205L75 0ZM180 -255L490 -255L335 -630Z"/><path transform="translate(653 0)" d="M90 0L90 -700L135 -700L135 0Z"/><path transform="translate(867 0)" d="M440 -120L475 -90Q457 -64 427 -40Q363 10 285 10Q190 10 120 -63Q50 -136 50 -240Q50 -347 117.5 -418.5Q185 -490 280 -490Q372 -490 436 -420Q500 -350 500 -240L500 -220L95 -220Q103 -141 157 -88Q211 -35 285 -35Q348 -35 402 -77Q426 -96 440 -120ZM95 -265L455 -265Q447 -348 399.5 -396.5Q352 -445 280 -445Q209 -445 154 -391Q99 -337 95 -265Z"/><path transform="translate(1409 0)" d="M10 0L190 -250L25 -480L80 -480L220 -285L360 -480L415 -480L250 -250L430 0L375 0L220 -215L65 0Z"/><path transform="translate(2006 0)" d="M110 0L110 -700L370 -700Q455 -700 507.5 -650.5Q560 -601 560 -525Q560 -452 515 -407Q495 -387 470 -375Q504 -362 532 -337Q595 -280 595 -195Q595 -111 535.5 -55.5Q476 0 380 0ZM160 -395L370 -395Q437 -395 473.5 -429.5Q510 -464 510 -525Q510 -583 473.5 -616.5Q437 -650 370 -650L160 -650ZM160 -50L380 -50Q457 -50 501 -90Q545 -130 545 -195Q545 -264 501.5 -304.5Q458 -345 380 -345L160 -345Z"/><path transform="translate(2650 0)" d="M440 -120L475 -90Q457 -64 427 -40Q363 10 285 10Q190 10 120 -63Q50 -136 50 -240Q50 -347 117.5 -418.5Q185 -490 280 -490Q372 -490 436 -420Q500 -350 500 -240L500 -220L95 -220Q103 -141 157 -88Q211 -35 285 -35Q348 -35 402 -77Q426 -96 440 -120ZM95 -265L455 -265Q447 -348 399.5 -396.5Q352 -445 280 -445Q209 -445 154 -391Q99 -337 95 -265Z"/><path transform="translate(3189 0)" d="M110 0L110 -700L370 -700Q455 -700 507.5 -650.5Q560 -601 560 -525Q560 -452 515 -407Q495 -387 470 -375Q504 -362 532 -337Q595 -280 595 -195Q595 -111 535.5 -55.5Q476 0 380 0ZM160 -395L370 -395Q437 -395 473.5 -429.5Q510 -464 510 -525Q510 -583 473.5 -616.5Q437 -650 370 -650L160 -650ZM160 -50L380 -50Q457 -50 501 -90Q545 -130 545 -195Q545 -264 501.5 -304.5Q458 -345 380 -345L160 -345Z"/><path transform="translate(3832 0)" d="M85 0L85 -480L130 -480L130 -395Q146 -422 170 -442Q224 -490 300 -490L320 -490L320 -445L300 -445Q228 -445 179 -395Q130 -345 130 -270L130 0Z"/><path class="red-dot" fill="#ff3028" transform="translate(4162 0)" d="M90 -625Q80 -635 80 -650Q80 -665 90 -675Q100 -685 115 -685Q130 -685 140 -675Q150 -665 150 -650Q150 -635 140 -625Q130 -615 115 -615Q100 -615 90 -625Z"/><path transform="translate(4162 0)" d="M90 0L90 -480L135 -480L135 0Z"/><path transform="translate(4377 0)" d="M75 110L110 80Q124 104 148 123Q202 165 265 165Q341 165 395.5 108.5Q450 52 450 -30L450 -115Q434 -86 407 -62Q351 -10 270 -10Q179 -10 114.5 -78.5Q50 -147 50 -250Q50 -353 114.5 -421.5Q179 -490 270 -490Q350 -490 407 -437Q433 -414 450 -385L450 -480L495 -480L495 -30Q495 70 427 140Q359 210 265 210Q187 210 123 160Q93 136 75 110ZM270 -55Q346 -55 398 -110Q450 -165 450 -250Q450 -335 398 -390Q346 -445 270 -445Q197 -445 146 -390Q95 -335 95 -250Q95 -165 146 -110Q197 -55 270 -55Z"/><path transform="translate(4948 0)" d="M90 0L90 -700L135 -700L135 -395Q151 -422 174 -442Q228 -490 300 -490Q383 -490 439 -432Q495 -374 495 -285L495 0L450 0L450 -285Q450 -356 407.5 -400.5Q365 -445 300 -445Q231 -445 183 -394.5Q135 -344 135 -270L135 0Z"/><path transform="translate(5511 0)" d="M125 -120L125 -435L30 -435L30 -480L95 -480Q110 -480 120 -491Q130 -502 130 -520L130 -640L170 -640L170 -480L280 -480L280 -435L170 -435L170 -120Q170 -79 190 -57Q210 -35 245 -35Q270 -35 291 -42Q292 -43 299.5 -45.5Q307 -48 310 -50L310 -5Q308 -4 305 -2.5Q302 -1 298 0.5Q294 2 291 3Q270 10 245 10Q188 10 156.5 -23.5Q125 -57 125 -120Z"/></g></svg><a href="https://t.me/Meganers" target="_blank" rel="noopener">@Meganers</a></div>
+<div id="problem" hidden>Видео не загрузилось. <a target="_blank" rel="noopener">Открыть файл отдельно ↗</a></div>
+</dialog>
+<dialog id="zoom" aria-label="Материалы проекта"><button class="back"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg> Закрыть</button><img alt=""></dialog>
+<script>
+/* В каталоге у каждого проекта есть slug и poster. Для ролика укажите video: "./media/имя.mp4",
+   для короткой петли без звука — preview: "./assets/reels-имя.mp4". Пути считаются от index.html.
+   Список parts задаёт порядок серий. Файлы авторских проектов менять не нужно. */
+const catalog={"list":[{"slug":"ai-character","title":"Грозная бабуля","task":"Удержать характер, внешность и голос Тамары Петровны в шести разных историях.","role":"Идея, режиссура, AI, монтаж и звук","poster":"./media/portrait.webp","status":"Авторский","duration":"6 серий","preview":"./assets/reels-ai-character.mp4","cats":["ai"],"en":{"title":"Granny Means Business","role":"Concept, direction, AI, editing and sound","task":"Keep Tamara’s unmistakable scowl, voice and personality consistent across six stories.","work":"","result":"","duration":"6 episodes"}},{"id":"concert","slug":"concert","title":"Linkin Park на Красной площади","duration":"0:19","status":"Авторский","task":"Воссоздать концерт Linkin Park глазами двух зрителей.","work":"Веду камеру от лиц пары к общему плану сцены. К финалу два зрителя растворяются в толпе с огнями телефонов.","result":"Вертикальный музыкальный ролик.","role":"AI-видео и монтаж","poster":"./media/concert.webp","video":"./media/concert.mp4","preview":"./assets/reels-concert.mp4","cats":["ai","edit"],"en":{"title":"Linkin Park on Red Square","role":"AI video and editing","task":"Recreate the concert through the eyes of two fans.","work":"","result":""}},{"id":"227456137","slug":"ice","title":"Ледяной шар","status":"Клиентский","role":"Монтаж и композитинг","task":"Связать коктейли в один кадр по траектории ледяного шара.","work":"Подобрал точки склейки по траектории льда. Согласовал скорость падения в соседних планах.","result":"Ролик, в котором ледяной шар перелетает из бокала в бокал.","poster":"./media/227456137.webp","duration":"0:13","video":"./assets/media-ice.mp4","preview":"./assets/reels-ice.mp4","cats":["motion","edit"],"en":{"title":"Floating Ice Sphere","role":"Editing and compositing","task":"Follow a ball of ice from one drink to the next in a single continuous move.","work":"","result":""}},{"id":"224137961","slug":"racing","title":"МосАвтоСлалом","status":"Клиентский","role":"Анимация и саунд-дизайн","task":"Передать гонку через движение приборных шкал.","work":"Связал появление логотипа с движением приборных шкал и звуковыми акцентами.","result":"Заставка для автомобильного события.","poster":"./media/224137961.webp","duration":"0:13","video":"./assets/media-racing.mp4","preview":"./assets/reels-racing.mp4","cats":["motion"],"en":{"title":"Moscow Auto Slalom","role":"Animation and sound design","task":"Tell the story of a race through the motion of dashboard gauges.","work":"","result":""}},{"id":"winter","slug":"winter","title":"Пусть у всех исполнится","duration":"1:52","status":"Авторский","task":"Показать зимний город глазами мальчика, который ищет близких.","work":"Связал телефонный звонок, заснеженные улицы и встречу у пекарни. Цветные планы чередуются с чёрно-белыми.","result":"Авторский короткий фильм для конкурса.","role":"AI-видео и монтаж","poster":"./media/winter.webp","video":"./media/winter.mp4","preview":"./assets/reels-winter.mp4","cats":["ai","edit"],"en":{"title":"May All Your Wishes Come True","role":"AI video and editing","task":"See a snowy city through the eyes of a boy looking for his family.","work":"","result":""}},{"id":"247262903","slug":"auto-reviews","title":"Автообзоры · NAUTO","status":"Клиентский","role":"Монтаж, графика и звук","task":"Собрать автомобильные обзоры в серию с общим финалом.","work":"Отобрал планы, выстроил ритм, добавил инфографику, обработал звук и анимировал финальную заставку.","result":"Автообзоры с единым оформлением.","poster":"./media/247262903.webp","duration":"1:27","video":"./assets/media-auto-reviews.mp4","preview":"./assets/reels-auto-reviews.mp4","cats":["motion","edit"],"en":{"title":"NAUTO · Car Reviews","role":"Editing, graphics and sound","task":"Give a series of car reviews a consistent rhythm and closing sequence.","work":"","result":""}},{"id":"delivery","slug":"delivery","title":"ВкусВилл · Годовщина","duration":"0:26","status":"Концепт","task":"Превратить неудачу на кухне в историю о доставке торта к годовщине.","work":"Сопоставил идеальное фото десерта с хаосом на кухне. В финале перевёл действие на экран телефона.","result":"Авторский рекламный концепт.","role":"AI-видео и монтаж","poster":"./media/delivery.webp","video":"./media/delivery.mp4","preview":"./assets/reels-delivery.mp4","cats":["ai"],"en":{"title":"VkusVill · The Anniversary","role":"AI video and editing","task":"Turn a kitchen mishap into a story about an anniversary cake delivery.","work":"","result":""}},{"id":"224075547","slug":"amazing","title":"Amazing Team","status":"Клиентский","role":"Дизайн и анимация","task":"Превратить пульс в зацикленную анимацию логотипа.","work":"Создал графику в фирменном цвете и совместил конец анимации с началом.","result":"Бесшовная фоновая петля для экранов.","poster":"./media/224075547.webp","duration":"0:19","video":"./assets/media-amazing.mp4","preview":"./assets/reels-amazing.mp4","cats":["motion"],"en":{"title":"Amazing Team","role":"Design and animation","task":"Turn a heartbeat into a seamless logo loop.","work":"","result":""}},{"id":"215508129","slug":"transitions","title":"Шоурил переходов","status":"Не указан","role":"Моушен-дизайн","task":"Связать разные локации движением в кадре.","work":"Собрал переходы и графические эффекты в одной последовательности.","result":"Шоурил переходов и эффектов.","poster":"./media/215508129.webp","duration":"0:49","video":"./assets/media-transitions.mp4","preview":"./assets/reels-transitions.mp4","cats":["motion","edit"],"en":{"title":"Transition Reel","role":"Motion design","task":"Use movement within the frame to connect different locations.","work":"","result":""}},{"id":"224069811","slug":"pens","title":"NIKA · Инфографика","status":"Клиентский","role":"Концепция и инфографика","task":"Показать детали двух ручек с помощью анимированной схемы.","work":"Разработал последовательность показа деталей и анимировал выноски с характеристиками.","result":"Продуктовая видеоинфографика.","poster":"./media/224069811.webp","duration":"0:46","video":"./assets/media-pens.mp4","preview":"./assets/reels-pens.mp4","cats":["motion"],"en":{"title":"NIKA · Product Graphics","role":"Concept and infographics","task":"Reveal the details of two pens with animated diagrams.","work":"","result":""}},{"id":"coffee","slug":"coffee","title":"Кофейня","duration":"0:38","status":"Не указан","task":"Рассказать комедийную историю от первого лица.","work":"Связал сборы дома, очередь у кофейни и встречу с бариста. В развязке резко меняю высоту камеры.","result":"Вертикальная игровая сцена.","role":"AI-видео и монтаж","poster":"./media/coffee.webp","video":"./media/coffee.mp4","preview":"./assets/reels-coffee.mp4","cats":["ai"],"en":{"title":"The Coffee Shop","role":"AI video and editing","task":"Tell a comedy in the first person.","work":"","result":""}},{"id":"224477917","slug":"li-auto","title":"LI AUTO · Заставка","status":"Авторский","role":"Моушен-дизайн и звук","task":"Собрать автомобильную заставку из одной фотографии.","work":"Масками выделил свет фар, настроил появление текста и записал звуковые акценты в ритме анимации.","result":"Авторская заставка в формате автомобильной рекламы.","poster":"./media/224477917.webp","cats":["motion"],"en":{"title":"LI AUTO · Opening Sequence","role":"Motion design and sound","task":"Create an automotive opener from one photograph.","work":"I isolated the headlights with masks, animated the type and recorded sound accents to match the motion.","result":"A personal take on an automotive commercial."}},{"id":"232509419","slug":"gorky-park","title":"Парк Горького · Обзор сайта","status":"Клиентский","role":"Анимация интерфейса","task":"Познакомить зрителя с разделами сайта Парка Горького.","work":"Выстроил маршрут камеры по страницам и связал разделы плавными переходами.","result":"Видеопрезентация сайта.","poster":"./media/232509419.webp","cats":["motion"],"en":{"title":"Gorky Park · Website Tour","role":"Interface animation","task":"Guide visitors through the Gorky Park website.","work":"I planned a camera path through the pages and connected sections with smooth transitions.","result":"A video walkthrough of the website."}},{"id":"224333897","slug":"product-loop","title":"Упаковка в 3D","status":"Авторский","role":"Подготовка графики и анимация","task":"Превратить плоское фото упаковки в объёмную сцену.","work":"Восстановил грани коробки по фотографии и замкнул движение упаковок на конвейере.","result":"Бесшовная предметная анимация.","poster":"./media/224333897.webp","cats":["motion"],"en":{"title":"Packaging in 3D","role":"Graphics and animation","task":"Build a three-dimensional scene from a product photo.","work":"I reconstructed the sides of the box and looped the packages moving along a conveyor.","result":"A seamless product loop."}},{"id":"229297997","slug":"fox","title":"Лисёнок · Анимация персонажа","status":"Клиентский","role":"Риггинг и анимация персонажа","task":"Оживить лисёнка из иллюстрации под готовую фонограмму.","work":"Настроил движение головы, хвоста и мимику. Привязал жесты и смену выражения мордочки к звуку.","result":"Анимированная сцена с персонажем.","poster":"./media/229297997.webp","cats":["motion"],"en":{"title":"The Little Fox","role":"Character rigging and animation","task":"Bring an illustrated fox to life to an existing soundtrack.","work":"I rigged the head, tail and facial features, then timed each expression and gesture to the audio.","result":"An animated character scene."}},{"id":"232253865","slug":"titles","title":"Настраиваемые титры","status":"Не указан","role":"Дизайн титров и разработка шаблонов","task":"Дать монтажёру возможность менять текст и цвета без пересборки анимации.","work":"Собрал титры в After Effects и вынес текст, цвет и размер в настройки.","result":"Шаблоны для After Effects и Premiere Pro в формате MOGRT.","poster":"./media/232253865.webp","variants":[{"title":"Вариант с природным фоном","poster":"./media/232253729.webp"}],"cats":["motion"],"en":{"title":"Custom Titles","role":"Title design and template development","task":"Let editors change text and colours without rebuilding the animation.","work":"I designed the titles in After Effects and exposed controls for type, size and colour.","result":"MOGRT templates for After Effects and Premiere Pro."}},{"id":"232252865","slug":"mixit","title":"MIXIT · Сыворотка","status":"Авторский","role":"Предметная анимация","task":"Показать особенности сыворотки в коротком ролике.","work":"Связал движение флакона с появлением текстовых выносок о продукте.","result":"Учебная анимация косметического продукта.","poster":"./media/232252865.webp","cats":["motion"],"en":{"title":"MIXIT · Serum","role":"Product animation","task":"Introduce a serum in a short product video.","work":"I timed the callouts to the movement of the bottle.","result":"A personal study in cosmetics animation."}},{"id":"232250699","slug":"scarlett","title":"Scarlett · Отпариватель","status":"Авторский","role":"Анимация, VFX и саунд-дизайн","task":"Продемонстрировать функции отпаривателя.","work":"Добавил эффект пара, подписи к характеристикам и звуки, синхронные с движением.","result":"Предметный ролик с визуальными эффектами.","poster":"./media/232250699.webp","cats":["motion"],"en":{"title":"Scarlett · Garment Steamer","role":"Animation, visual effects and sound","task":"Show how the steamer works.","work":"I added steam effects, feature labels and sounds timed to each movement.","result":"A product film with visual effects."}},{"id":"213776009","slug":"travel","title":"Тревел-блог · Шоурил","status":"Не указан","role":"Моушен-дизайн","task":"Показать оформление блога о путешествиях.","work":"Объединил примеры анимированной графики для тревел-блога.","result":"Шоурил с графикой для видеоблога.","poster":"./media/213776009.webp","cats":["motion"],"en":{"title":"Travel Blog Reel","role":"Motion design","task":"Show the visual identity of a travel channel.","work":"I edited a selection of animated graphics from the channel into a reel.","result":"A showcase of graphics for travel videos."}},{"id":"229617001","slug":"seismic","title":"Колебания при землетрясении","status":"Клиентский","role":"Визуализация данных","task":"Сравнить колебания конструкций при сейсмической нагрузке.","work":"Перевёл данные о колебаниях в анимированные графики с общей шкалой.","result":"Сравнительная визуализация для презентации технологии.","poster":"./media/229617001.webp","cats":["motion"],"en":{"title":"Seismic Response","role":"Data visualisation","task":"Compare how structures respond to seismic activity.","work":"I plotted the motion data on a shared scale and animated the graphs in sync.","result":"A side-by-side comparison for a technical presentation."}},{"id":"229181989","slug":"dynamic-titles","title":"Динамические титры и графики","status":"Клиентский","role":"Титры и инфографика","task":"Дополнить уже смонтированное видео графикой.","work":"Подстроил появление титров и показателей под готовый монтаж и звуковую дорожку.","result":"Видео с анимированными данными и подписями.","poster":"./media/229181989.webp","cats":["motion"],"en":{"title":"Dynamic Titles and Charts","role":"Titles and infographics","task":"Add data and captions to an existing cut.","work":"I timed the titles and animated figures to the edit and soundtrack.","result":"A video with animated data and captions."}},{"id":"227473355","slug":"az-coffee","title":"AZ Coffee · Запуск","status":"Клиентский","role":"Моушен-дизайн","task":"Рассказать о запуске AZ Coffee в вертикальном видео.","work":"Собрал промо из анимированной типографики и графики кофейного бренда.","result":"Вертикальный проморолик для Reels.","poster":"./media/227473355.webp","cats":["motion"],"en":{"title":"AZ Coffee · Launch","role":"Motion design","task":"Announce the launch of AZ Coffee in a vertical video.","work":"I combined kinetic type with the brand’s graphic elements.","result":"A vertical promo for Reels."}},{"id":"227468389","slug":"tattoo","title":"Промо тату-студии","status":"Клиентский","role":"Трекинг и визуальные эффекты","task":"Показать работы мастеров тату-студии крупным планом.","work":"Отследил движение кожи в кадре и привязал световые акценты к контурам татуировок.","result":"Короткое промо для студии.","poster":"./media/227468389.webp","cats":["motion"],"en":{"title":"Tattoo Studio Promo","role":"Tracking and visual effects","task":"Show the artists’ work in close-up.","work":"I tracked the skin and attached light accents to the contours of the tattoos.","result":"A short studio promo."}},{"id":"224482459","slug":"garage","title":"Автомастерская","status":"Клиентский","role":"Ретушь и анимация","task":"Оживить автомобиль на фотографии ворот мастерской.","work":"Отделил машину от фона, восстановил скрытые участки и анимировал выезд.","result":"Сцена въезда в мастерскую из одного фото.","poster":"./media/224482459.webp","cats":["motion"],"en":{"title":"The Garage","role":"Retouching and animation","task":"Animate a car in a photograph of a garage.","work":"I separated the car from the background, reconstructed hidden details and animated the vehicle.","result":"A moving garage scene from a single photograph."}},{"id":"224339101","slug":"ui-data","title":"Мобильная инфографика","status":"Авторский","role":"Анимация интерфейса","task":"Проверить, как смотрится инфографика на экране телефона.","work":"Поместил свою анимацию данных на дисплей трёхмерной модели смартфона.","result":"Демонстрация инфографики в мобильном формате.","poster":"./media/224339101.webp","cats":["motion"],"en":{"title":"Mobile Infographics","role":"Interface animation","task":"Test how animated data looks on a phone.","work":"I composited motion graphics onto a 3D smartphone display.","result":"A mobile data visualisation demo."}},{"id":"224336043","slug":"ui","title":"Анимация интерфейса","status":"Авторский","role":"Анимация интерфейса","task":"Показать работу приложения на объёмной модели телефона.","work":"Подготовил анимацию интерфейса и совместил её с экраном смартфона в Element 3D.","result":"Ролик с демонстрацией приложения.","poster":"./media/224336043.webp","cats":["motion"],"en":{"title":"App Interface","role":"Interface animation","task":"Show an app on a 3D phone.","work":"I animated the interface and mapped it to the phone screen in Element 3D.","result":"A product demo for the app."}},{"id":"224319091","slug":"autumn","title":"Осенний баннер для Reels","status":"Клиентский","role":"Дизайн и анимация","task":"Подготовить осеннюю публикацию для соцсетей.","work":"Подобрал фотографию и шрифт, добавил движение к сезонной композиции.","result":"Анимированный вертикальный баннер.","poster":"./media/224319091.webp","cats":["motion"],"en":{"title":"Autumn Reels Banner","role":"Design and animation","task":"Create a seasonal social media post.","work":"I paired a photograph with a typeface, then animated the composition.","result":"A vertical animated banner."}},{"id":"224317545","slug":"type","title":"Кинетическая типографика","status":"Авторский","role":"Кинетическая типографика","task":"Исследовать, как движение шрифта меняет подачу обуви.","work":"Объединил крупный текст и товарные изображения в ритмичную композицию по мотивам Lacoste и Reebok.","result":"Учебная серия предметных анимаций.","poster":"./media/224317545.webp","cats":["motion"],"en":{"title":"Kinetic Type","role":"Kinetic typography","task":"Explore how moving type changes the way we see a shoe.","work":"I combined oversized type and product imagery in rhythmic compositions inspired by Lacoste and Reebok.","result":"A series of product animation studies."}},{"id":"224311549","slug":"shapes","title":"Геометрия и свет","status":"Авторский","role":"2D-анимация","task":"Поработать с формой и светом в минималистичной композиции.","work":"Анимировал геометрические фигуры и световые контуры в After Effects.","result":"Этюд по мотивам визуального стиля Apple.","poster":"./media/224311549.webp","cats":["motion"],"en":{"title":"Geometry and Light","role":"2D animation","task":"Explore shape and light in a minimal composition.","work":"I animated geometric forms and outlines in After Effects.","result":"A motion study inspired by Apple."}},{"id":"224231089","slug":"reels-1","title":"Шейповая анимация · 01","status":"Клиентский","role":"Дизайн и 2D-анимация","task":"Создать первые четыре анимации для Reels.","work":"С нуля разработал графику из простых форм под вертикальный кадр.","result":"Вертикальные ролики для соцсетей, часть 1 из 6.","poster":"./media/224231089.webp","cats":["motion"],"en":{"title":"Shape Animation · 01","role":"Design and 2D animation","task":"Build four animations for Reels.","work":"I designed graphics from simple shapes in a vertical frame.","result":"Vertical clips for social media, part 1 of 6."}},{"id":"224233563","slug":"reels-2","title":"Шейповая анимация · 02","status":"Клиентский","role":"Дизайн и 2D-анимация","task":"Продолжить серию в той же стилистике.","work":"Собрал новые сцены с теми же геометрическими формами и ритмом.","result":"Вертикальные ролики для соцсетей, часть 2 из 6.","poster":"./media/224233563.webp","cats":["motion"],"en":{"title":"Shape Animation · 02","role":"Design and 2D animation","task":"Continue the series with a consistent look.","work":"I used the same geometric vocabulary in new compositions.","result":"Vertical clips for social media, part 2 of 6."}},{"id":"224235205","slug":"reels-3","title":"Шейповая анимация · 03","status":"Клиентский","role":"Дизайн и 2D-анимация","task":"Дать каждой сцене самостоятельный сюжет.","work":"Построил мини-истории на взаимодействии фигур.","result":"Вертикальные ролики для соцсетей, часть 3 из 6.","poster":"./media/224235205.webp","cats":["motion"],"en":{"title":"Shape Animation · 03","role":"Design and 2D animation","task":"Give each scene a story of its own.","work":"I built short stories around the way shapes interact.","result":"Vertical clips for social media, part 3 of 6."}},{"id":"224250951","slug":"reels-4","title":"Шейповая анимация · 04","status":"Клиентский","role":"Дизайн и 2D-анимация","task":"Добавить ощущение глубины.","work":"Развёл элементы по слоям и задал им разные скорости.","result":"Вертикальные ролики для соцсетей, часть 4 из 6.","poster":"./media/224250951.webp","cats":["motion"],"en":{"title":"Shape Animation · 04","role":"Design and 2D animation","task":"Give flat graphics a sense of depth.","work":"I separated the elements into layers and moved each at a different speed.","result":"Vertical clips for social media, part 4 of 6."}},{"id":"224251467","slug":"reels-5","title":"Шейповая анимация · 05","status":"Клиентский","role":"Дизайн и 2D-анимация","task":"Разнообразить переходы внутри серии.","work":"Согласовал смену цветов с движением, настроил отскоки фигур.","result":"Вертикальные ролики для соцсетей, часть 5 из 6.","poster":"./media/224251467.webp","cats":["motion"],"en":{"title":"Shape Animation · 05","role":"Design and 2D animation","task":"Vary the transitions between scenes.","work":"I timed colour changes and bounces to the motion.","result":"Vertical clips for social media, part 5 of 6."}},{"id":"224252409","slug":"reels-6","title":"Шейповая анимация · 06","status":"Клиентский","role":"Дизайн и 2D-анимация","task":"Завершить серию анимаций для соцсетей.","work":"Доработал переходы и кривые ускорения в финальных роликах.","result":"Вертикальные ролики для соцсетей, часть 6 из 6.","poster":"./media/224252409.webp","cats":["motion"],"en":{"title":"Shape Animation · 06","role":"Design and 2D animation","task":"Complete the social animation series.","work":"I refined the transitions and easing curves in the final clips.","result":"Vertical clips for social media, part 6 of 6."}},{"id":"224223709","slug":"holiday","title":"Праздничный баннер","status":"Клиентский","role":"Предметная анимация","task":"Показать часы и подарочную упаковку в одном кадре.","work":"Скомпоновал векторную иллюстрацию часов с фотографией коробки и анимировал сцену.","result":"Праздничный видеобаннер.","poster":"./media/224223709.webp","cats":["motion"],"en":{"title":"Holiday Banner","role":"Product animation","task":"Show a watch and its gift box in a single composition.","work":"I combined a vector illustration of the watch with a photo of the box and animated the scene.","result":"A seasonal video banner."}},{"id":"224220975","slug":"floating-watch","title":"Парящие часы","status":"Клиентский","role":"Ретушь и предметная анимация","task":"Создать эффект парения часов над подиумом.","work":"Расширил исходный фон под разные пропорции кадра, настроил плавное качание часов и добавил текст.","result":"Предметная анимация в нескольких форматах.","poster":"./media/224220975.webp","variants":[{"title":"Вариант с круглым циферблатом","poster":"./media/224220633.webp"}],"cats":["motion"],"en":{"title":"Floating Watch","role":"Retouching and product animation","task":"Make a watch float above a plinth.","work":"I extended the background for different aspect ratios, animated the gentle motion and added type.","result":"A product animation in several formats."}},{"id":"224068341","slug":"watch-224068341","title":"Настройка часов · Ronda 8040","status":"Клиентский","role":"Анимация инфографики","task":"Показать, как настроить часы Ronda 8040.","work":"Разобрал векторный циферблат на слои. Синхронизировал движение стрелок с шагами инструкции.","result":"Видеоинструкция для модели Ronda 8040.","poster":"./media/224068341.webp","cats":["motion"],"en":{"title":"Watch Setup · Ronda 8040","role":"Animated infographics","task":"Show how to set the Ronda 8040.","work":"I separated the watch face into vector layers and matched the movement of the hands to each step.","result":"A video guide to setting the Ronda 8040."}},{"id":"224067453","slug":"watch-224067453","title":"Настройка часов · TMI NH70A","status":"Клиентский","role":"Анимация инфографики","task":"Показать, как настроить часы TMI NH70A.","work":"Разобрал векторный циферблат на слои. Синхронизировал движение стрелок с шагами инструкции.","result":"Видеоинструкция для модели TMI NH70A.","poster":"./media/224067453.webp","cats":["motion"],"en":{"title":"Watch Setup · TMI NH70A","role":"Animated infographics","task":"Show how to set the TMI NH70A.","work":"I separated the watch face into vector layers and matched the movement of the hands to each step.","result":"A video guide to setting the TMI NH70A."}},{"id":"224066505","slug":"watch-224066505","title":"Настройка часов · Blue 8N24","status":"Клиентский","role":"Анимация инфографики","task":"Показать, как настроить часы Blue 8N24.","work":"Разобрал векторный циферблат на слои. Синхронизировал движение стрелок с шагами инструкции.","result":"Видеоинструкция для модели Blue 8N24.","poster":"./media/224066505.webp","cats":["motion"],"en":{"title":"Watch Setup · Blue 8N24","role":"Animated infographics","task":"Show how to set the Blue 8N24.","work":"I separated the watch face into vector layers and matched the movement of the hands to each step.","result":"A video guide to setting the Blue 8N24."}},{"id":"224146499","slug":"shoes","title":"Логотип обувного бренда","status":"Клиентский","role":"Анимация логотипа","task":"Оживить знак обувной марки для цифровых носителей.","work":"Подготовил движение элементов векторного знака для формата GIF.","result":"Анимированный логотип обувного бренда.","poster":"./media/224146499.webp","cats":["motion"],"en":{"title":"Footwear Logo","role":"Logo animation","task":"Animate a footwear brand’s mark for digital use.","work":"I prepared the vector elements and timed their movement for a GIF.","result":"An animated footwear logo."}},{"id":"224144885","slug":"airtech","title":"AirTech · Логотип","status":"Клиентский","role":"Анимация логотипа","task":"Перевести текстовый сценарий заказчика в движение.","work":"Разобрал векторный знак на элементы и выстроил порядок их появления.","result":"Заставка с логотипом AirTech.","poster":"./media/224144885.webp","cats":["motion"],"en":{"title":"AirTech · Logo","role":"Logo animation","task":"Translate the client’s written script into motion.","work":"I separated the vector artwork into elements and choreographed their entrance.","result":"A logo opener for AirTech."}},{"id":"224140689","slug":"ghost","title":"Ghost Productions · Логотип","status":"Клиентский","role":"Анимация логотипа","task":"Создать заставку в стилистике референса заказчика.","work":"Адаптировал ритм и характер движения из примера под форму знака.","result":"Анимированный логотип Ghost Productions.","poster":"./media/224140689.webp","cats":["motion"],"en":{"title":"Ghost Productions · Logo","role":"Logo animation","task":"Create an opening sequence based on a client reference.","work":"I adapted the pacing and movement of the reference to the shape of the mark.","result":"An animated Ghost Productions logo."}},{"id":"224136421","slug":"motors","title":"DA.Motors · Логотип","status":"Клиентский","role":"Анимация и саунд-дизайн","task":"Оформить начало брендовых видео.","work":"Разработал сценарий появления знака и синхронизировал его со звуком.","result":"Анимация логотипа со звуковым оформлением.","poster":"./media/224136421.webp","cats":["motion"],"en":{"title":"DA.Motors · Logo","role":"Animation and sound design","task":"Design the opening of a branded video series.","work":"I scripted the reveal and synchronised the movement with sound.","result":"A logo animation with a custom sound cue."}},{"id":"224160339","slug":"cardinal","title":"Cardinal Pictures · Логотип","status":"Клиентский","role":"Анимация логотипа","task":"Сделать короткую заставку по мотивам предыдущих работ.","work":"Подготовил векторный знак и анимировал его появление.","result":"Заставка Cardinal Pictures.","poster":"./media/224160339.webp","cats":["motion"],"en":{"title":"Cardinal Pictures · Logo","role":"Logo animation","task":"Create a short opener inspired by previous work.","work":"I prepared the vector artwork and animated its reveal.","result":"A short intro for Cardinal Pictures."}},{"id":"224143569","slug":"album","title":"Обложка альбома","status":"Клиентский","role":"Анимация иллюстрации","task":"Оживить обложку музыкального релиза.","work":"Разделил готовую иллюстрацию на планы и добавил деталям мягкое движение.","result":"Анимированная обложка для цифровых площадок.","poster":"./media/224143569.webp","cats":["motion"],"en":{"title":"Animated Album Cover","role":"Illustration animation","task":"Bring a record sleeve to life.","work":"I separated the illustration into layers and added subtle movement to individual details.","result":"An animated cover for digital platforms."}},{"id":"224139573","slug":"podcast","title":"Заставка подкаста","status":"Клиентский","role":"Моушен-дизайн","task":"Оформить начало каждого выпуска подкаста.","work":"Собрал заставку из логотипа и градиентного фона заказчика.","result":"Вступление для YouTube-подкаста.","poster":"./media/224139573.webp","cats":["motion"],"en":{"title":"Podcast Intro","role":"Motion design","task":"Give each episode a recognisable opening.","work":"I combined the client’s logo with a gradient background.","result":"An intro for a YouTube podcast."}},{"id":"224071557","slug":"guide","title":"Инструкция по измерению","status":"Клиентский","role":"Объясняющая анимация","task":"Подготовить деликатную иллюстрированную инструкцию для сайта клиники.","work":"Разбил процедуру измерения на последовательные графические шаги.","result":"Короткая видеоинструкция для пациентов.","poster":"./media/224071557.webp","cats":["motion"],"en":{"title":"Measurement Guide","role":"Explainer animation","task":"Make a sensitive medical procedure easy to follow on a clinic website.","work":"I broke the measurement process into illustrated steps.","result":"A short video guide for patients."}},{"id":"224163605","slug":"rise","title":"Анимация знака и подписи","status":"Клиентский","role":"Анимация логотипа и текста","task":"Связать появление знака с подписью.","work":"По референсу разработал собственное движение элементов, настроил паузы и переходы.","result":"Логотип с анимированной типографикой.","poster":"./media/224163605.webp","cats":["motion"],"en":{"title":"Soft Rise","role":"Logo and type animation","task":"Bring a logo and its caption into view together.","work":"I designed the movement from a reference and refined the pauses and transitions.","result":"A logo with animated type."}},{"id":"219399263","slug":"vfx","title":"Эффекты для автообзоров","status":"Не указан","role":"Визуальные эффекты","task":"Собрать в одном ролике эффекты для автомобильных обзоров.","work":"Собрал примеры замены цвета кузова, наложения технических данных и эффекта голограммы.","result":"Подборка автомобильных VFX.","poster":"./media/219399263.webp","cats":["motion","edit"],"en":{"title":"Car Review Effects","role":"Visual effects","task":"Collect visual effects for automotive reviews in one reel.","work":"I combined paint colour changes, technical overlays and a hologram effect.","result":"An automotive effects reel."}}],"parts":[{"id":"tamara","slug":"tamara","title":"Сборы","duration":"0:30","status":"Авторский","task":"Познакомить зрителя с героиней через бытовые детали.","work":"Показываю сумку, помаду и взгляд в зеркало, а выход из квартиры снимаю с точки зрения дверного глазка.","result":"Знакомство с героиней сериала «Грозная бабуля».","series":1,"role":"AI-видео и монтаж","editing":true,"tags":["AI-видео"],"publication":"verified","poster":"./media/tamara.webp","video":"./media/tamara.mp4","en":{"title":"Getting Ready"}},{"id":"skate","slug":"skate","title":"Скейтеры","duration":"0:27","status":"Авторский","task":"Столкнуть два поколения в одной парковой сцене.","work":"Сначала показываю ребят на площадке. Затем перевожу внимание на героиню и её взгляд между плечами скейтеров.","result":"Эпизод авторского сериала «Грозная бабуля».","series":2,"role":"AI-видео и монтаж","editing":true,"tags":["AI-видео"],"publication":"verified","poster":"./media/skate.webp","video":"./media/skate.mp4","en":{"title":"The Skaters"}},{"id":"pharmacy","slug":"pharmacy","title":"Аптека","duration":"0:26","status":"Авторский","task":"Показать встречу с героиней со стороны фармацевта.","work":"Чередую фронтальные планы у окошка с боковыми. Реакцию собеседницы показываю через движение рук.","result":"Эпизод авторского сериала «Грозная бабуля».","series":3,"role":"AI-видео и монтаж","editing":true,"tags":["AI-видео"],"publication":"verified","poster":"./media/pharmacy.webp","video":"./media/pharmacy.mp4","en":{"title":"At the Pharmacy"}},{"id":"bus","slug":"bus","title":"На остановке","duration":"0:21","status":"Авторский","task":"Рассказать историю случайной встречи на остановке.","work":"Использовал перемотку, чтобы вернуться к встрече с прохожим. Акцент в сцене переносится на ящик апельсинов.","result":"Эпизод авторского сериала «Грозная бабуля».","series":4,"role":"AI-видео и монтаж","editing":true,"tags":["AI-видео"],"publication":"verified","poster":"./media/bus.webp","video":"./media/bus.mp4","en":{"title":"The Bus Stop"}},{"id":"clinic","slug":"clinic","title":"Поликлиника","duration":"0:32","status":"Авторский","task":"Передать перемену настроения за стойкой регистратуры.","work":"Перехожу от общего плана к деталям на стойке и крупному плану лица сотрудницы.","result":"Эпизод авторского сериала «Грозная бабуля».","series":5,"role":"AI-видео и монтаж","editing":true,"tags":["AI-видео"],"publication":"verified","poster":"./media/clinic.webp","video":"./media/clinic.mp4","en":{"title":"At the Clinic"}},{"id":"street","slug":"street","title":"Шаурма","duration":"0:51","status":"Авторский","task":"Удержать внимание на героине по ту сторону прилавка.","work":"Выбрал ракурс из киоска. На первом плане готовят шаурму, за стеклом видна реакция Тамары Петровны.","result":"Эпизод авторского сериала «Грозная бабуля».","series":6,"role":"AI-видео и монтаж","editing":true,"tags":["AI-видео"],"publication":"verified","poster":"./media/street.webp","video":"./media/street.mp4","en":{"title":"Shawarma"}}],"groups":[{"slug":"logos","title":"Анимация логотипов","task":"От импульса на кардиограмме до появления знака в луче света.","items":["ghost","airtech","motors","cardinal","shoes","amazing"],"cats":["motion"],"count":"6 работ","poster":"./media/224140689.webp","en":{"title":"Logo Animation","task":"From the pulse of a heartbeat to a logo revealed in a beam of light.","count":"6 projects"}},{"slug":"reels","title":"Reels-серии","task":"Шесть коротких историй о том, как объяснять идеи через движение форм.","items":["reels-1","reels-2","reels-3","reels-4","reels-5","reels-6"],"cats":["motion"],"count":"6 частей","poster":"./media/224231089.webp","en":{"title":"Reels Series","task":"Six short stories told through moving shapes.","count":"6 parts"}},{"slug":"watches","title":"Инфографика для часов","task":"Настройка трёх часовых механизмов крупным планом.","items":["watch-224068341","watch-224067453","watch-224066505"],"cats":["motion"],"count":"3 ролика","poster":"./media/224068341.webp","en":{"title":"Watch Guides","task":"A closer look at setting three different watch movements.","count":"3 videos"}},{"slug":"product","title":"Предметная анимация и реклама","task":"Техника, косметика и часы в предметных сценах.","items":["li-auto","floating-watch","mixit","scarlett","product-loop","az-coffee","garage","guide","tattoo"],"cats":["motion"],"count":"9 работ","poster":"./media/224477917.webp","en":{"title":"Products and Advertising","task":"Technology, cosmetics and watches in motion.","count":"9 projects"}},{"slug":"graphics","title":"Графика и заставки","task":"От титров и интерфейсов до персонажной анимации.","items":["shapes","fox","gorky-park","titles","travel","seismic","dynamic-titles","ui-data","ui","autumn","type","holiday","album","podcast","rise","vfx"],"cats":["motion"],"count":"16 работ","poster":"./media/224311549.webp","en":{"title":"Graphics and Openers","task":"Titles, interfaces, characters and animations.","count":"16 projects"}}]};
+'use strict'
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)], {list,parts,groups}=catalog
+const reduced=matchMedia('(prefers-reduced-motion: reduce)'), mobile=matchMedia('(max-width: 760px)')
+const motionOff=()=>reduced.matches||new URLSearchParams(location.search).has('static')
+const icon=name=>'<svg class="ic" aria-hidden="true"><use href="#i-'+name+'"/></svg>'
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
+const reel=$('#reel'),film=$('#film'),slider=$('.ruler input'),pause=$('.pause'),detail=$('#detail'),player=$('#player'),movie=$('#movie'),zoom=$('#zoom')
+const cursor=$('#cursor'),grid=$('#grid'),works=$('#works')
+const find=slug=>[...list,...parts,...groups].find(p=>p.slug===slug)
+const caseHref=p=>'?case='+p.slug
+const isSeries=p=>p.slug==='ai-character'
+let active='works',limit=10,selected=null,playing=null,visible=true,mayPlay=!motionOff(),anim=0,exitTimer,restoreFocus
+const translations={"Сначала идея.":"Creativity leads.","Потом инструменты.":"Tools follow.","Режиссирую AI-видео, создаю моушен-графику":"I direct AI videos, design motion graphics","и монтирую ролики.":"and edit films.","Язык сайта":"Site language","Грозная бабуля":"Granny Means Business","Грозная бабуля · просмотры шести серий на 16 декабря 2026":"Granny Means Business · views across six episodes as of 16 December 2026","≈509 тыс.":"≈509K","633 731":"633,731","В начало":"Home","К работам":"Back to work","К подборке":"Back to collection","Направления":"Disciplines","Моушн":"Motion","AI-видео":"AI video","Монтаж":"Editing","Обсудить проект":"Let’s talk","Смотреть работы":"View work","Шоурил":"Showreel","Шоурил ’26":"Showreel ’26","Шоурил Alex BeBright без звука":"Alex BeBright showreel without sound","Пауза":"Pause","Запустить шоурил":"Play showreel","Приостановить шоурил":"Pause showreel","Закрыть шоурил":"Close showreel","Позиция в шоуриле":"Showreel timeline","Шоурил на весь экран":"Full-screen showreel","Alex BeBright, в начало":"Alex BeBright, home","Работы":"Work","Фильтр по направлениям":"Filter by discipline","Все":"All","Показать ещё":"Show more","Есть идея для ролика?":"Have a film in mind?","Тамара Петровна":"Tamara Petrovna","Авторский AI-сериал / 6 серий":"Original AI series / 6 episodes","Один суровый взгляд, шесть историй. Тамара Петровна встречает скейтеров, заходит в аптеку и наводит порядок на остановке.":"One fierce stare, six stories. Tamara meets the skaters, visits a pharmacy and sets things straight at the bus stop.","Просмотры шести серий на 16 декабря 2026 года":"Views across six episodes as of 16 December 2026","Смотреть сериал":"Watch the series","Как я работаю":"My process","Сначала решаю, что зритель должен почувствовать. Потом выбираю, как это снять, сгенерировать или анимировать.":"I start with what I want the audience to feel. Then I decide which scenes to shoot, generate or animate.","Задача":"The brief","Обсуждаем аудиторию, площадку и хронометраж. Договариваемся о смете, сроках и порядке правок.":"We discuss the audience, platform and running time, then agree on the budget, schedule and revisions.","Сценарий и раскадровка":"Script and storyboard","Нахожу драматургию, подбираю референсы и собираю ключевые кадры. Показываю, как история будет работать без звука.":"I shape the story, gather references and lay out the key frames to see how the piece works without sound.","Генерация и анимация":"Generation and animation","Создаю сцены и графику. Слежу за внешностью персонажей, светом и движением от кадра к кадру.":"I create the scenes and graphics, keeping characters, lighting and motion consistent from shot to shot.","Монтаж и звук":"Editing and sound","Выстраиваю ритм, свожу музыку, голос и шумы. Готовлю версии под нужные экраны.":"I set the pace, mix the music, dialogue and effects, and deliver a cut for each screen.","Расскажите о задаче — оценю стоимость и срок.":"Tell me about your project for a quote and timeline.","Написать в Telegram":"Message me on Telegram","Наверх ↑":"Back to top ↑","Смотреть":"View","Видеоплеер":"Video player","Назад":"Back","Предыдущая серия":"Previous episode","Следующая серия":"Next episode","Видео не загрузилось.":"The video could not load.","Открыть файл отдельно ↗":"Open the file directly ↗","Материалы проекта":"Project materials","Закрыть":"Close","Озвучка":"Voice-over","Концепт":"Concept","Анимированная обложка":"Animated cover","Обложка":"Cover","Смотреть видео":"Play video","Трасса":"The track","Секундомер":"Stopwatch","Финиш":"Finish","Движение":"Animation","Стрелки набирают обороты, в центре сменяются колесо, секундомер и кубок. Затем шкалы гаснут. Дорожный конус остаётся в кадре и становится частью логотипа.":"As the needles climb, a wheel, a stopwatch and a trophy appear between the gauges. The dashboard fades and the traffic cone becomes part of the logo.","До и после появления графики":"Before and after the graphics","Сравнение автомобилей с размерами":"Two cars with dimensions overlaid","Ведущий рядом с автомобилями до появления размеров":"Host and cars before the graphics appear","До":"Before","После":"After","Положение границы между кадрами":"Slide to compare frames","Два момента одного плана из готового ролика. Передвиньте ползунок, чтобы сравнить кадры.":"Two moments from the same shot in the finished film. Drag the slider to compare them.","Цвет":"Colour","На улице машины почти одного оттенка. Светлые линии остаются заметными и на чёрном кузове, и на сером асфальте. В следующем плане акцент переходит на синий BMW.":"The two cars are nearly the same colour. Bright lines remain visible against dark paint and grey asphalt. The next shot shifts the focus to a blue BMW.","Звук":"Sound","В сцене сравнения ритм задают реплики и жесты ведущего. На проезде BMW точкой склейки становится пересечение кадра — смену плана можно уловить даже без звука.":"The host’s words and gestures set the rhythm of the comparison. The BMW crossing the frame cues the next cut, so the transition reads even on mute.","Смотреть с первой серии":"Watch from episode one","Увеличить обложку":"Enlarge cover","Все серии":"All episodes","Вариант с природным фоном":"Alternative nature background","Вариант с круглым циферблатом":"Round dial variation","Начать с первой серии":"Play from episode one","Смотреть ролик":"Play film","Как я работал":"My approach","Результат":"The result","Просмотры всех шести серий на 16 декабря 2026 года.":"Views across all six episodes as of 16 December 2026.","Подборки по темам":"Browse collections","Подборки":"Collections","Моушн-дизайн":"Motion design","К подборкам":"View collections","Светлая тема":"Light theme","Включить светлую тему":"Switch to light mode","Включить тёмную тему":"Switch to dark mode","AI-креатор, моушн-дизайнер и монтажёр":"AI creator, motion designer and editor","Русский":"Russian"}
+const englishNotes={
+ 'ai-character':{how:'I started with a character sheet of Tamara’s profile, front view, clothes and expression. I checked her features and silhouette against it in every scene. The voice stays the same, but a pause before each line changes the meaning of her stare.',material:[['map','Character sheet · views and expressions']],result:'One heroine across six episodes. The series has 633,731 views on YouTube and about 509,000 on Instagram.'},
+ concert:{how:'I built the sequence around two views: the stage framed by the towers and the faces in the crowd. We start close to two fans in warm light. The camera pulls back to reveal the stage and a sea of glowing phones.',material:[['stage','Stage reference'],['crowd','Audience layout']],result:'A 19-second vertical AI reconstruction. The move from two faces to a wide shot conveys the scale of the concert.'},
+ delivery:{how:'I gathered references, chose a palette and mapped the story across 15 frames. The perfect cake turns out to be a photo on a phone. The real sponge is burnt, and the anniversary is at risk.',material:[['story','The Anniversary · 15-frame storyboard']],result:'A 26-second advertising concept. The delivery arrives just as the audience understands why it matters.'},
+ racing:{heading:'Storyboard and style',how:'I chose the driver’s perspective. The race unfolds between the speedometer and the rev counter, with white markings and red needles against a black dashboard.',result:'A 13-second opener for Moscow Auto Slalom. The sequence moves from the course map to the trophy, then leaves the event name on black.'},
+ 'auto-reviews':{heading:'Footage and pacing',how:'The footage included a presenter, interior details, a side-by-side comparison and driving shots. I held a wide shot for the measurements and timed the graphics to the presenter’s gestures. Shorter driving shots bring the pace back up.',result:'In 87 seconds, we see the cabin, the car next to its rival and the car on the road. The graphics let viewers compare dimensions while the host talks.'}
+}
+const storageKey='alex-bebright-language'
+let language='ru'
+try{if(localStorage.getItem(storageKey)==='en')language='en'}catch{}
+const explicitLanguage=new URL(location.href).searchParams.get('lang')
+if(['ru','en'].includes(explicitLanguage)){language=explicitLanguage;try{localStorage.setItem(storageKey,language)}catch{}}
+const t=ru=>language==='en'?translations[ru]||ru:ru
+const sourceNodes=new WeakMap()
+function localise(root){
+ const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT)
+ while(walker.nextNode()){
+  const node=walker.currentNode
+  if(/^(STYLE|SCRIPT|svg|path)$/i.test(node.parentElement?.tagName))continue
+  const text=sourceNodes.get(node)??node.data
+  const key=text.trim().replace(/\s+/g,' ')
+  if(!Object.hasOwn(translations,key))continue
+  sourceNodes.set(node,text)
+  node.data=language==='en'?text.replace(text.trim(),translations[key]):text
+ }
+ for(const elem of root.querySelectorAll('[aria-label],[alt]')){
+  for(const attr of ['aria-label','alt']){
+   const node=elem.getAttributeNode(attr)
+   if(!node)continue
+   const src=sourceNodes.get(node)??node.value
+   if(!Object.hasOwn(translations,src))continue
+   sourceNodes.set(node,src);node.value=t(src)
+  }
+ }
+ for(const a of root.querySelectorAll('a.contact')){a.setAttribute('aria-label',t('Обсудить проект')+' · Telegram')}
+ for(const b of root.querySelectorAll('[data-lang]'))b.setAttribute('aria-pressed',String(b.dataset.lang===language))
+}
+const allRecords=[...list,...parts,...groups]
+const russian=allRecords.map(p=>Object.fromEntries(Object.keys(p.en).map(k=>[k,p[k]])))
+const originalDescription=$('meta[name=description]').content
+function applyLocale(){
+ const en=language==='en'
+ document.documentElement.lang=language
+ document.title=en?'Alex BeBright — AI video, motion design and editing':'Alex BeBright — AI-видео, моушн-дизайн и монтаж'
+ $('meta[name=description]').content=en?'AI video direction, motion design and editing by Alex BeBright. Watch the original series Granny Means Business, commercial concepts and motion graphics.':originalDescription
+ allRecords.forEach((p,i)=>Object.assign(p,en?p.en:russian[i]))
+ localise(document.body)
+}
+applyLocale()
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-lang]')
+ if(!b||language===b.dataset.lang)return
+ language=b.dataset.lang
+ try{localStorage.setItem(storageKey,language)}catch{}
+ const url=new URL(location.href)
+ if(url.searchParams.has('lang')){url.searchParams.set('lang',language);history.replaceState(history.state,'',url)}
+ const current=selected,offset=detail.scrollTop
+ applyLocale()
+ release(grid);grid.replaceChildren();draw()
+ if(current&&detail.open){removeDetail();caseView(current);detail.scrollTop=offset;detail.querySelector('[data-lang="'+language+'"]')?.focus({preventScroll:true})}
+ paintPause();playback()
+})
+function folderLink(){
+ const folders=$('#folders')
+ const section=$('#folderSection')
+ const visible=active==='motion'||(active==='works'&&limit>10)
+ section.hidden=!visible
+ $('#jump').hidden=!(active==='motion'||active==='works')
+ if(!visible){release(folders);folders.replaceChildren();return}
+ const items=groups.map(g=>{
+  const a=card(g);a.classList.add('folder')
+  const front=document.createElement('div');front.className='tab-folder';front.setAttribute('aria-hidden','true')
+  a.firstElementChild.prepend(front)
+  return a
+ })
+ release(folders);folders.replaceChildren(...items);localise(folders);watchClips(folders)
+}
+$('#jump').onclick=()=>{
+ if($('#folderSection').hidden){limit=16;draw(true)}
+ moveTo($('#folderSection'),true)
+ $('#folderSection h2').focus({preventScroll:true})
+}
+function now(){return document.fullscreenElement}
+function reelPlay(){if(!reel.hasAttribute('src'))reel.src=reel.dataset.src;reel.muted=true;reel.play().catch(()=>{if(reel.paused)paintPause()})}
+function paintPause(){pause.innerHTML=icon(reel.paused?'play':'pause');pause.setAttribute('aria-label',t(reel.paused?'Запустить шоурил':'Приостановить шоурил'))}
+function tick(){cancelAnimationFrame(anim);const t=reel.currentTime||0;$('.ruler').style.setProperty('--pos',t*12.5+'%');slider.value=Math.round(t*100);$('#time').textContent='00:0'+Math.floor(t);if(!reel.paused)anim=requestAnimationFrame(tick)}
+function playback(){
+ const ok=!document.hidden&&!detail.open&&!player.open&&!zoom.open
+ if(ok&&visible&&mayPlay)reelPlay();else reel.pause()
+ document.querySelectorAll('video.preview').forEach(v=>{
+ const allow=(v.closest('dialog')?detail.open&&!player.open&&!zoom.open:ok)&&!document.hidden&&!motionOff()&&v.dataset.seen==='1'&&!film.classList.contains('big')
+ if(!allow){v.pause();return}
+ if(!v.hasAttribute('src'))v.src=v.dataset.src
+ if(v.paused){v.muted=true;v.play().catch(()=>{})}
+ })
+}
+const obs=new IntersectionObserver(items=>{for(const i of items){if(i.target===film)visible=i.isIntersecting;else i.target.dataset.seen=i.isIntersecting?'1':'0'}playback()},{threshold:0})
+obs.observe(film)
+const photos=new IntersectionObserver(items=>{
+ for(const item of items)if(item.isIntersecting&&item.target.isConnected){
+  const img=item.target;img.src=img.dataset.imageSrc;photos.unobserve(img)
+ }
+},{rootMargin:'70px 0px'})
+function watchClips(container){container.querySelectorAll('img[data-image-src]:not([src])').forEach(img=>photos.observe(img));container.querySelectorAll('.preview').forEach(v=>{v.onplaying=()=>v.parentElement?.classList.add('live');obs.observe(v)})}
+function release(container){container.querySelectorAll('img[data-image-src]').forEach(img=>photos.unobserve(img));container.querySelectorAll('video.preview').forEach(v=>{obs.unobserve(v);v.pause();v.removeAttribute('src');v.load()})}
+reel.onplay=()=>{paintPause();tick()};reel.onpause=()=>{paintPause();cancelAnimationFrame(anim)};reel.onseeked=tick
+pause.onclick=()=>{mayPlay=reel.paused;playback()}
+slider.oninput=()=>{if(!reel.hasAttribute('src'))reel.src=reel.dataset.src;reel.currentTime=+slider.value/100;tick()}
+paintPause()
+function showReel(reset){
+ if(film.classList.contains('big')){closeReel();return}
+ if(reset)reel.currentTime=0
+ mayPlay=true;visible=true;film.classList.add('big');$('.expand').innerHTML=icon('close');$('.expand').setAttribute('aria-label',t('Закрыть шоурил'))
+ film.requestFullscreen?.().catch(()=>{});playback();$('.expand').focus({preventScroll:true})
+}
+function closeReel(){film.classList.remove('big');$('.expand').innerHTML=icon('full');$('.expand').setAttribute('aria-label',t('Шоурил на весь экран'));if(now()===film)document.exitFullscreen().catch(()=>{});if(motionOff())mayPlay=false;playback()}
+$('.watch').onclick=()=>showReel(true);$('.expand').onclick=()=>showReel(false)
+document.addEventListener('fullscreenchange',()=>{if(!now()&&film.classList.contains('big'))closeReel()})
+document.addEventListener('visibilitychange',playback)
+reduced.onchange=()=>{mayPlay=!motionOff();if(!mayPlay){reel.pause();reel.removeAttribute('src');reel.load();$$('video.preview[src]').forEach(v=>{v.pause();v.removeAttribute('src');v.load()});$$('.live').forEach(e=>e.classList.remove('live'))}playback()}
+const labels={ai:'AI-видео',motion:'Моушн',edit:'Монтаж'}
+function chips(p){
+ if(p.items)return '<div class="tags"><span>Моушн</span><span>'+p.count+'</span></div>'
+ let tags=p.cats.map(k=>labels[k])
+ if(isSeries(p))tags.push('Озвучка')
+ if(p.slug==='product-loop')tags.push('3D')
+ if(p.status==='Концепт')tags.push('Концепт')
+ if(!p.video&&!isSeries(p))tags.push(posterClass(p)?'Анимированная обложка':'Обложка')
+ return '<div class="tags">'+tags.map(x=>'<span>'+x+'</span>').join('')+'</div>'
+}
+function art(p){
+ const focus=({'ai-character':29,concert:39,delivery:52,coffee:42,ice:53})[p.slug]||50
+ return '<img decoding="async" data-image-src="'+p.poster+'" alt="">'+(p.preview?'<video muted playsinline loop preload="none" aria-hidden="true" class="preview" data-src="'+p.preview+'" style="object-position:50% '+focus+'%"></video>':'')
+}
+function card(p){
+ const a=document.createElement('a');a.className='card';a.href=caseHref(p);a.dataset.key=p.slug
+ a.innerHTML='<div class="tile '+(p.preview?'':p.items?'group':'static')+'">'+(p.items?stack(p):art(p))+'<span class="corner">'+icon('up')+'</span>'+(p.duration?'<span class="length">'+icon('play')+esc(p.duration)+'</span>':'')+'</div><div class="copy">'+chips(p)+'<h3>'+esc(p.title)+'</h3><p>'+esc(p.task)+'</p></div>'
+ const tile=a.firstElementChild
+ tile.onpointermove=e=>{if(e.pointerType!=='mouse'||motionOff())return;cursor.style.left=e.clientX+'px';cursor.style.top=e.clientY+'px';cursor.classList.add('show')}
+ tile.onpointerleave=()=>cursor.classList.remove('show')
+ return a
+}
+function localFile(path){return path}
+function processImage(name){return localFile('./assets/process-'+name+'.webp')}
+const animatePosters=['ghost','airtech','reels-4','reels-6','li-auto','floating-watch','shapes','watch-224068341']
+function posterClass(p){const i=animatePosters.indexOf(p.slug);return i<0?'':' lit style'+i}
+function stack(p){
+ const picks=[p.items[0],p.items[1],p.items[2]]
+ return '<div class="stack">'+picks.map(s=>'<img data-image-src="'+find(s).poster+'" decoding="async" alt="">').join('')+'</div>'
+}
+const scrollMemory=new Map()
+function gallery(p){
+ const entries=p.items.map(s=>find(s))
+ $('#caseBody').innerHTML='<div class="casebar"><button class="back" data-back>'+icon('back')+' '+(history.state?.collection?'К подборке':'К работам')+'</button><div class="language" role="group" aria-label="Язык сайта"><button type="button" data-lang="ru" lang="ru" aria-label="Русский">RU</button><button type="button" data-lang="en" lang="en" aria-label="English">ENG</button></div><a class="contact" target="_blank" rel="noopener" href="https://t.me/Meganers">Обсудить проект '+icon('up')+'</a></div><section class="collection"><div class="small">'+(language==='en'?'Motion':'Моушн')+' &nbsp; / &nbsp; '+p.count+'</div><h2 id="caseTitle">'+esc(p.title)+'</h2><div class="album">'+entries.map(x=>'<a href="'+caseHref(x)+'"><div class="tile'+posterClass(x)+'">'+art(x)+'<span class="corner">'+icon('up')+'</span></div><h3>'+esc(x.title)+'</h3><p>'+(x.video?'Смотреть видео':posterClass(x)?'Анимированная обложка':'Обложка')+'</p></a>').join('')+'</div></section>'
+ localise(detail);detail.showModal();watchClips(detail);playback();detail.scrollTop=scrollMemory.get(p.slug)||0
+}
+function extraStory(p){
+ if(p.slug==='racing'){
+  return '<div class="storyboard">'+['Трасса','Секундомер','Финиш'].map(t).map((name,i)=>'<button class="material" data-image="'+processImage('board'+(i+1))+'"><img src="'+processImage('board'+(i+1))+'" alt="'+name+'"><span>0'+(i+1)+' / '+name+icon('up')+'</span></button>').join('')+'</div><div class="wide-step"><h3>Движение</h3><p>Стрелки набирают обороты, в центре сменяются колесо, секундомер и кубок. Затем шкалы гаснут. Дорожный конус остаётся в кадре и становится частью логотипа.</p></div>'
+ }
+ if(p.slug!=='auto-reviews')return ''
+ return '<div class="edit-step"><h3>До и после появления графики</h3><div class="compare"><img src="'+processImage('after')+'" alt="Сравнение автомобилей с размерами"><img src="'+processImage('before')+'" alt="Ведущий рядом с автомобилями до появления размеров"><span>До</span><span>После</span><i>↔</i><input type="range" min="0" max="100" value="50" aria-label="Положение границы между кадрами"></div><small>Два момента одного плана из готового ролика. Передвиньте ползунок, чтобы сравнить кадры.</small></div><div><h3>Цвет</h3><p>На улице машины почти одного оттенка. Светлые линии остаются заметными и на чёрном кузове, и на сером асфальте. В следующем плане акцент переходит на синий BMW.</p></div><div><h3>Звук</h3><p>В сцене сравнения ритм задают реплики и жесты ведущего. На проезде BMW точкой склейки становится пересечение кадра — смену плана можно уловить даже без звука.</p></div>'
+}
+document.addEventListener('input',e=>{
+ if(e.target.matches('.compare input'))e.target.parentNode.style.setProperty('--wipe',e.target.value+'%')
+})
+const hero=$('#home'),pointer=matchMedia('(hover:hover) and (pointer:fine) and (min-width:761px)')
+function shiftHero(x=0,y=0){
+ const style=hero.style
+ for(const [k,v] of Object.entries({vx:6*x,vy:6*y,tx:-14*x,ty:-14*y}))style.setProperty('--'+k,v+'px')
+}
+hero.addEventListener('pointermove',e=>{
+ if(motionOff()||!pointer.matches||e.pointerType!=='mouse'||film.classList.contains('big'))return
+ const r=hero.getBoundingClientRect()
+ shiftHero((e.clientX-r.left)*2/r.width-1,(e.clientY-r.top)*2/r.height-1)
+})
+hero.addEventListener('pointerleave',()=>shiftHero())
+pointer.addEventListener('change',()=>shiftHero())
+reduced.addEventListener('change',()=>shiftHero())
+const featured=[...list.slice(0,11),...groups]
+const filtered=()=>active==='works'?featured:(active==='edit'?list:featured).filter(p=>p.cats.includes(active))
+function draw(animate=false){
+ cursor.classList.remove('show')
+ const available=filtered(),items=available.filter(x=>!x.items).slice(0,limit),old=new Map($$('.card').map(a=>[a.dataset.key,[a,a.getBoundingClientRect()]]))
+ $('#total').textContent=available.length;$('#more').hidden=active!=='works'||limit>=available.length
+ $$('.filters a,nav a').forEach(a=>a.setAttribute('aria-current',String(a.hash==='#'+active)))
+ const cols=Array.from({length:mobile.matches?1:2},()=>{let col=document.createElement('div');col.className='col';return col})
+ const newCards=items.map((p,i)=>{const el=old.get(p.slug)?.[0]||card(p);cols[i%cols.length].append(el);return el})
+ release(grid);grid.replaceChildren(...cols);localise(grid);watchClips(grid);folderLink()
+ if(animate&&!motionOff())for(const a of newCards){let r=a.getBoundingClientRect(),from=old.get(a.dataset.key)?.[1];if(r.top>innerHeight+200)continue
+ const moving=from&&Math.abs(from.top-r.top)<innerHeight
+ a.animate([moving?{transform:'translate('+(from.left-r.left)+'px,'+(from.top-r.top)+'px)'}:{opacity:0,transform:'translateY(13px)'},{opacity:1,transform:'none'}],{duration:240,easing:'cubic-bezier(.2,.72,.18,1)'})}
+}
+mobile.onchange=()=>draw()
+$('#more').onclick=()=>{const previous=limit;limit+=6;draw(true);const p=filtered()[previous];if(p&&$('#more').matches(':focus-visible'))grid.querySelector('[data-key="'+p.slug+'"]').focus({preventScroll:true})}
+const notes={
+ racing:{heading:'Раскадровка и стиль',how:'Вместо вида трассы с трибуны выбрал точку зрения водителя. Вся гонка помещается между тахометром и спидометром. Белые деления и красные стрелки выделяются на чёрном фоне.',result:'13-секундная заставка «МосАвтоСлалом». Зритель проходит путь от схемы трассы до награды и видит название соревнования на чистом чёрном фоне.'},
+ 'auto-reviews':{heading:'Исходники и ритм',how:'В материале были реплики ведущего, детали салона, сравнение двух машин и проезды. Для объяснения размеров оставил неподвижный общий план. Линии появляются вслед за жестом ведущего. Затем короткие планы проезда возвращают скорость.',result:'За 87 секунд зритель видит автомобиль в салоне, рядом с конкурентом и на дороге. Цифры можно сравнить прямо в кадре, пока ведущий объясняет разницу.'},
+'ai-character':{how:'Начал с карты персонажа. Зафиксировал профиль, анфас, одежду и взгляд. Для каждой сцены сверял лицо и силуэт с этой картой. У Тамары один голос, а пауза перед репликой каждый раз меняет смысл её сурового взгляда.',material:[['map','Карта персонажа · ракурсы и мимика']],result:'Шесть эпизодов с одной героиней. 633 731 просмотр на YouTube и около 509 тысяч в Instagram.'},
+concert:{how:'Собрал два опорных плана — сцену между башнями и лица в толпе. Начал с пары в тёплом свете. Отъезд камеры открывает сцену, затем в кадре остаются сотни светящихся экранов.',material:[['stage','Референс сцены'],['crowd','План зрительного зала']],result:'19-секундная AI-реконструкция для вертикального экрана. Переход от двух зрителей к общему плану передаёт масштаб концерта.'},
+delivery:{how:'Собрал референсы десерта, выбрал палитру и разложил действие по планам. Камера отъезжает от идеального торта — это всего лишь картинка на телефоне. Настоящий корж подгорел, и герою нужно срочно спасать годовщину.',material:[['story','Раскадровка «Годовщина» · 15 кадров']],result:'Рекламный концепт на 26 секунд. Доставка появляется в развязке, когда зритель уже понимает, зачем она нужна.'}
+}
+let depth=0
+function removeDetail(){if(selected?.items)scrollMemory.set(selected.slug,detail.scrollTop);if(detail.open)detail.close();release($('#caseBody'));$('#caseBody').replaceChildren();selected=null}
+function caseView(p){
+ if(selected===p&&detail.open)return
+ removeDetail();selected=p;if(p.items){gallery(p);return}
+ const n=(language==='en'?englishNotes:notes)[p.slug],serial=isSeries(p),v=serial?parts[0]:p
+ const cta='<a class="simple" target="_blank" rel="noopener" href="https://t.me/Meganers">Обсудить проект '+icon('up')+'</a>'
+ const open=v.video?'<button class="frame" data-play="'+v.slug+'" aria-label="'+(serial?'Смотреть с первой серии':'Смотреть видео')+'">'+art(p)+'<span class="play">'+icon('play')+'</span></button>':'<button class="frame still-frame'+posterClass(p)+'" data-image="'+p.poster+'" aria-label="Увеличить обложку">'+art(p)+'</button>'
+ const episodes=serial?'<section class="episodes"><h3>Все серии</h3><div class="episodegrid">'+parts.map(x=>'<a href="'+caseHref(x)+'"><div class="tile"><img src="'+x.poster+'" alt=""><span class="length">'+icon('play')+'</span></div><b>'+x.series+'. '+x.title+'</b><span>'+x.duration+'</span></a>').join('')+'</div></section>':''
+ const material=(n?.material||[]).map(([file,title])=>['./assets/process-'+file+'.webp',title]).concat((p.variants||[]).map(x=>[x.poster,x.title]))
+ const references=material.map(([file,title])=>'<button class="material" data-image="'+file+'"><img loading="lazy" src="'+file+'" alt="'+esc(title)+'"><span>'+esc(title)+icon('up')+'</span></button>').join('')
+ $('#caseBody').innerHTML='<div class="casebar"><button class="back" data-back>'+icon('back')+' '+(history.state?.collection?'К подборке':'К работам')+'</button><div class="language" role="group" aria-label="Язык сайта"><button type="button" data-lang="ru" lang="ru" aria-label="Русский">RU</button><button type="button" data-lang="en" lang="en" aria-label="English">ENG</button></div><a class="contact" target="_blank" rel="noopener" href="https://t.me/Meganers">Обсудить проект '+icon('up')+'</a></div><div class="caseIntro"><div>'+chips(p)+'<h2 id="caseTitle">'+esc(p.title)+'</h2><p>'+esc(p.role)+'</p>'+(v.video?'<button class="simple" data-play="'+v.slug+'">'+(serial?'Начать с первой серии':'Смотреть ролик')+icon('play')+'</button>':'')+'</div>'+open+'</div>'+episodes+'<section class="story"><div><h3>Задача</h3><p>'+esc(p.task)+'</p></div><div><h3>'+(n?.heading||'Как я работал')+'</h3><p>'+esc(n?.how||p.work)+'</p></div>'+extraStory(p)+references+'<div class="result"><h3>Результат</h3><p>'+esc(n?.result||p.result)+'</p>'+(serial?'<small>Просмотры всех шести серий на 16 декабря 2026 года.</small>':'')+cta+'</div></section>'
+ localise(detail);detail.showModal();detail.scrollTop=0;watchClips(detail);playback()
+}
+function stopPlayer(){
+ clearTimeout(exitTimer);$('#outro').hidden=true;movie.pause();movie.removeAttribute('src');movie.load();playing=null
+ if(now()&&player.contains(now()))document.exitFullscreen().catch(()=>{})
+ if(player.open)player.close()
+}
+function play(p,auto=true){
+ if(!p?.video)return
+ clearTimeout(exitTimer);$('#outro').hidden=true;$('#problem').hidden=true;playing=p
+ const s=p.series
+ $('#playing').textContent=s?(language==='en'?'Episode '+s+' of 6 · ':'Серия '+s+' из 6 · ')+p.title:p.title
+ $('.switch').hidden=!s;$('.switch button').disabled=s===1;$('.switch button:last-child').disabled=s===6
+ if(!player.open)player.showModal()
+ movie.poster=p.poster;movie.src=p.video;movie.preload='metadata';playback()
+ if(auto){movie.play().catch(()=>{})}
+}
+movie.onerror=()=>{if(!playing||!movie.hasAttribute('src'))return;$('#problem a').href=playing.video;$('#problem').hidden=false}
+movie.onplay=()=>{clearTimeout(exitTimer);$('#outro').hidden=true}
+movie.onended=()=>{
+ if(!playing)return;const next=parts[playing?.series]
+ const end=()=>{if(next)advance(next);else closeOverlay()}
+ if(motionOff()){end();return}
+ $('#outro').hidden=false;exitTimer=setTimeout(end,2000)
+}
+function advance(p){if(!p)return;history.replaceState({...history.state,player:true},'',caseHref(p));play(p)}
+$('.switch button').onclick=()=>advance(parts[playing.series-2])
+$('.switch button:last-child').onclick=()=>advance(parts[playing.series])
+function showCase(p,auto){
+ cursor.classList.remove('show')
+ if(p.series){caseView(find('ai-character'));play(p,auto);return}
+ if(p.video&&!notes[p.slug]){play(p,auto);return}
+ caseView(p);if(history.state?.player&&p.video)play(p,auto)
+}
+function openItem(p,video=false){
+ if(!detail.open&&!player.open)restoreFocus=document.activeElement
+ const direct=!!(video||p.series||p.video&&!notes[p.slug])
+ history.pushState({fromSite:true,player:direct,parent:detail.open,collection:selected?.items?selected.slug:null},'',caseHref(p))
+ if(video)play(p);else showCase(p,true)
+}
+function closeOverlay(){
+ if(zoom.open){zoom.close();playback();return}
+ const series=playing?.series,wasPlayer=player.open
+ if(wasPlayer)stopPlayer()
+ if(history.state?.fromSite){history.back();return}
+ if(wasPlayer&&series){history.replaceState({},'',caseHref(find('ai-character')));caseView(find('ai-character'))}
+ else{removeDetail();history.replaceState({},'','#'+(active==='works'?'works':active));works.scrollIntoView()}
+ playback()
+}
+for(const d of [player,detail,zoom])d.addEventListener('cancel',e=>{e.preventDefault();closeOverlay()})
+$('#player .back').onclick=closeOverlay;$('#zoom .back').onclick=closeOverlay
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&film.classList.contains('big'))closeReel()})
+function moveTo(el,smooth){
+ const y=el.getBoundingClientRect().top+scrollY,start=scrollY,t=performance.now()
+ cancelAnimationFrame(depth)
+ if(!smooth||motionOff()){scrollTo(0,y);return}
+ function f(n){const k=Math.min((n-t)/240,1);scrollTo(0,start+(y-start)*(1-(1-k)**3));if(k<1)depth=requestAnimationFrame(f)}depth=requestAnimationFrame(f)
+}
+function navigate(smooth=false,back=false){
+ const url=new URL(location.href),slug=url.searchParams.get('case'),p=find(slug),hash=url.hash.slice(1)||'home'
+ if(zoom.open)zoom.close();if(player.open)stopPlayer()
+ if(p){showCase(p,false);playback();return}
+ const modal=detail.open||!!restoreFocus;removeDetail()
+ const next=Object.hasOwn(labels,hash)?hash:'works'
+ if(active!==next){active=next;limit=10;draw(smooth)}
+ if(!back||!modal)moveTo(hash==='home'?$('#home'):['process','contacts'].includes(hash)?$('#'+hash):works,smooth)
+ else if(restoreFocus?.isConnected)restoreFocus.focus({preventScroll:true})
+ restoreFocus=null;playback()
+}
+document.addEventListener('click',e=>{
+ const t=e.target.closest('a,button');if(!t||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||e.button>0)return
+ if(t.hasAttribute('data-back')){closeOverlay();return}
+ if(t.dataset.image){$('#zoom img').src=t.dataset.image;$('#zoom img').alt=t.querySelector('img')?.alt||selected.title;zoom.showModal();playback();return}
+ if(t.dataset.play){openItem(find(t.dataset.play),true);return}
+ const href=t.getAttribute('href')||''
+ if(href.startsWith('?case=')){e.preventDefault();openItem(find(href.slice(6)));return}
+ if(href.startsWith('#')){e.preventDefault();if(location.hash!==href)history.pushState({},'',href);navigate(true)}
+})
+window.addEventListener('popstate',()=>navigate(false,true))
+draw();navigate()
+
+// Keep the theme and the language independent. Storage can be disabled in private windows.
+const lamp = document.querySelector('.bulb-switch')
+const schemeColor = document.querySelector('meta[name="theme-color"]')
+function setTheme(light){
+ const page=document.documentElement
+ page.dataset.theme=light?'light':'dark'
+ lamp.setAttribute('aria-checked',String(light))
+ schemeColor.content=light?'#f8f8fa':'#0b0b0c'
+}
+setTheme(document.documentElement.dataset.theme==='light')
+lamp.addEventListener('click',()=>{
+ const light=document.documentElement.dataset.theme!=='light'
+ setTheme(light)
+ try{localStorage.setItem('alex-bebright-theme',light?'light':'dark')}catch{}
+})
+window.addEventListener('storage',e=>{
+ if(e.key==='alex-bebright-theme')setTheme(e.newValue==='light')
+})
+// Only the inner artwork follows the pointer. The link and its hit area stay put.
+const followMedia=matchMedia('(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)')
+for(const link of document.querySelectorAll('header nav a')){
+ const artwork=link.querySelector('.nav-item')
+ const reset=()=>{artwork.style.removeProperty('--dx');artwork.style.removeProperty('--dy')}
+ link.addEventListener('pointermove',e=>{
+  if(!followMedia.matches||e.pointerType==='touch'||motionOff())return
+  const r=link.getBoundingClientRect()
+  artwork.style.setProperty('--dx',(((e.clientX-r.left)/r.width-.5)*11).toFixed(2)+'px')
+  artwork.style.setProperty('--dy',(((e.clientY-r.top)/r.height-.5)*7).toFixed(2)+'px')
+ })
+ link.addEventListener('pointerleave',reset)
+ link.addEventListener('pointercancel',reset)
+ followMedia.addEventListener('change',reset)
+}
+
+</script>
+</body>
+</html>

@@ -495,12 +495,16 @@ header nav a:focus-visible{border-radius:5px}
 .naCinema{order:-1;width:100%;max-width:min(1400px,130vh);margin:auto}
 .naScene{isolation:isolate;position:relative;overflow:hidden;border-radius:16px;background:#14161c;container-type:inline-size}
 .naSet{display:block;width:100%;height:auto}
-.naGlass{position:absolute;inset:0;clip-path:url(#tvGlass);opacity:0;pointer-events:none;background:radial-gradient(ellipse at 38% 45%,#232a37,#020306 60%)}
-.started .naGlass{opacity:1}
-.naScene .naGlass video{position:absolute;top:20.3%;left:6%;width:63.5%;height:51.8%;object-fit:contain;border-radius:0;background:transparent}
-.naGlass:after{content:'';position:absolute;inset:20% 6% 28% 6%;box-shadow:inset 0 0 1.4cqw #001e38b8;background:linear-gradient(125deg,#bae6ff12,transparent 37%)}
+
+.naGlass{position:absolute;inset:0;clip-path:url(#tvGlass);pointer-events:none}
+.naScreen{position:absolute;left:12%;top:20.62%;width:51%;aspect-ratio:16/9;border-radius:4.5% / 7%;box-shadow:0 0 0 .32cqw #070c10,0 0 0 .45cqw #242d38,0 0 1cqw .7cqw #020509,0 0 0 80cqw #111820}
+.naGlass:before,.naGlass:after{content:'';position:absolute;top:22%;height:48%;width:3.8%;border-radius:.55cqw;background:radial-gradient(circle,#020508 35%,#27313b 43%,transparent 54%) 0 0/.55cqw .55cqw,linear-gradient(#1b232b,#0b1016);box-shadow:inset 0 0 .7cqw .18cqw #080c10,0 .09cqw .08cqw #34404a;z-index:1}
+.naGlass:before{left:6.56%}.naGlass:after{left:64.72%}
+.naScreen:after{content:'';position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 1.3cqw #001e38b8;pointer-events:none}
+.naScene .naScreen video{display:block;width:100%;height:100%;object-fit:contain;border-radius:inherit;opacity:0}
+.started .naScreen video{opacity:1}
 .naGlass video:fullscreen{inset:0;width:100%;height:100%;background:black;object-fit:contain}
-.naPower{position:absolute;inset:20% 30% 28% 6%;display:flex;align-items:flex-end;justify-content:center;padding-bottom:4%;border-radius:10%}
+.naPower{position:absolute;inset:20.62% 37% 28.4% 12%;display:flex;align-items:flex-end;justify-content:center;padding-bottom:4%;border-radius:10%}
 .naPower span{display:inline-flex;align-items:center;gap:8px;color:white;background:#10131dea;border:1px solid #ffffff59;border-radius:32px;padding:.84em 1.45em;font:600 clamp(12px,1.25cqw,18px) Manrope;transition:transform .2s}
 .naPower:hover span{transform:scale(1.05)}.naPower .ic{width:1.1em;height:1.1em;color:#ff584f}
 .started .naPower{align-items:center;padding:0}.started .naPower span{font-size:0;padding:12px;gap:0}.started .naPower .ic{width:20px;height:20px;color:white}.running .naPower span{opacity:0}
@@ -513,15 +517,26 @@ header nav a:focus-visible{border-radius:5px}
 .na.expanded .naCinema{position:fixed;inset:0;z-index:10;background:var(--bg);display:grid;align-content:center;max-width:none}
 @media(max-width:950px){.naLead>div:first-child{display:block}.naLead p,.naLead small{margin-top:12px}.naLead h2{font-size:8vw}}
 @media(max-width:650px){.naScene{border-radius:8px}.na .naLead{padding-top:10px}.naTransport{gap:6px;font-size:11px}.naTransport button{width:28px}.naPower span{font-size:10px;padding:5px 10px;gap:4px}.naPower{padding-bottom:2.6%}.naCh{margin-top:6px}.naCinema{width:calc(100% + 6vw);margin-inline:-3vw}.naKey{height:10%;top:75.5%;width:4.8%}}
-@media(prefers-reduced-motion:no-preference){.started .naGlass{animation:tvOn .33s ease-out}@keyframes tvOn{0%{filter:brightness(2.7);opacity:.25}100%{filter:brightness(1);opacity:1}}}
-.naGlass canvas{position:absolute;left:2%;top:16%;width:72%;height:60%;filter:blur(1.25cqw) brightness(.52)}
-.naScene .naPower{align-items:flex-start;padding:3.05% 0 0}
+@media(prefers-reduced-motion:no-preference){.started .naScreen video{animation:tvOn .33s ease-out}@keyframes tvOn{0%{filter:brightness(2.7);opacity:.25}100%{filter:brightness(1);opacity:1}}}
+
+.naScene .naPower{align-items:flex-start;padding:2.65% 0 0}
 .naScene.started .naPower{align-items:center;padding:0}
 .naPower span{padding:.65em 1.2em}
 .na #naInfo{margin-top:0;padding-top:24px}
 .naPower:focus-visible{outline:none}.naPower:focus-visible span{box-shadow:0 0 0 2px #fff}
-@media(max-width:650px){.naScene .naPower{padding-top:2%}.naScene.started .naPower{padding-top:0}.naPower span{padding:4px 10px}}
-</style>
+@media(max-width:650px){.naScene .naPower{padding-top:1.6%}.naScene.started .naPower{padding-top:0}.naPower span{padding:3px 9px}}
+
+.naScene .naScreen video:fullscreen{border-radius:0;background:black;object-fit:contain}
+.naScope{border-top:1px solid var(--hair);padding:clamp(26px,3.2vw,54px) 0}
+.naScope h3{margin:0 0 26px}
+.naScope ul{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:34px clamp(12px,1.3vw,24px);padding:0;margin:0;list-style:none}
+.naShot{display:flex;align-items:center;height:clamp(42px,4vw,62px)}
+.naShot svg{width:clamp(36px,3.2vw,51px);color:var(--paper);transition:transform .28s}
+.naScope strong{display:block;font-size:clamp(14px,1.1vw,18px);font-weight:600;letter-spacing:-.025em;line-height:1.3;margin:11px 0 0}
+.naScope small{margin:5px 0 0;font-size:12px}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.naScope li:hover svg{transform:scale(1.12) translateY(-2px)}}
+@media(max-width:900px){.naScope ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){.naScope ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}.naScope small{font-size:11px}.naScope strong{margin-top:8px}}</style>
 </head>
 <body>
 <svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><symbol viewBox="0 0 24 24" id="i-arrow"><path d="M5 12h14m-6-6 6 6-6 6" /></symbol><symbol viewBox="0 0 24 24" id="i-up"><path d="M5 19 19 5M6 5h13v13" /></symbol><symbol viewBox="0 0 24 24" id="i-down"><path d="M12 3v18m-7-7 7 7 7-7" /></symbol><symbol viewBox="0 0 24 24" id="i-back"><path d="M20 12H4m7-7-7 7 7 7" /></symbol><symbol viewBox="0 0 24 24" id="i-close"><path d="M5 5l14 14M5 19 19 5" /></symbol><symbol viewBox="0 0 24 24" id="i-full"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6" /></symbol><symbol viewBox="0 0 24 24" id="i-plus"><path d="M12 4v16M4 12h16" /></symbol><symbol viewBox="0 0 24 24" id="i-minus"><path d="M4 12h16" /></symbol><symbol viewBox="0 0 24 24" id="i-pause"><path d="M8 5v14m8-14v14"  stroke-width="3.5"/></symbol><symbol viewBox="0 0 24 24" id="i-next"><path d="m9 5 7 7-7 7" /></symbol><symbol viewBox="0 0 24 24" id="i-prev"><path d="m15 5-7 7 7 7" /></symbol><symbol viewBox="0 0 24 24" id="i-play"><path d="M6 3.8v16.4L20 12Z" fill="currentColor"/></symbol><symbol viewBox="0 0 24 24" id="i-tg"><path d="M21 4 3 11.4l6.2 2.1L17 8l-6 6 6.8 5Z" fill="currentColor"/></symbol></defs></svg>
@@ -963,14 +978,14 @@ function nautoCase(p,cta){
  ['Rough cut','Finding the pace','I built the first cut around the host’s voice, trimmed repetitions and switched to detail shots as each feature came up. I used movement across the frame to connect scenes.'],
  ['Graphics','Giving the series a visual identity','I designed and animated the NAUTO logo, built the intro and closing packshot, and timed the graphics in After Effects to the host’s gestures.'],
  ['Sound','Mixing the soundtrack','I balanced the dialogue and music, then placed sound effects on transitions so the words stayed clear.'],
- ['Finish','Colour and delivery','I matched exposure and colour across shots, checked the timing of titles and sound, and exported the final episodes. I also designed the YouTube thumbnail.']
+ ['Finish','Colour and delivery','I matched exposure and colour across shots, checked the timing of titles and sound, and exported the final episodes. I used AI tools to create the YouTube thumbnail.']
  ]:[
  ['Отбор','Отобрал материал','Просмотрел исходники каждого выпуска. Отметил сильные реплики ведущего, проезды и крупные планы деталей, о которых он говорит.'],
  ['Структура','Выстроил сценарий обзора','Разложил материал по вопросам зрителя. Чем интересна модель? Как она выглядит на фоне конкурентов? Как ведёт себя на дороге?'],
  ['Сборка','Нашёл ритм в черновом монтаже','Собрал основу из речи ведущего, убрал повторы. Под каждую реплику подобрал нужную деталь. Для переходов между сценами использовал движение в кадре.'],
  ['Графика','Разработал и анимировал логотип NAUTO','Создал интро и финальную заставку с логотипом и контактами. В After Effects анимировал инфографику и синхронизировал её с жестами ведущего.'],
  ['Звук','Собрал звуковое оформление','Выровнял громкость речи, свёл голос с музыкой и расставил звуковые акценты на переходах. В центре оставил голос ведущего.'],
- ['Финал','Скорректировал цвет и подготовил выпуски','Выровнял экспозицию и цвет соседних планов. Проверил синхронность звука, длительность титров и экспортировал выпуски. Для публикации на YouTube разработал обложку.']
+ ['Финал','Скорректировал цвет и подготовил выпуски','Выровнял экспозицию и цвет соседних планов. Проверил синхронность звука, длительность титров и экспортировал выпуски. Для обложки YouTube использовал нейросети.']
  ]
  const time=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0')
  const root=$('#caseBody')
@@ -978,14 +993,14 @@ function nautoCase(p,cta){
  <div class="naLead"><div><div class="naLabel"><i></i>${tr('Монтаж  /  Шоурил','Editing  /  Showreel')} &nbsp; 01:27</div>
  <h2 id="caseTitle">NAUTO<br><span>${tr('Автообзоры','Car reviews')}</span></h2>
  <p>${tr('Смонтировал для NAUTO серию автообзоров по 15–30 минут. В шоуриле собрал фрагменты нескольких выпусков. Весь постпродакшн выполнил сам.','This reel brings together excerpts from several 15–30 minute reviews I edited for NAUTO. I handled all post-production, from the first selects to the final mix and colour correction.')}</p>
- <p>${tr('Разработал и анимировал логотип компании, создал интро, инфографику и аутро для всей серии. Для YouTube разработал обложку.','I designed and animated the company logo and created the intro, infographics and outro for the series. I also designed the YouTube thumbnail.')}</p>
- <small>Adobe Premiere Pro &nbsp; / &nbsp; After Effects</small>
- <button class="naCover" data-image="${p.poster}">${tr('Обложка YouTube','YouTube thumbnail')}${icon('up')}</button></div>
+ <p>${tr('Разработал и анимировал логотип компании, создал интро, инфографику и аутро для всей серии.','I designed and animated the company logo and created the intro, infographics and outro for the series.')}</p>
+ <small>Premiere Pro &nbsp; / &nbsp; After Effects &nbsp; / &nbsp; ${tr('Нейросети','AI tools')}</small>
+</div>
 <div class="naCinema">
  <div class="naScene">
  <img class="naSet" src="./assets/media-nauto-tv.webp" width="1672" height="941" alt="">
- <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="tvGlass" clipPathUnits="objectBoundingBox"><path d="M.064,.259 Q.065,.21 .091,.207 C.15,.201 .59,.205 .66,.21 Q.691,.212 .693,.258 Q.697,.40 .694,.61 L.671,.586 Q.666,.584 .658,.587 L.633,.598 Q.628,.6 .629,.609 L.629,.628 L.682,.683 Q.672,.69 .674,.712 C.57,.724 .172,.723 .098,.719 Q.065,.719 .063,.674 Q.057,.472 .064,.259Z"/></clipPath></defs></svg>
- <div class="naGlass"><canvas width="48" height="27" aria-hidden="true"></canvas><video playsinline preload="metadata" src="${p.video}" aria-label="${tr('Шоурил NAUTO','NAUTO showreel')}"></video></div>
+ <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="tvGlass" clipPathUnits="objectBoundingBox"><path d="M.056,.198 Q.057,.184 .072,.184 L.686,.188 Q.709,.189 .707,.234 L.706,.608 L.694,.61 L.671,.586 Q.666,.584 .658,.587 L.633,.598 Q.628,.6 .629,.609 L.629,.628 L.682,.683 Q.672,.69 .674,.712 L.693,.734 L.063,.74 Q.048,.739 .048,.696 Z"/></clipPath></defs></svg>
+ <div class="naGlass"><div class="naScreen"><video playsinline preload="metadata" src="${p.video}" aria-label="${tr('Шоурил NAUTO','NAUTO showreel')}"></video></div></div>
  <button class="naPower" data-tv="toggle"><span>${icon('play')} ${tr('Смотреть','Play')} · 1:27</span></button>
  ${[tr('Тише','Volume down'),tr('Громче','Volume up'),tr('Стоп','Stop'),tr('Назад на 10 секунд','Back 10 seconds'),tr('Вперёд на 10 секунд','Forward 10 seconds')].map((txt,i)=>`<button class="naKey" data-tv="${['down','up','stop','prev','next'][i]}" style="--key:${i}" title="${txt}" aria-label="${txt}"></button>`).join('')}
  </div>
@@ -996,17 +1011,13 @@ function nautoCase(p,cta){
  <button data-tv="full" aria-label="${tr('На весь экран','Full screen')}">${icon('full')}</button>
  </div>
  <div class="naCh">${chapters.map(([s,r,e])=>`<button data-sec="${s}"><b>${time(s)}</b>${en?e:r}</button>`).join('')}</div></div></div>
+ ${nautoScope(en)}
  <section><div class="naLabel">01 &nbsp; / &nbsp; ${tr('Монтажный таймлайн','Editing timeline')}</div><h3>${tr('Как я собирал выпуск','How I built each episode')}</h3>
  <div class="naTracks" role="group" aria-label="${tr('Этапы работы','Workflow steps')}"><div class="naTicks"></div>
  ${['V2','V1','A1'].map((k,i)=>`<span style="grid-row:${i+2}">${k}</span>`).join('')}
  ${process.map(([label],i)=>`<button style="--row:${[3,3,3,2,4,3][i]};--col:${i+2}" data-phase="${i}" aria-controls="naInfo"><b>0${i+1}</b>${label}</button>`).join('')}<i></i></div>
  <div id="naInfo" aria-live="polite"></div></section>
- <section class="naCompare"><div><div class="naLabel">02 &nbsp; / &nbsp; ${tr('Разбор сцены','Scene breakdown')} &nbsp; 00:54</div><h3>${tr('Когда оставить общий план?','When should a wide shot hold?')}</h3>
- <p>${tr('У Mercedes и Audi разница в длине всего один миллиметр. Я оставил обе машины в кадре и вывел размеры по очереди, вслед за жестами ведущего. Так у зрителя есть время сравнить цифры. На проезде синего BMW монтаж снова ускоряется.','The Mercedes and Audi differ in length by just one millimetre. I held both cars in the frame and revealed each measurement as the host pointed. Once the viewer has time to compare the figures, the edit picks up with the blue BMW.')}</p>
- <button class="simple" data-sec="54">${tr('Смотреть с 0:54','Play from 0:54')}${icon('play')}</button></div>
- <div><div class="compare"><img loading="lazy" src="${processImage('after')}" alt="${tr('Размеры автомобилей','Car dimensions')}"><img loading="lazy" src="${processImage('before')}" alt="${tr('Общий план','Wide shot')}"><span>${tr('До','Before')}</span><span>${tr('После','After')}</span><i>↔</i><input type="range" min="0" max="100" value="50" aria-label="${tr('Сравнить два момента сцены','Compare two moments in the scene')}"></div>
- <small>${tr('Передвинь ползунок, чтобы сравнить два момента одного плана.','Drag to compare two moments from the same shot.')}</small></div></section>
- <section class="naEnd"><div><div class="naLabel">03 &nbsp; / &nbsp; ${tr('Результат','Outcome')}</div><p>${tr('Выпуски объединили общие заставки, логотип и графика. Клиент отметил чистый монтаж, ритм и понятную подачу характеристик.','The logo, titles and graphics gave the series a consistent look. The client highlighted the clean cuts, pacing and clarity of the technical comparisons.')}</p></div>${cta}</section>
+ <section class="naEnd"><div><div class="naLabel">02 &nbsp; / &nbsp; ${tr('Результат','Outcome')}</div><p>${tr('Выпуски объединили общие заставки, логотип и графика. Клиент отметил чистый монтаж, ритм и понятную подачу характеристик.','The logo, titles and graphics gave the series a consistent look. The client highlighted the clean cuts, pacing and clarity of the technical comparisons.')}</p></div>${cta}</section>
  </article>`)
  const area=root.querySelector('.na'),video=area.querySelector('video'),tracks=area.querySelector('.naTracks')
  function stage(i){
@@ -1019,14 +1030,6 @@ function nautoCase(p,cta){
  const marks=[...area.querySelectorAll('.naCh button')]
  const scene=area.querySelector('.naScene'),bar=area.querySelector('.naTransport'),seek=bar.querySelector('input'),sound=bar.querySelector('[data-tv=sound]')
  const power=scene.querySelector('.naPower'),toggle=bar.querySelector('[data-tv=toggle]')
- const ambient=scene.querySelector('canvas').getContext('2d')
- let lastFrame=0
- function reflect(ts){
-  if(video.paused||!area.isConnected||motionOff())return
-  if(ts-lastFrame>85&&video.readyState>=2){ambient?.drawImage(video,0,0,48,27);lastFrame=ts}
-  requestAnimationFrame(reflect)
- }
- video.onplaying=()=>requestAnimationFrame(reflect)
  function paint(){
   const paused=video.paused,muted=video.muted||video.volume===0
   const label=paused?tr('Смотреть шоурил','Play showreel'):tr('Пауза','Pause')
@@ -1075,6 +1078,22 @@ function nautoCase(p,cta){
    if(rect.top<72||rect.bottom>innerHeight)scene.scrollIntoView({block:'center',behavior:motionOff()?'instant':'smooth'})
   }
  }
+}
+function nautoScope(en){
+ const items=[
+  [0,'Монтаж','Editing','M3 5h9v6H3z M3 15h6v6H3z M12 15h17v6H12z M15 5h14v6H15z','M10.5 13v12m-2 0h4'],
+  [0,'Переходы','Transitions','M12 6H4v20h8m8-20h8v20h-8M9 16h14m-4-4 4 4-4 4','M18 3l-5 26'],
+  [0,'Саунд-дизайн','Sound design','M3 14v4m4-9v14m5-18v22m9-18v14m4-11v8m4-6v4','M16.5 2v28'],
+  [0,'Цветокоррекция','Colour correction','M16 3a13 13 0 1 0 .1 0M16 16L5 9.5M16 16v13M16 16l11-6.5','M16 7a9 9 0 0 1 7.8 4.5M16 7a9 9 0 0 0-7.8 4.5'],
+  [1,'Дизайн и анимация логотипа','Logo design and animation','M4 5h24M4 24C4 0 28 0 28 24M2 24h5v5H2zM25 24h5v5h-5z','M13 2h6v6h-6zM16 12v11m-4-4 4 4 4-4'],
+  [1,'Интро','Intro','M14 5h14v22H14 M19 9h5M19 23h5','M2 16h18m-5-5 5 5-5 5'],
+  [1,'Аутро','Outro','M18 5H4v22h14M8 9h5M8 23h5','M12 16h17m-5-5 5 5-5 5'],
+  [1,'Моушн-графика','Motion graphics','M16 3 29 16 16 29 3 16Z M2 5h6M2 10h3','M16 10 22 16 16 22 10 16Z'],
+  [1,'Инфографика','Infographics','M3 27h26M6 23v-6h4v6M14 23V12h4v11M22 23V8h4v15','M5 12 14 6l5 1 8-5'],
+  [2,'Обложка YouTube','YouTube thumbnail','M15 6H3v20h26V15M3 23l8-8 7 7 4-4 7 6','M24 2Q24 9 17 9Q24 9 24 16Q24 9 31 9Q24 9 24 2Z']
+ ]
+ const tool=['Premiere Pro','After Effects',en?'AI tools':'Нейросети']
+ return `<div class="naScope"><h3>${en?'My work on the series':'Что входило в проект'}</h3><ul>${items.map(([app,ru,eng,base,accent])=>`<li><div class="naShot"><svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.85"><path d="${base}"/><path stroke="#ff5347" stroke-width="2.35" d="${accent}"/></svg></div><strong>${en?eng:ru}</strong><small>${tool[app]}</small></li>`).join('')}</ul></div>`
 }
 </script>
 </body>

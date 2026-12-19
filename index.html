@@ -7,8 +7,17 @@
 <script>
 try{if(localStorage.getItem('alex-bebright-theme')==='light')document.documentElement.dataset.theme='light'}catch{}
 </script>
-<title>Alex BeBright — AI-видео, моушен-дизайн и монтаж</title>
-<meta name="description" content="Портфолио Alex BeBright. Режиссура AI-видео, моушен-дизайн и монтаж. Авторский мини-сериал «Грозная бабуля», реклама, заставки и предметная анимация.">
+<title>Alex BeBright (Alex B Bright) — AI-видео, моушн-дизайн и монтаж</title>
+<meta name="description" content="Портфолио Alex BeBright (Alex B Bright). Смотрите шоурил, AI-видео, рекламные ролики, заставки и анимацию. Обсудить проект можно в Telegram.">
+<link rel="canonical" href="https://alexbebright.com/">
+<meta name="author" content="Alex BeBright">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Alex BeBright">
+<meta property="og:title" content="Alex BeBright (Alex B Bright) — AI-видео, моушн-дизайн и монтаж">
+<meta property="og:description" content="Портфолио Alex BeBright (Alex B Bright). Смотрите шоурил, AI-видео, рекламные ролики, заставки и анимацию. Обсудить проект можно в Telegram.">
+<meta property="og:url" content="https://alexbebright.com/">
+<meta property="og:image" content="https://alexbebright.com/assets/reels-poster.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://alexbebright.com/#site","url":"https://alexbebright.com/","name":"Alex BeBright","alternateName":"Alex B Bright","inLanguage":["ru","en"],"creator":{"@id":"https://alexbebright.com/#alex"}},{"@type":"Person","@id":"https://alexbebright.com/#alex","name":"Alex BeBright","alternateName":"Alex B Bright","url":"https://alexbebright.com/","jobTitle":"Моушн-дизайнер, AI-креатор и монтажёр","sameAs":["https://t.me/Meganers"]}]}</script>
 <link rel="icon" href="./assets/brand-favicon.svg">
 <link rel="preload" as="image" href="./assets/reels-poster.webp" fetchpriority="high">
 <link rel="preload" as="font" crossorigin href="./assets/manrope-latin-wght-normal-B6Sd7_ZV.woff2" type="font/woff2">
@@ -798,7 +807,7 @@ a.brandName:is(:hover,:focus-visible){transform:translateY(-3px);box-shadow:0 0 
 <section class="hero" id="home" aria-labelledby="title">
 <!-- Шоурил 1:1. Замените reels/showreel.mp4 и reels/poster.webp. Ключевой объект держите в центре. -->
 <div class="film" id="film">
-<video id="reel" poster="./assets/reels-poster.webp" muted playsinline loop preload="none" data-src="./assets/reels-showreel.mp4" aria-label="Шоурил Alex BeBright без звука"></video>
+<video id="reel" poster="./assets/reels-poster.webp" muted playsinline loop preload="none" data-src="./alex-bebright-reel.mp4" aria-label="Шоурил Alex BeBright без звука"></video>
 <div class="shade"></div>
 <div class="transport">
  <button class="pause" aria-label="Пауза" type="button"><svg class="ic" aria-hidden="true"><use href="#i-pause"/></svg></button>
@@ -864,7 +873,7 @@ a.brandName:is(:hover,:focus-visible){transform:translateY(-3px);box-shadow:0 0 
 <footer id="contacts">
 <p>Расскажите о задаче — оценю стоимость и срок.</p>
 <a href="https://t.me/Meganers" target="_blank" rel="noopener">Написать в Telegram <svg class="ic" aria-hidden="true"><use href="#i-up"/></svg></a>
-<div><span>© Alex BeBright 2026</span><a href="#home">Наверх ↑</a></div>
+<div><span>© Alex BeBright · Alex B Bright 2026</span><a href="#home">Наверх ↑</a></div>
 </footer>
 <div id="cursor" aria-hidden="true">Смотреть</div>
 <dialog id="detail" aria-labelledby="caseTitle"><div id="caseBody"></div></dialog>
@@ -1215,8 +1224,8 @@ if(location.protocol.startsWith('http'))fetch('./series-views.json',{cache:'no-s
 function applyLocale(){
  const en=language==='en'
  document.documentElement.lang=language
- document.title=en?'Alex BeBright — AI video, motion design and editing':'Alex BeBright — AI-видео, моушн-дизайн и монтаж'
- $('meta[name=description]').content=en?'AI video direction, motion design and editing by Alex BeBright. Watch the original series Granny Means Business, commercial concepts and motion graphics.':originalDescription
+ document.title=en?'Alex BeBright (Alex B Bright) — AI video, motion design and editing':'Alex BeBright (Alex B Bright) — AI-видео, моушн-дизайн и монтаж'
+ $('meta[name=description]').content=en?'AI video direction, motion design and editing by Alex BeBright (Alex B Bright). Watch the original series Granny Means Business, commercial concepts and motion graphics.':originalDescription
  allRecords.forEach((p,i)=>Object.assign(p,en?p.en:russian[i]))
  localise(document.body)
  $('#clients').innerHTML='<h2>'+(en?'Clients':'С кем я работал')+'</h2><div>'+Object.values(brandRoutes).map(clientMark).join('')+'</div>'

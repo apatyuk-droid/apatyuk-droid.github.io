@@ -892,7 +892,7 @@ html[lang=ru] .services [lang=en],html[lang=en] .services [lang=ru]{display:none
 <footer id="contacts">
 <p>Расскажите о задаче — оценю стоимость и срок.</p>
 <a href="https://t.me/Meganers" target="_blank" rel="noopener">Написать в Telegram <svg class="ic" aria-hidden="true"><use href="#i-up"/></svg></a>
-<div><span>© Alex BeBright · Alex B Bright 2026</span><a href="#home">Наверх ↑</a></div>
+<div><span>© Alex BeBright 2026</span><a href="#home">Наверх ↑</a></div>
 </footer>
 <div id="cursor" aria-hidden="true">Смотреть</div>
 <dialog id="detail" aria-labelledby="caseTitle"><div id="caseBody"></div></dialog>
@@ -1206,6 +1206,7 @@ function localise(root){
  for(const a of root.querySelectorAll('a.contact')){a.setAttribute('aria-label',t('Обсудить проект')+' · Telegram')}
  for(const b of root.querySelectorAll('[data-lang]'))b.setAttribute('aria-pressed',String(b.dataset.lang===language))
 }
+list.push({"slug":"ember","title":"EMBER No.7","duration":"0:21","cats":["ai"],"status":"Авторский","poster":"./ember.webp","preview":"./ember-hover.mp4","video":"./ember.mp4","role":"Парфюмерная AI-реклама · Концепт","summary":"Янтарный свет, стекло и тени в авторской AI-рекламе парфюма.","task":"EMBER No.7 — вымышленный парфюмерный бренд, созданный для авторского рекламного проекта.","work":"Я разработал визуальную концепцию, создал кадры с помощью AI и собрал их в кинематографичный продуктовый ролик.","result":"Тепло амбры передано через глубокие тени, янтарный свет и крупные планы стеклянного флакона.","en":{"title":"EMBER No.7","role":"Cinematic AI Perfume Ad (Concept)","summary":"A cinematic AI fragrance ad built around amber light, glass and shadow.","task":"EMBER No.7 is a fictional fragrance brand created for a self-initiated advertising concept.","work":"I developed the visual direction, created the AI-generated imagery, and edited it into a cinematic product film.","result":"The film translates the warmth of amber into a visual language of deep shadows, warm light, and close-ups of the glass bottle."}})
 const allRecords=[...list,...parts,...groups,...nikaFilms]
 const russian=allRecords.map(p=>Object.fromEntries(Object.keys(p.en).map(k=>[k,p[k]])))
 const originalDescription=$('meta[name=description]').content
@@ -1346,7 +1347,7 @@ function card(p){
  if(p.slug==='auto-reviews')p={...p,poster:'./assets/media-nauto-tv.webp',preview:'./auto-reviews-hover.mp4'}
  if(p.slug==='speedster')p={...p,poster:'./speed-track.jpg',preview:'./speedster-track-hover.mp4'}
  const a=document.createElement('a');a.className='card';a.href=caseHref(p);a.dataset.key=p.slug
- a.innerHTML='<div class="tile '+(p.preview?'':p.items?'group':'static')+'">'+(p.items?stack(p):art(p))+'<span class="corner">'+icon('up')+'</span>'+(p.duration?'<span class="length">'+icon('play')+esc(p.duration)+'</span>':'')+'</div><div class="copy">'+chips(p)+'<h3>'+esc(p.title)+'</h3><p>'+esc(p.task)+'</p></div>'
+ a.innerHTML='<div class="tile '+(p.preview?'':p.items?'group':'static')+'">'+(p.items?stack(p):art(p))+'<span class="corner">'+icon('up')+'</span>'+(p.duration?'<span class="length">'+icon('play')+esc(p.duration)+'</span>':'')+'</div><div class="copy">'+chips(p)+'<h3>'+esc(p.title)+'</h3><p>'+esc(p.summary||p.task)+'</p></div>'
 
  const tile=a.firstElementChild
  const clip=tile.querySelector('video.preview')
@@ -1407,7 +1408,7 @@ const featured=[...list.slice(0,15),...groups]
 const collections={
  motion:['album','nda','podcast','seismic','amazing','transitions','pens'],
  edit:['auto-reviews','speedster','cocktails'],
- ai:['ai-character','concert','winter','coffee','delivery']
+ ai:['ai-character','concert','winter','coffee','delivery','ember']
 }
 const filtered=()=>active==="brand-nika"?nikaFilms:Object.hasOwn(brandRoutes,active)?list.filter(p=>clients[p.slug]===brandRoutes[active]):collections[active]?.map(find)??(active==='works'?['ai','motion','edit'].flatMap(k=>collections[k].map(find)):featured.filter(p=>p.cats.includes(active)))
 function draw(animate=false){
@@ -1435,7 +1436,7 @@ function draw(animate=false){
 }
 mobile.onchange=()=>draw();matchMedia('(min-width:1101px)').onchange=()=>draw()
 $('#more').onclick=()=>{const previous=limit;limit+=6;draw(true);const p=filtered()[previous];if(p&&$('#more').matches(':focus-visible'))grid.querySelector('[data-key="'+p.slug+'"]').focus({preventScroll:true})}
-const notes={
+const notes={ember:{},
  racing:{heading:'Раскадровка и стиль',how:'Вместо вида трассы с трибуны выбрал точку зрения водителя. Вся гонка помещается между тахометром и спидометром. Белые деления и красные стрелки выделяются на чёрном фоне.',result:'13-секундная заставка «МосАвтоСлалом». Зритель проходит путь от схемы трассы до награды и видит название соревнования на чистом чёрном фоне.'},
  'auto-reviews':{},
 'ai-character':{how:'Начал с карты персонажа. Зафиксировал профиль, анфас, одежду и взгляд. Для каждой сцены сверял лицо и силуэт с этой картой. У Тамары один голос, а пауза перед репликой каждый раз меняет смысл её сурового взгляда.',material:[['map','Карта персонажа · ракурсы и мимика']],result:'Восемь эпизодов с одной героиней. 1 361 943 просмотр на YouTube и около 614 тысяч в Instagram.'},

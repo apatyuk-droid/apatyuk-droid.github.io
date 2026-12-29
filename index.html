@@ -1587,22 +1587,37 @@ function yoTimeline(en){
   const img=new Image();img.alt='';img.className='yoLead';img.src='data:image/webp;base64,'+src
   img.decode().catch(()=>{});return img
  })
- let pending=null
+ const filmBox=video.parentElement
+ chapterFrames.forEach(img=>{img.style.visibility='hidden';img.style.zIndex='3';filmBox.append(img)})
+ let pending=null,sequence=0,callback
  function jump(i){
-  const frame=scenes[i][0],img=chapterFrames[i]
-  pending?.remove();pending=img;video.after(img)
-  video.pause()
-  const reveal=()=>{if(pending===img){img.remove();pending=null}}
-  video.onseeked=()=>{
-   if(video.seeking||Math.abs(video.currentTime*24-frame)>2)return
-   video.onseeked=sync;sync()
-   if(video.requestVideoFrameCallback)video.requestVideoFrameCallback((_,meta)=>{
-    if(meta.mediaTime*24>=frame-.01)reveal()
-   })
-   video.play().catch(reveal)
-   setTimeout(reveal,220)
+  const seq=++sequence,first=scenes[i][0],end=scenes[i+1]?.[0]??967
+  if(callback)video.cancelVideoFrameCallback(callback)
+  if(pending)pending.style.visibility='hidden'
+  pending=chapterFrames[i];pending.style.visibility='visible'
+  video.style.opacity='0'
+  const reveal=()=>{
+   if(seq!==sequence||!pending)return
+   video.style.opacity=''
+   pending.style.visibility='hidden';pending=null
   }
-  video.currentTime=(frame+.5)/24;sync()
+  const ready=(_,meta)=>{
+   if(seq!==sequence||!pending)return
+   const frame=Math.round(meta.mediaTime*24)
+   if(!video.seeking&&frame>=first&&frame<end)reveal()
+   else callback=video.requestVideoFrameCallback(ready)
+  }
+  video.onseeked=()=>{
+   sync()
+   if(seq!==sequence||video.seeking)return
+   video.onseeked=sync
+   if(!video.requestVideoFrameCallback)requestAnimationFrame(()=>requestAnimationFrame(reveal))
+   else setTimeout(()=>{if(seq===sequence&&pending&&video.readyState>=2&&!video.seeking&&video.currentTime>=first/24)reveal()},400)
+  }
+  video.currentTime=(first+1.5)/24
+  if(video.requestVideoFrameCallback)callback=video.requestVideoFrameCallback(ready)
+  sync()
+  video.play().catch(reveal)
  }
  const buttons=[...nav.children]
  const explain=i=>{hint.textContent=scenes[i][en?4:3]}
@@ -1615,7 +1630,8 @@ function yoTimeline(en){
  buttons.forEach((b,i)=>{
   b.onpointerenter=b.onfocus=()=>explain(i)
   b.onpointerleave=b.onblur=()=>explain(active)
-  b.onclick=()=>jump(i)
+  let pressed=0; b.onpointerdown=e=>{if(e.pointerType==='mouse'&&e.button===0){pressed=performance.now();jump(i)}}
+  b.onclick=e=>{if(!e.detail||!pressed||performance.now()-pressed>1500)jump(i);pressed=0}
  })
  video.ontimeupdate=video.onseeked=sync;sync()
  if(video.requestVideoFrameCallback){
@@ -1659,7 +1675,7 @@ function yoCase(p){
   return '<section><h3>'+l[i]+'</h3><div class="yoCopy">'+blocks.map(t=>'<p>'+(i===7?t.replace(/(?:0[.,]5|8) (?:см|cm)/g,'<strong class="yoMeasure">$&</strong>'):t)+'</p>').join('')+'</div></section>'
  }
  $('#caseBody').insertAdjacentHTML('beforeend',`<article class="yo">
- <div class="yoFilm"><video controls playsinline preload="metadata" poster="${root}poster.jpg" src="${p.video}" aria-label="YO Mobile"></video></div><div class="yoNav" role="group" aria-label="${en?"Film chapters":"Сцены фильма"}"></div><div class="yoHint" id="yoHint"></div>
+ <div class="yoFilm"><video controls playsinline preload="auto" poster="${root}poster.jpg" src="./yo-stream.mp4" aria-label="YO Mobile"></video></div><div class="yoNav" role="group" aria-label="${en?"Film chapters":"Сцены фильма"}"></div><div class="yoHint" id="yoHint"></div>
  <div class="yoHead"><div>${chips(p)}<h2 id="caseTitle">YO Mobile</h2>${p.sub}</div><div><p>${p.role}</p><small>C++ / AI / After Effects</small></div></div>
  ${row(0)}<h2>${l[2]}</h2><section class="yoStart"><h3>${en?'01 · Script and car design':'01 · Сценарий и дизайн автомобиля'}</h3>
 <div class="yoSteps">

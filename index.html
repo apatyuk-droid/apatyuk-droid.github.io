@@ -875,8 +875,11 @@ html[lang=ru] .services [lang=en],html[lang=en] .services [lang=ru]{display:none
 .yoMeter b,.yoMeter i,.yoMeter input{position:absolute;inset:0 auto 0 0;width:1.5px;background:#ffad6d}
 .yoMeter i{left:var(--cursor);background:#ff3838;z-index:1;width:2px;transform:translateX(-50%);pointer-events:none}
 .yoMeter input{width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:2}
-.yoMeter i:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:16px;height:14px;clip-path:polygon(0 0,100% 0,100% 42%,50% 100%,0 42%);background:#ff3838}
-.yoMeter:has(input:focus-visible) i:before{transform:translateX(-50%) scale(1.3)}
+.yoMeter i:before{content:"";position:absolute;top:-9px;left:50%;transform:translateX(-50%);width:10px;height:9px;clip-path:polygon(0 0,100% 0,50% 100%);background:#ed4646}
+.yoMeter i{z-index:3;background:#ed4646;touch-action:none}
+.yoMeter i:after{content:"";position:absolute;left:50%;top:-24px;width:32px;height:34px;transform:translateX(-50%);pointer-events:auto;cursor:grab;touch-action:none}
+.yoMeter i:active:after{cursor:grabbing}
+.yoMeter:has(input:focus-visible) i:before{transform:translateX(-50%) scale(1.1)}
 [data-theme=light] .yoEdit:not(:fullscreen) .yoLegend{color:#176461}
 [data-theme=light] .yoEdit:not(:fullscreen) .yoMeter path{stroke:#23807b}
 [data-theme=light] .yoEdit:not(:fullscreen) .yoCuts{color:#ad4b0b}
@@ -890,7 +893,7 @@ html[lang=ru] .services [lang=en],html[lang=en] .services [lang=ru]{display:none
 .yoTransport,.yoKeys{display:flex;align-items:center;gap:12px}
 .yoTransport .yoMeter{flex:1;background:transparent;margin:22px 8px 12px;overflow:visible}
 .yoMeter b{top:68%;bottom:4%;width:2px}
-.yoMeter i{width:2px}
+.yoMeter i{width:1px}
 .yoEdit button,.yoKeys button{display:grid;place-items:center;border:1px solid #ffffff54;background:#0d191dce;border-radius:50%;width:44px;height:44px;color:white;cursor:pointer}
 .yoEdit button:hover{color:#62d6d5;border-color:currentColor}
 .yoExpand{position:absolute;right:10px;bottom:10px}
@@ -1697,6 +1700,20 @@ function yoEdit(en,scenes){
  slider.setAttribute('aria-valuetext',label.textContent)
  }
  slider.oninput=()=>{film.pause();show(+slider.value);film.currentTime=(+slider.value+.5)/24}
+ const head=meter.querySelector('i')
+ head.onpointerdown=e=>{
+  if(!e.isPrimary||e.button!==0)return
+  e.preventDefault()
+  head.setPointerCapture(e.pointerId)
+  film.pause()
+  const from=+slider.value,x=e.clientX,width=meter.getBoundingClientRect().width
+  head.onpointermove=move=>{
+   if(move.pointerId!==e.pointerId)return
+   slider.value=Math.round(from+(move.clientX-x)*967/width)
+   slider.oninput()
+  }
+  head.onlostpointercapture=()=>{head.onpointermove=null}
+ }
  const cuts=scenes.slice(1).map(s=>s[0])
  panel.querySelectorAll('.yoCuts button').forEach((b,i)=>b.onclick=()=>{
   const now=Math.floor(film.currentTime*24)

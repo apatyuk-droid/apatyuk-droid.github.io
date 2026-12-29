@@ -866,29 +866,35 @@ html[lang=ru] .services [lang=en],html[lang=en] .services [lang=ru]{display:none
 .yoSides{display:grid;grid-template-columns:1fr 1fr;text-align:center;font-size:clamp(12px,1vw,16px);margin:16px 0 10px}.yoSides span:first-child{color:inherit;opacity:.72}.yo .yoCompare video{display:block;width:100%;height:auto;aspect-ratio:32/9;background:black;border-radius:10px}.yoNav button small{font-variant-numeric:tabular-nums}
 
 .yo .yoGraphic{max-width:880px;margin:auto}
-.yoEdit{padding:clamp(10px,2vw,24px);background:#101518;color:#fff;border-radius:14px}
+.yoEdit{color:inherit}
 .yo .yoEdit video{max-width:720px;margin:auto;border-radius:8px;aspect-ratio:16/9}
 .yoMeter{position:relative;margin:20px 0 12px;background:#19272d;overflow:hidden}
 .yoStrip{display:flex;height:clamp(36px,6vw,78px)}
 .yoStrip div{background:url("./YO-site/edits.jpg") no-repeat;background-size:800% 100%}
 .yoMeter svg{width:100%;height:90px;display:block}
 .yoMeter b,.yoMeter i,.yoMeter input{position:absolute;inset:0 auto 0 0;width:1.5px;background:#ffad6d}
-.yoMeter i{left:var(--cursor);background:white;z-index:1;width:3px}
+.yoMeter i{left:var(--cursor);background:#ff3838;z-index:1;width:2px;transform:translateX(-50%);pointer-events:none}
 .yoMeter input{width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:2}
-.yoMeter:focus-within{outline:2px solid white}
+.yoMeter i:before{content:"";position:absolute;top:-12px;left:50%;transform:translateX(-50%);width:16px;height:14px;clip-path:polygon(0 0,100% 0,100% 42%,50% 100%,0 42%);background:#ff3838}
+.yoMeter:has(input:focus-visible) i:before{transform:translateX(-50%) scale(1.3)}
+[data-theme=light] .yoEdit:not(:fullscreen) .yoLegend{color:#176461}
+[data-theme=light] .yoEdit:not(:fullscreen) .yoMeter path{stroke:#23807b}
+[data-theme=light] .yoEdit:not(:fullscreen) .yoCuts{color:#ad4b0b}
+[data-theme=light] .yoEdit:not(:fullscreen) .yoCuts button{background:transparent;border-color:currentColor}
+[data-theme=light] .yoEdit:not(:fullscreen) output{color:#161616}
 .yoLegend{display:flex;flex-wrap:wrap;gap:8px 18px;color:#62d6d5;font-size:14px}
 .yoLegend span+span{color:#ffad6d}
 .yoLegend output{margin-left:auto;color:white;font-variant-numeric:tabular-nums}
 .yoStrip div{position:relative;overflow:hidden;background:none}.yo .yoStrip img{position:absolute;width:800%;max-width:none;top:50%;transform:translateY(-50%);min-height:100%}
 .yoScreen,.yoXray{position:relative}
 .yoTransport,.yoKeys{display:flex;align-items:center;gap:12px}
-.yoTransport .yoMeter{flex:1;background:transparent;margin:12px 0}
+.yoTransport .yoMeter{flex:1;background:transparent;margin:22px 8px 12px;overflow:visible}
 .yoMeter b{top:68%;bottom:4%;width:2px}
 .yoMeter i{width:2px}
 .yoEdit button,.yoKeys button{display:grid;place-items:center;border:1px solid #ffffff54;background:#0d191dce;border-radius:50%;width:44px;height:44px;color:white;cursor:pointer}
 .yoEdit button:hover{color:#62d6d5;border-color:currentColor}
 .yoExpand{position:absolute;right:10px;bottom:10px}
-.yoEdit:fullscreen{display:flex;flex-direction:column;justify-content:center;border-radius:0}
+.yoEdit:fullscreen{background:#080808;color:white;padding:16px;display:flex;flex-direction:column;justify-content:center;border-radius:0}
 .yo .yoEdit:fullscreen video{max-width:none;max-height:calc(100dvh - 190px);object-fit:contain;background:black}
 .yoPlans,.yoParts{margin:32px auto;max-width:1060px}
 .yoPlans img,.yoXray,.yo .yoOutro{border-radius:12px;overflow:hidden}

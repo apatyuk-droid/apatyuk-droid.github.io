@@ -815,6 +815,116 @@ html{scroll-padding-top:var(--head-space)}
 .services a:hover{color:var(--signal)}
 html[lang=ru] .services [lang=en],html[lang=en] .services [lang=ru]{display:none}
 @media(max-width:760px){.services div{grid-template-columns:1fr;gap:0}}
+[data-key=yo] .tile :is(img,video){object-position:67% center}
+.yo{width:min(90%,1240px);margin:auto;padding:0 0 9vh}
+.yoFilm,.yo figure button{display:block;position:relative;width:100%;overflow:hidden;border-radius:12px}
+.yoFilm{max-width:1060px;margin:auto}
+.yo img,.yo video{display:block;width:100%;height:auto}
+.yoFilm span{position:absolute;bottom:6%;left:5%;background:#101216e8;border:1px solid #ffffff77;color:white;padding:12px 18px;border-radius:40px;display:flex;gap:10px;align-items:center}
+.yoFilm svg,.yo figcaption a{color:var(--accent)}
+.yoHead,.yo section,.yoStudies,.yoPair{display:grid;grid-template-columns:2fr 3fr;gap:4vw;margin:38px 0}
+.yoHead{align-items:center}
+.yo h2{font-size:clamp(32px,4vw,64px);letter-spacing:-.045em;line-height:1.1;margin:12px 0}
+.yo section{border-top:1px solid var(--hair);padding-top:28px}
+.yo h3{font-size:clamp(21px,2vw,32px);letter-spacing:-.03em;margin:0}
+.yo p{font-size:clamp(17px,1.45vw,22px);line-height:1.45;margin:0;max-width:66ch}
+.yo small,.yo figcaption,.yo .yoNote{font-size:15px;color:var(--muted);line-height:1.45;display:block;margin-top:12px}
+.yo figure{margin:0;min-width:0}
+.yo figure button{cursor:zoom-in}
+.yo figure video{border-radius:10px;aspect-ratio:16/9}
+.yoStudies{grid-template-columns:repeat(3,1fr);gap:18px}
+.yoPair{grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.yoPair section{display:block;margin:0;padding:0;border:none}
+.yoPair h3{margin-bottom:16px}
+@media(max-width:800px){.yoHead,.yo section,.yoStudies,.yoPair{grid-template-columns:1fr;gap:18px;margin:26px 0}.yoFilm span{font-size:13px;padding:8px 12px}.yoPair section{margin:10px 0}.yo small,.yo figcaption,.yo .yoNote{font-size:14px}}
+.yoCompare{margin:36px auto;max-width:1024px}
+.yoSwitch{display:flex;gap:10px}
+.yoSwitch button{border:1px solid var(--hair);border-radius:32px;padding:9px 16px;font-size:15px}
+.yoSwitch [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+
+.yoCompare .compare i,.yoCompare .compare span{pointer-events:none;color:white}
+.yoCompare .compare i{color:black}
+.yoCompare .compare:focus-within{outline-color:var(--accent)}
+.yoFilm video{aspect-ratio:16/9;background:#070809}
+.yoNav{display:grid;grid-template-columns:repeat(8,1fr);margin:24px auto 0;max-width:1060px}
+.yoNav button{position:relative;display:grid;justify-items:center;gap:6px;font-size:14px;color:inherit;isolation:isolate}
+.yoNav button:before{content:'';position:absolute;top:24px;height:1px;background:var(--hair);inset-inline:0;z-index:-1}
+.yoNav button:first-child:before{left:50%}.yoNav button:last-child:before{right:50%}
+.yoNav i{display:grid;place-items:center;width:48px;height:48px;background:var(--bg,#0b0b0d);border:1px solid var(--hair);border-radius:50%}
+.yoNav button[aria-current=step] i,.yoNav button:is(:hover,:focus-visible) i{color:#55dadb;background:#0d2326;border-color:#51cdce}
+.yoNav small{margin:0;font:11px var(--mono)}
+.yoHint{margin:18px auto 0;max-width:1060px;font-size:16px;line-height:1.45;text-align:center;min-height:3em}
+@media(max-width:800px){.yoNav{grid-template-columns:repeat(4,1fr);row-gap:18px}.yoNav button{font-size:clamp(10px,3vw,14px)}.yoNav button:nth-child(4):before{right:50%}.yoNav button:nth-child(5):before{left:50%}.yoHint{font-size:14px;min-height:4.5em}}
+.yo .yoCaption{margin-bottom:16px;font-size:16px;color:var(--muted)}
+.yoSwitch{flex-wrap:wrap;gap:6px}
+.yoSwitch button{font-size:clamp(12px,2.8vw,15px);padding:10px 12px}
+.yoSwitch button[aria-pressed=true]{background:#0d2326;color:#7de3e5;border-color:#4ea7aa}
+.yo .compare img{height:100%}
+.yo .compare input{z-index:4}
+.yo .compare span{color:white}
+.yo .compare i{color:black}
+.yoSides{display:grid;grid-template-columns:1fr 1fr;text-align:center;font-size:clamp(12px,1vw,16px);margin:16px 0 10px}.yoSides span:first-child{color:inherit;opacity:.72}.yo .yoCompare video{display:block;width:100%;height:auto;aspect-ratio:32/9;background:black;border-radius:10px}.yoNav button small{font-variant-numeric:tabular-nums}
+
+.yo .yoGraphic{max-width:880px;margin:auto}
+.yoEdit{padding:clamp(10px,2vw,24px);background:#101518;color:#fff;border-radius:14px}
+.yo .yoEdit video{max-width:720px;margin:auto;border-radius:8px;aspect-ratio:16/9}
+.yoMeter{position:relative;margin:20px 0 12px;background:#19272d;overflow:hidden}
+.yoStrip{display:flex;height:clamp(36px,6vw,78px)}
+.yoStrip div{background:url("./YO-site/edits.jpg") no-repeat;background-size:800% 100%}
+.yoMeter svg{width:100%;height:90px;display:block}
+.yoMeter b,.yoMeter i,.yoMeter input{position:absolute;inset:0 auto 0 0;width:1.5px;background:#ffad6d}
+.yoMeter i{left:var(--cursor);background:white;z-index:1;width:3px}
+.yoMeter input{width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;z-index:2}
+.yoMeter:focus-within{outline:2px solid white}
+.yoLegend{display:flex;flex-wrap:wrap;gap:8px 18px;color:#62d6d5;font-size:14px}
+.yoLegend span+span{color:#ffad6d}
+.yoLegend output{margin-left:auto;color:white;font-variant-numeric:tabular-nums}
+.yoStrip div{position:relative;overflow:hidden;background:none}.yo .yoStrip img{position:absolute;width:800%;max-width:none;top:50%;transform:translateY(-50%);min-height:100%}
+.yoScreen,.yoXray{position:relative}
+.yoTransport,.yoKeys{display:flex;align-items:center;gap:12px}
+.yoTransport .yoMeter{flex:1;background:transparent;margin:12px 0}
+.yoMeter b{top:68%;bottom:4%;width:2px}
+.yoMeter i{width:2px}
+.yoEdit button,.yoKeys button{display:grid;place-items:center;border:1px solid #ffffff54;background:#0d191dce;border-radius:50%;width:44px;height:44px;color:white;cursor:pointer}
+.yoEdit button:hover{color:#62d6d5;border-color:currentColor}
+.yoExpand{position:absolute;right:10px;bottom:10px}
+.yoEdit:fullscreen{display:flex;flex-direction:column;justify-content:center;border-radius:0}
+.yo .yoEdit:fullscreen video{max-width:none;max-height:calc(100dvh - 190px);object-fit:contain;background:black}
+.yoPlans,.yoParts{margin:32px auto;max-width:1060px}
+.yoPlans img,.yoXray,.yo .yoOutro{border-radius:12px;overflow:hidden}
+.yoXray svg{position:absolute;inset:0;width:100%;height:100%;fill:#5bfff900;stroke:transparent}
+.yoXray g{cursor:pointer;transition:filter .25s}
+.yoXray g.on{fill:#58fff944;stroke:#8ffffb;stroke-width:1.3;filter:drop-shadow(0 0 4px #11fff4) drop-shadow(0 0 12px #0afbea)}
+.yoBeam{pointer-events:none;stroke-dasharray:6 7;animation:yoScan 2s linear infinite}
+@keyframes yoScan{to{stroke-dashoffset:-52}}
+@media(prefers-reduced-motion:reduce){.yoBeam{animation:none}}
+.yo .yoDot{position:absolute;transform:translate(-50%,-50%);display:grid;place-items:center;padding:0;width:26px;height:26px;border:0;border-radius:50%;background:transparent;cursor:pointer}
+.yoDot:before{content:"";width:8px;height:8px;border-radius:50%;background:white;box-shadow:0 0 0 4px #55fff85c,0 0 12px #30fff2}
+.yoKeys{margin:20px 0;flex-wrap:wrap;gap:8px}
+.yoKeys button{border-radius:24px;width:auto;padding:0 18px;color:inherit;background:transparent;border-color:var(--hair)}
+.yoKeys button[aria-pressed=true]{color:#72faf3;background:#0a282e;border-color:#4fcfc9}
+.yoParts p{min-height:4.5em}
+.yo .yoOutro{aspect-ratio:16/9;margin:40px auto;background:black}
+@media(max-width:600px){.yoKeys{display:grid;grid-template-columns:1fr 1fr}.yoKeys button{padding:0 5px;font-size:14px}.yoDot:before{width:5px;height:5px}.yoParts p{min-height:7.3em}.yoLegend{font-size:12px;gap:6px}}
+.yo .yoHead h2,.yo>h2{font-size:clamp(28px,3.3vw,46px);letter-spacing:-.032em}
+.yo>h2{font-size:clamp(25px,2.7vw,38px)}
+.yo h3{font-size:clamp(19px,1.8vw,26px)}
+.yoSteps>div{display:flex;gap:18px;align-items:flex-start}
+.yoSteps>div+div{margin-top:24px}
+.yoSteps svg{width:36px;flex:none;stroke:currentColor;stroke-width:1.45;fill:none;stroke-linejoin:round;stroke-linecap:round}
+.yoSteps strong{font-size:18px}
+.yoSteps em{display:inline-block;font:600 12px monospace;background:#102e32;color:#7ef6ef;padding:3px 8px;border-radius:6px;vertical-align:middle}
+.yoSteps p{font-size:clamp(16px,1.24vw,19px);margin-top:7px}
+.yoMeter b{top:0;bottom:0}
+.yoLegend,.yoCuts{display:flex;align-items:center}
+.yoCuts{color:#ffad6d;gap:9px}
+.yoCuts button{color:inherit;font-size:20px;width:38px;height:38px}
+.yoXray .yoShock.on,.yoXray .yoLidar.on{stroke-width:.65;fill:#67fff568;filter:drop-shadow(0 0 2px #13efe7) drop-shadow(0 0 5px #10cdc9)}
+.yoShock .coil{fill:none;stroke-width:1.7;stroke-linecap:round}
+.yoXray .yoShock .on{filter:none}
+.yoXray .yoShock,.yoXray .yoLidar{pointer-events:bounding-box}
+.yoXray .yoShock{pointer-events:visiblePainted}
+@media(max-width:520px){.yoLegend{justify-content:space-between}.yoLegend output{margin:0}.yoLegend>span{width:100%}.yoSteps>div{gap:12px}}
 </style>
 </head>
 <body>
@@ -1207,6 +1317,7 @@ function localise(root){
  for(const b of root.querySelectorAll('[data-lang]'))b.setAttribute('aria-pressed',String(b.dataset.lang===language))
 }
 list.push({"slug":"ember","title":"EMBER No.7","duration":"0:21","cats":["ai"],"status":"Авторский","poster":"./ember.webp","preview":"./ember-hover.mp4","video":"./ember.mp4","role":"Парфюмерная AI-реклама · Концепт","summary":"Янтарный свет, стекло и тени в авторской AI-рекламе парфюма.","task":"EMBER No.7 — вымышленный парфюмерный бренд, созданный для авторского рекламного проекта.","work":"Я разработал визуальную концепцию, создал кадры с помощью AI и собрал их в кинематографичный продуктовый ролик.","result":"Тепло амбры передано через глубокие тени, янтарный свет и крупные планы стеклянного флакона.","en":{"title":"EMBER No.7","role":"Cinematic AI Perfume Ad (Concept)","summary":"A cinematic AI fragrance ad built around amber light, glass and shadow.","task":"EMBER No.7 is a fictional fragrance brand created for a self-initiated advertising concept.","work":"I developed the visual direction, created the AI-generated imagery, and edited it into a cinematic product film.","result":"The film translates the warmth of amber into a visual language of deep shadows, warm light, and close-ups of the glass bottle."}})
+const yoBass=[3,10,11,9,8,6,9,10,9,5,4,60,90,87,90,77,69,43,55,54,48,45,49,53,58,51,50,55,59,58,36,24,18,33,50,46,49,52,54,57,33,48,52,55,52,45,47,52,54,46,39,46,52,55,32,37,47,47,49,42,83,88,86,86,56,52,36,47,52,26,16,11,28,38,34,37,43,48,43,31,41,44,49,44,35,41,45,47,39,88,91,90,86,74,42,42,47,50,24,29,34,37,38,33,38,41,47,38,24,14,12,40,44,26,36,38,42,38,39,46,54,61,44,42,48,53,60,38,42,48,55,64,33,42,48,55,58,71,94,97,99,87,63,62,51,60,46,22,11,16,38,39,37,48,54,59,37,41,49,54,62,31,42,48,55,58,67,89,93,99,89,67,54,43,46,44,38,41,50,49,42,40,45,55,50,40,17,11,20,40,28,43,49,48,58,32,46,52,52,50,28,46,51,54,48,33,43,51,51,42,40,44,52,52,55,89,84,93,92,81,63,48,59,53,27,15,12,24,41,34,44,54,52,50,36,46,48,52,39,37,47,47,55,51,91,89,94,98,81,62,41,52,46,33,41,51,49,45,32,44,55,54,46,15,8,14,32,28,35,44,52,54,37,41,49,50,58,22,41,49,53,62,28,48,42,54,53,30,42,47,56,51,84,92,95,98,80,64,57,46,61,28,21,10,25,39,29,43,49,52,56,29,42,42,45,43,28,42,42,47,45,80,84,89,91,83,59,55,54,63,36,46,52,59,64,44,45,54,61,62,26,14,13,35,45,42,49,61,62,52,34,46,50,58,42,40,50,57,62,34,38,44,50,59,37,45,53,56,59,67,92,88,96,89,66,54,52,55,45,15,12,18,41,35,41,49,58,65,37,42,49,52,61,33,44,50,52,56,69,93,95,99,93,68,48,41,54,50,38,43,49,54,38,40,51,58,61,33,22,10,20,35,32,43,49,58,55,30,43,49,54,47,27,43,51,56,43,33,43,50,54,40,39,47,49,56,46,90,82,93,90,67,61,46,52,52,27,15,10,25,36,34,45,53,56,44,33,44,54,55,32,39,48,56,58,47,91,88,99,97,73,62,41,54,46,32,50,50,59,45,34,44,49,51,47,44,46,52,55,44,44,45,60,57,36,43,50,54,54,30,45,52,49,56,33,46,39,54,45,35,47,49,48,44,40,42,47,49,37,43,47,45,56,31,40,47,46,51,29,36,40,46,44,27,36,41,39,40,30,29,43,47,34,28,35,36,50,27,35,31,38,39,24,33,34,39,40,21,27,30,38,33,24,32,34,41,24,25,27,35,39,22,27,33,32,37,23,23,29,27,35,21,28,26,38,28,20,27,25,36,23,24,24,31,31,24,24,28,32,41,17,29,32,28,38,19,31,55,49,41,17,34,56,41,42,23,49,63,44,34,78,80,86,86,81,61,45,61,56,35,44,53,57,58,35,43,62,58,56,25,13,13,40,34,40,51,56,64,30,49,47,62,60,36,46,56,61,60,34,44,63,54,57,36,51,54,64,46,85,88,92,97,86,63,47,60,54,29,17,11,24,45,34,44,61,57,56,35,52,52,64,42,43,52,57,61,47,86,90,91,100,83,49,52,55,59,35,44,57,52,56,35,52,54,66,42,24,12,18,43,29,50,48,66,62,39,43,55,57,59,36,47,63,57,57,37,53,55,66,44,43,52,58,61,48,85,90,93,100,90,73,65,72,74,34,19,18,41,55,48,63,64,78,48,47,61,70,76,34,50,52,69,61,48,92,87,92,85,66,52,60,59,55,33,53,54,66,39,41,53,65,67,31,21,10,22,39,34,47,59,57,58,32,44,64,59,54,34,54,57,71,41,40,51,60,60,28,46,50,65,60,51,83,92,93,77,68,38,55,59,53,26,11,11,35,30,45,56,66,65,31,48,48,65,56,35,43,61,58,59,58,82,86,86,76,55,41,53,67,39,41,52,66,64,33,49,50,70,60,31,17,9,24,42,33,45,65,59,55,78,86,89,87,74,53,49,60,60,33,47,49,69,57,51,81,86,86,68,66,82,88,85,78,59,44,53,70,40,25,10,17,36,29,44,45,62,52,31,37,49,45,45,24,31,45,40,37,45,48,48,47,38,28,21,26,28,13,15,17,23,21,10,16,19,21,16,9,4,2,6,7,8,11,12,13,6,7];list.push({"slug":"yo","cats":["motion","ai"],"duration":"0:40","poster":"./YO-site/cover.jpg","preview":"./YO-site/hover.mp4","video":"./YO-site/YO-Mobile.mp4","title":"YO Mobile","task":"Как за 40 секунд показать характер электрокроссовера? Я придумал YO Mobile и построил ролик вокруг трёх вопросов. Как машина видит дорогу? Что чувствуют пассажиры на неровностях? Как далеко можно уехать на одной зарядке?","role":"Концепт, арт-дирекшен, AI-видео, моушн-дизайн и монтаж","sub":"Alex BeBright · Личный проект","play":"Смотреть ролик","lines":["Задача","Как за 40 секунд показать характер электрокроссовера? Я придумал YO Mobile и построил ролик вокруг трёх вопросов. Как машина видит дорогу? Что чувствуют пассажиры на неровностях? Как далеко можно уехать на одной зарядке?","Как я работал","01 · Один автомобиль в восьми сценах","Сначала я определил пропорции кузова, форму колёс и световую подпись YO — две вертикальные полосы. С помощью AI собрал ключевой кадр, затем карту из шести ракурсов. Она стала моим ориентиром для генерации видео. Даже когда менялись погода и камера, я сверял с ней оптику, линию крыла и силуэт. Затем задал параметры автомобиля и подобрал сцены, в которых их можно увидеть.","02 · Траектории и превиз","С помощью Claude и ChatGPT я написал превизы на C++. В коде задавал траекторию машины и положение камеры. Для подвески выбрал вид сбоку, чтобы сравнить ход колеса и кузова. Для лосиного теста поставил камеру перед машиной, чтобы читался крен. Слева можно увидеть проверку движения, справа — готовый кадр.","03 · Инфографика в After Effects","Как показать плавность хода в цифрах? В моём сценарии колесо поднимается на 8 см, а кузов — на 0,5 см. В After Effects я привязал к ним две шкалы. Для лосиного теста оставил шкалу неподвижной, а контур связал с кузовом. Так зритель видит угол крена и сам манёвр одновременно.","04 · Авторская музыка","С помощью AI я написал музыку для YO Mobile. В монтаже ориентировался на ритм трека. Удары помогали выбрать момент для смены плана, а между ними я оставлял время, чтобы зритель успел прочитать показания.","05 · Финальная сборка","Я собрал восемь сцен под музыку и подогнал склейки к ритму. Запустите ролик или перемещайтесь по графику, чтобы сопоставить смену планов с акцентами в звуке.","Чертежи YO","Я представил, что передаю концепт команде разработчиков. По каким ориентирам мы будем собирать автомобиль? В четырёх проекциях я зафиксировал габариты и колёсную базу, а на разрезе показал компоновку подвески и батареи. На этой схеме можно выбрать узел и увидеть, какую роль он играет в задумке YO.","YO — авторский концепт. Размеры, характеристики и показания приборов иллюстрируют замысел. Технические листы созданы с помощью AI для презентации проекта."],"caps":["YO под дождём, вид сзади в три четверти.","Лидар проецирует сетку на мокрую дорогу перед YO.","Шесть ракурсов для сверки силуэта, оптики и колёс.","Четыре проекции. Пропорции кузова и колёсная база.","Полосы света показывают, как изгиб крыла переходит в дверь.","Разрез кузова. Батарея на 82 кВт·ч под полом между осями.","Та же батарея в движении. Контур проявляется после волны.","Колесо и кузов. Два перемещения на одной неровности.","Контур поворачивает вместе с YO. Шкала остаётся на месте."],"seo":"YO Mobile · Дизайн электрокроссовера и моушн-графика | Alex BeBright","desc":"Как я создал YO Mobile в одиночку. От карты автомобиля и 3D-превиза до AI-видео, трекинга и анимации технических показателей в After Effects.","en":{"title":"YO Mobile","task":"How do you introduce an electric crossover in 40 seconds? I designed YO Mobile around three questions. How does it read the road? How does the ride feel over bumps? How far can it travel on one charge?","role":"Concept, art direction, AI video, motion design and editing","sub":"A solo project by Alex BeBright","play":"Play film","lines":["Brief","How do you introduce an electric crossover in 40 seconds? I designed YO Mobile around three questions. How does it read the road? How does the ride feel over bumps? How far can it travel on one charge?","My process","01 · One car across eight scenes","I defined the body proportions, wheel design and twin vertical light signature. I used AI to develop a hero frame and a six-view reference sheet. As the weather and camera angles changed, I checked the lights, fender line and silhouette against that sheet during video generation. I then set the specifications and chose a scene for each feature.","02 · Motion paths and previs","With Claude and ChatGPT, I coded the previs in C++. I set the car’s path and camera position for each shot. A side view makes wheel and body travel easy to compare. A head-on view reveals body roll during a double lane change. The motion study plays on the left and the final shot on the right.","03 · Graphics in After Effects","How do you show ride comfort in numbers? In my concept, the wheel rises 8 cm while the body rises just 0.5 cm. I tracked two gauges to those movements in After Effects. For the lane change, I kept the scale fixed and tracked the outline to the body so viewers could read the angle during the manoeuvre.","04 · Original score","I wrote the music for YO Mobile with AI. I used the beat to guide shot changes and left room between accents for viewers to read the gauges.","05 · Final edit","I timed the eight scenes to the score. Play the film or scrub through the graph to compare each cut with the accents in the soundtrack.","YO drawings","I imagined handing the concept to a development team. What would we need to build the car? Four views establish the dimensions and wheelbase. The cutaway shows the suspension and battery layout. Select a component to explore its role in the concept.","YO is a personal design concept. Dimensions, specifications and gauge readings are illustrative. The technical studies are AI-assisted visualisations created for this project."],"caps":["Rear three-quarter view of YO in the rain.","A LiDAR grid follows the wet road ahead of YO.","Six reference views for matching the silhouette, lights and wheels.","Four views of the body proportions and wheelbase.","Reflection lines trace the surface from the front fender into the door.","A cutaway places the 82 kWh battery beneath the cabin, between the axles.","The same battery in motion. Its outline appears as the spray clears.","One bump, two movements. Compare the wheel with the body.","The outline follows YO through the turn. The gauge stays in place."],"seo":"YO Mobile · EV Concept & Motion Design | Alex BeBright","desc":"A solo electric crossover concept by Alex BeBright. Six reference views, 3D previs, AI video and tracked motion graphics in After Effects."}});
 const allRecords=[...list,...parts,...groups,...nikaFilms]
 const russian=allRecords.map(p=>Object.fromEntries(Object.keys(p.en).map(k=>[k,p[k]])))
 const originalDescription=$('meta[name=description]').content
@@ -1241,7 +1352,7 @@ if(location.protocol.startsWith('http'))fetch('./series-views.json',{cache:'no-s
  if(d.date>=stats.date&&Number.isFinite(Date.parse(d.date))&&[d.yt,d.ig].every(n=>Number.isSafeInteger(n)&&n>0)){stats=d;paintViews()}
 }).catch(()=>{})
 
-function applyLocale(){
+function applyLocale(){detail.yoRestore?.();
  const en=language==='en'
  document.documentElement.lang=language
  document.title=en?'Alex BeBright (Alex B Bright) — AI video, motion design and editing':'Alex BeBright (Alex B Bright) — AI-видео, моушн-дизайн и монтаж'
@@ -1335,6 +1446,7 @@ function chips(p){
  if(isSeries(p))tags.push('Озвучка')
  if(p.slug==='product-loop')tags.push('3D')
  if(p.status==='Концепт')tags.push('Концепт')
+ if(p.slug==='yo')tags=language==='en'?['AI + Motion','Concept']:['AI + Моушн','Концепт']
  if(p.slug==='nda')tags=['AI + Motion','NDA']
  else if(!p.video&&!isSeries(p)&&!['amazing','pens'].includes(p.slug))tags.push(posterClass(p)?'Анимированная обложка':'Обложка')
  return '<div class="tags">'+tags.map(x=>'<span>'+x+'</span>').join('')+'</div>'
@@ -1406,7 +1518,7 @@ pointer.addEventListener('change',()=>shiftHero())
 reduced.addEventListener('change',()=>shiftHero())
 const featured=[...list.slice(0,15),...groups]
 const collections={
- motion:['album','nda','podcast','seismic','amazing','transitions','pens'],
+ motion:['yo','album','nda','podcast','seismic','amazing','transitions','pens'],
  edit:['auto-reviews','speedster','cocktails'],
  ai:['ai-character','concert','winter','coffee','delivery','ember']
 }
@@ -1436,7 +1548,7 @@ function draw(animate=false){
 }
 mobile.onchange=()=>draw();matchMedia('(min-width:1101px)').onchange=()=>draw()
 $('#more').onclick=()=>{const previous=limit;limit+=6;draw(true);const p=filtered()[previous];if(p&&$('#more').matches(':focus-visible'))grid.querySelector('[data-key="'+p.slug+'"]').focus({preventScroll:true})}
-const notes={ember:{},
+const notes={yo:{},ember:{},
  racing:{heading:'Раскадровка и стиль',how:'Вместо вида трассы с трибуны выбрал точку зрения водителя. Вся гонка помещается между тахометром и спидометром. Белые деления и красные стрелки выделяются на чёрном фоне.',result:'13-секундная заставка «МосАвтоСлалом». Зритель проходит путь от схемы трассы до награды и видит название соревнования на чистом чёрном фоне.'},
  'auto-reviews':{},
 'ai-character':{how:'Начал с карты персонажа. Зафиксировал профиль, анфас, одежду и взгляд. Для каждой сцены сверял лицо и силуэт с этой картой. У Тамары один голос, а пауза перед репликой каждый раз меняет смысл её сурового взгляда.',material:[['map','Карта персонажа · ракурсы и мимика']],result:'Восемь эпизодов с одной героиней. 1 361 943 просмотр на YouTube и около 614 тысяч в Instagram.'},
@@ -1444,7 +1556,196 @@ concert:{how:'Собрал два опорных плана — сцену ме�
 delivery:{how:'Собрал референсы десерта, выбрал палитру и разложил действие по планам. Камера отъезжает от идеального торта — это всего лишь картинка на телефоне. Настоящий корж подгорел, и герою нужно срочно спасать годовщину.',material:[['story','Раскадровка «Годовщина» · 15 кадров']],result:'Рекламный концепт на 26 секунд. Доставка появляется в развязке, когда зритель уже понимает, зачем она нужна.'}
 }
 let depth=0
-function removeDetail(){detail.querySelectorAll('.na video,.arSet video,.cvSet video').forEach(v=>v.pause());if(selected?.items)scrollMemory.set(selected.slug,detail.scrollTop);if(detail.open)detail.close();release($('#caseBody'));$('#caseBody').replaceChildren();selected=null}
+function yoTimeline(en){
+ const scenes=[
+ [0,'Лидар','LiDAR','Сетка показывает рельеф мокрой дороги перед автомобилем.','A projected grid traces the wet road ahead.','M12 20V10M9 20h6M8 13a5 5 0 1 1 8 0M5 16a9 9 0 1 1 14 0'],
+ [123,'Подвеска','Suspension','Колесо поднимается на 8 см, а кузов — всего на 0,5 см.','The wheel rises 8 cm while the body rises just 0.5 cm.','M7 3h10M12 3v3L6 8l12 3-12 3 12 3-6 2v2M7 21h10'],
+ [243,'Крен','Body roll','В лосином тесте контур следует за кузовом, шкала остаётся на экране.','In the double lane change, the outline follows the car while the gauge stays fixed.','M3 18h18M4 14l2-7 11-2 4 6-17 3ZM7 12v.1M17 10v.1'],
+ [362,'Батарея','Battery','Под полом между осями — батарея на 82 кВт·ч. Запас хода по CLTC — 600 км.','An 82 kWh battery sits between the axles. Concept range is 600 km CLTC.','M2 6h18v12H2zM22 10v4M12 8l-3 5h4l-2 3'],
+ [475,'Салон','Cabin','В салоне видны уровень шума и давление в шинах.','Cabin graphics show noise levels and tyre pressure.','M3 10v4h4l5 4V6l-5 4H3ZM16 9q3 3 0 6M19 6q6 6 0 12'],
+ [595,'Зарядка','Charging','От 10 до 80% за условные 30 минут. В фильме это несколько секунд.','A 30-minute charge from 10 to 80% compressed into seconds.','M8 3v5M16 3v5M5 8h14v3a7 7 0 0 1-14 0ZM12 18v4'],
+ [702,'Разгон','Acceleration','YO уезжает от станции. Скорость растёт, автомобиль уходит в глубину кадра.','YO pulls away from the station as the speed readout climbs.','M3 18a10 10 0 1 1 18 0M12 15l6-7M5 10l2 1M12 5v2M10 16a2 2 0 1 0 4 0 2 2 0 1 0-4 0'],
+ [783,'Финал','Final shot','Финальный план объединяет силуэт YO, характеристики и подпись автора.','The closing shot brings together the silhouette, specifications and signature.','M3 9V4h5M16 4h5v5M21 15v5h-5M8 20H3v-5M6 14h12l-2-4H8Z']]
+ yoEdit(en,scenes)
+ const video=$('.yoFilm video'),nav=$('.yoNav'),hint=$('.yoHint')
+ let active=-1
+ nav.innerHTML=scenes.map(([time,ru,eng,,,path],i)=>`<button type="button" aria-describedby="yoHint"><i><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"><path d="${path}"/></svg></i>${en?eng:ru}<small>0:${String(Math.floor(time/24)).padStart(2,'0')}:${String(time%24).padStart(2,"0")}</small></button>`).join('')
+ const buttons=[...nav.children]
+ const explain=i=>{hint.textContent=scenes[i][en?4:3]}
+ function sync(){
+  const idx=scenes.findLastIndex(s=>s[0]<=Math.floor(video.currentTime*24+0.00001))
+  if(idx===active||idx<0)return
+  active=idx;buttons.forEach((b,i)=>b.setAttribute('aria-current',i===idx?'step':'false'))
+  explain(idx)
+ }
+ buttons.forEach((b,i)=>{
+  b.onpointerenter=b.onfocus=()=>explain(i)
+  b.onpointerleave=b.onblur=()=>explain(active)
+  b.onclick=()=>{video.pause();video.onseeked=()=>{video.onseeked=sync;sync();video.play().catch(()=>{})};video.currentTime=(scenes[i][0]+0.5)/24;sync()}
+ })
+ video.ontimeupdate=video.onseeked=sync;sync()
+ if(video.requestVideoFrameCallback){
+  const tick=()=>{if(video.isConnected){sync();video.requestVideoFrameCallback(tick)}}
+  video.requestVideoFrameCallback(tick)
+ }
+}
+const yoShots=[['roll','Лосиный тест','Double lane change'],['suspension','Подвеска','Suspension'],['charge','Зарядка','Charging']]
+function yoCompare(en){
+ const box=$('.yoCompare'),movie=box.querySelector('video'),tabs=box.querySelectorAll('button')
+ function choose(i){
+  const [id,ru,eng]=yoShots[i]
+  tabs.forEach((b,k)=>b.setAttribute('aria-pressed',String(i===k)))
+  movie.src='./YO-site/pair-'+id+'.mp4'
+  movie.setAttribute('aria-label',(en?eng:ru)+(en?' · Previs and final':' · Превиз и финал'))
+  if(visible)movie.play().catch(()=>{})
+ }
+ tabs.forEach((b,i)=>b.onclick=()=>choose(i))
+ let visible=false
+ choose(0)
+ const observer=new IntersectionObserver(([entry])=>{
+  visible=entry.isIntersecting
+  if(!visible)movie.pause()
+  else if(!matchMedia('(prefers-reduced-motion: reduce)').matches)movie.play().catch(()=>{})
+ },{threshold:0.35})
+ observer.observe(movie)
+ const restore=detail.yoRestore
+ detail.yoRestore=()=>{observer.disconnect();restore()}
+}
+function yoCase(p){
+ const en=language==='en', l=p.lines,c=p.caps,root='./YO-site/'
+ const meta=[['title',p.seo],['meta[name=description]',p.desc],['meta[property="og:title"]',p.seo],['meta[property="og:description"]',p.desc],['meta[property="og:image"]','https://alexbebright.com/YO-site/cover.jpg'],['meta[property="og:url"]','https://alexbebright.com/?case=yo'],['link[rel=canonical]','https://alexbebright.com/?case=yo']]
+ const undo=meta.map(([s,val])=>{const el=$(s),key=s==='title'?'textContent':s.startsWith('link')?'href':'content',old=el[key];el[key]=val;return ()=>el[key]=old})
+ detail.yoRestore=()=>{detail.querySelectorAll(".yo video").forEach(v=>v.pause());undo.forEach(f=>f());delete detail.yoRestore}
+ const fig=(i,name)=>{const file=root+name,full=file+(i===6?'.jpg':'.png')
+ return `<figure><button data-image="${full}" aria-label="${en?'Enlarge':'Увеличить'} · ${c[i]}"><img loading="lazy" src="${file}${i===6?'.jpg':'.webp'}" alt="${c[i]}"></button><figcaption>${c[i]} <a href="${full}" target="_blank" rel="noopener" aria-label="${en?'Original':'Оригинал'} · ${c[i]}">↗</a></figcaption></figure>`}
+
+ const row=i=>`<section><h3>${l[i]}</h3><p>${l[i+1]}</p></section>`
+ $('#caseBody').insertAdjacentHTML('beforeend',`<article class="yo">
+ <div class="yoFilm"><video controls playsinline preload="metadata" poster="${root}poster.jpg" src="${p.video}" aria-label="YO Mobile"></video></div><div class="yoNav" role="group" aria-label="${en?"Film chapters":"Сцены фильма"}"></div><div class="yoHint" id="yoHint"></div>
+ <div class="yoHead"><div>${chips(p)}<h2 id="caseTitle">YO Mobile</h2>${p.sub}</div><div><p>${p.role}</p><small>C++ / AI / After Effects</small></div></div>
+ ${row(0)}<h2>${l[2]}</h2><section class="yoStart"><h3>${en?'01 · Script and car design':'01 · Сценарий и дизайн автомобиля'}</h3>
+<div class="yoSteps">
+<div><svg viewBox="0 0 36 36"><path d="M22 5H6v26h22V18M11 12h7M11 17h4M11 25h4M17 23l1-5L30 6l4 4-12 12-5 1ZM27 9l4 4"/></svg><div><strong>${en?'Script':'Сценарий'}</strong><p>${en?'I mapped eight shots to the features I wanted to show. A speed bump reveals suspension travel, a double lane change shows body roll.':'Я разбил сценарий на восемь сцен. Для каждой характеристики выбрал действие. На неровности виден ход подвески, при резкой смене полосы — крен кузова.'}</p></div></div>
+<div><svg viewBox="0 0 36 36"><path d="M3 24v-6l4-2 6-6h11l6 6 3 2v6h-4m-6 0H13m-6 0H3M8 16h21m-10-6v6M3 30h30"/><circle cx="10" cy="24" r="3"/><circle cx="26" cy="24" r="3"/></svg><div><strong>${en?'Car design':'Дизайн автомобиля'} <em>AI</em></strong><p>${en?'I defined the proportions, wheels and vertical lights, then used AI to create a hero frame and six reference views. I checked each shot against them to keep YO consistent.':'Я задал пропорции кузова, форму колёс и вертикальных фар. С помощью AI собрал ключевой кадр и карту из шести ракурсов. По ней сверял силуэт и детали YO в каждой сцене.'}</p></div></div>
+</div></section>
+${fig(2,'YO-reference-design')}
+${row(5)}
+ <div class="yoCompare">
+<div class="yoSwitch">${yoShots.map(x=>'<button type="button">'+x[en?2:1]+'</button>').join('')}</div>
+<div class="yoSides"><span>${en?"Previs":"Превиз"}</span><span>${en?"Final film":"Финальный ролик"}</span></div><video controls muted playsinline loop preload="auto"></video>
+</div>
+${row(7)}<figure class="yoGraphic"><video controls playsinline muted loop preload="none" poster="${root}suspension.jpg" src="${root}graphics.mp4" aria-label="${l[7]}"></video></figure>
+${row(9)}${row(11)}
+<div class="yoEdit">
+<div class="yoScreen"><video playsinline preload="metadata" poster="${root}poster.jpg" src="${p.video}" aria-label="${l[11]}"></video><button type="button" class="yoExpand" aria-label="${en?'Full screen':'На весь экран'}"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 7V2h5M13 2h5v5M18 13v5h-5M7 18H2v-5"/></svg></button></div>
+<div class="yoTransport"><button type="button" class="yoPlay"></button>
+<div class="yoMeter"><svg viewBox="0 0 967 200" preserveAspectRatio="none" aria-hidden="true"></svg><i></i><input type="range" min="0" max="966" value="0" aria-label="${en?'Film frame':'Кадр ролика'}"></div></div><div class="yoLegend"><span>${en?'Bass':'Низкие частоты'} · 40–120 ${en?'Hz':'Гц'}</span><div class="yoCuts"><button type="button" aria-label="${en?"Previous cut":"Предыдущая склейка"}">←</button>${en?"Cut":"Склейка"}<button type="button" aria-label="${en?"Next cut":"Следующая склейка"}">→</button></div><output></output></div></div>
+${row(13)}
+<div class="yoPlans">${fig(3,'YO-tech-01')}</div>
+<div class="yoParts">
+<div class="yoXray"><img src="${root}YO-tech-03-82.webp" alt="${c[5]}"><svg viewBox="0 0 900 506" aria-hidden="true">
+<g><path d="M298 284V270L307 258H545L556 269V284Z M219 423V405L233 391H617L634 406V423Z"/></g>
+<g class="yoShock"><g transform="translate(204 173) rotate(9)"><path d="M-9 0H9V3H-9ZM-2 3H2V25H-2ZM-4 25H4V31H3V57H5V63H3V92H-3V63H-5V57H-3V31H-4Z"/><path class="coil" d="M-11 5Q0 7 11 5Q14 9 0 10T-11 13Q-2 15 11 13Q14 17 0 18T-11 21Q0 23 11 21Q14 25 0 26T-11 29"/></g>
+<g transform="translate(730 173) rotate(-8)"><path d="M-9 0H9V3H-9ZM-2 3H2V25H-2ZM-4 25H4V31H3V57H5V63H3V92H-3V63H-5V57H-3V31H-4Z"/><path class="coil" d="M-11 5Q0 7 11 5Q14 9 0 10T-11 13Q-2 15 11 13Q14 17 0 18T-11 21Q0 23 11 21Q14 25 0 26T-11 29"/></g></g>
+<g class="yoLidar"><path d="M415 39Q417 35 419 30Q420 28 424 28Q437 27 450 28Q453 28 457 35L454 40Q432 40 418 42Z"/></g>
+<g><path d="M199 383L227 360H644L670 383Z"/></g>
+</svg></div>
+<div class="yoKeys"></div><p aria-live="polite"></p>
+</div>
+<p class="yoNote">${l[15]}</p>
+<video class="yoOutro" muted playsinline loop preload="none" poster="${root}packshot.jpg" src="${root}packshot.mp4" aria-label="${en?'YO Mobile closing shot':'Финальный пакшот YO Mobile'}"></video>
+<a class="simple" href="https://t.me/Meganers" target="_blank" rel="noopener">${en?"Discuss a project":"Обсудить проект"} ${icon('up')}</a></article>`)
+ yoTimeline(en);yoCompare(en);yoParts(en)
+}
+
+function yoEdit(en,scenes){
+ const panel=$('.yoEdit'),film=panel.querySelector('video'),meter=panel.querySelector('.yoMeter'),slider=meter.querySelector('input'),label=panel.querySelector('output')
+ const play=panel.querySelector('.yoPlay'),expand=panel.querySelector('.yoExpand')
+ function state(){
+  play.innerHTML=film.paused?'&#9654;':'&#10074;&#10074;'
+  play.setAttribute('aria-label',film.paused?(en?'Play':'Воспроизвести'):(en?'Pause':'Пауза'))
+ }
+ play.onclick=()=>film.paused?film.play():film.pause()
+ film.addEventListener('play',state);film.addEventListener('pause',state);state()
+ expand.onclick=()=>document.fullscreenElement?document.exitFullscreen():panel.requestFullscreen?panel.requestFullscreen():film.webkitEnterFullscreen?.()
+ const draw=()=>{
+  const bars=Math.min(484,Math.floor(meter.clientWidth/2.7)),step=967/bars
+  let path=''
+  for(let i=0;i<bars;i++){
+   const h=Math.max(2,Math.max(...yoBass.slice(Math.floor(i*step),Math.floor((i+1)*step)))*.87)
+   path+='M'+((i+.5)*step)+' '+(100-h)+'v'+(h*2)
+  }
+  meter.querySelector('svg').innerHTML='<path vector-effect="non-scaling-stroke" stroke-width="1" stroke="#62d6d5" d="'+path+'"/>'
+ }
+ const sizeObserver=new ResizeObserver(draw);sizeObserver.observe(meter);draw()
+ const cleanup=detail.yoRestore
+ detail.yoRestore=()=>{sizeObserver.disconnect();cleanup()}
+ scenes.forEach(([start],i)=>{
+ if(i){const line=document.createElement('b');line.style.left=start/967*100+'%';meter.append(line)}
+ })
+ function show(frame){
+ const f=Math.min(966,Math.max(0,frame))
+ slider.value=f;meter.style.setProperty('--cursor',f/967*100+'%')
+ const scene=scenes.findLast(x=>x[0]<=f)
+ label.textContent=scene[en?2:1]+' · '+[Math.floor(f/24),f%24].map(x=>String(x).padStart(2,'0')).join(':')
+ slider.setAttribute('aria-valuetext',label.textContent)
+ }
+ slider.oninput=()=>{film.pause();show(+slider.value);film.currentTime=(+slider.value+.5)/24}
+ const cuts=scenes.slice(1).map(s=>s[0])
+ panel.querySelectorAll('.yoCuts button').forEach((b,i)=>b.onclick=()=>{
+  const now=Math.floor(film.currentTime*24)
+  const dest=i?(cuts.find(f=>f>now)??cuts[0]):(cuts.findLast(f=>f<now)??cuts.at(-1))
+  slider.value=dest;slider.oninput()
+ })
+ const refresh=()=>show(Math.floor(film.currentTime*24))
+ film.onseeked=film.ontimeupdate=refresh
+ film.onplay=()=>{const tick=()=>{if(film.isConnected&&!film.paused){refresh();requestAnimationFrame(tick)}};tick()}
+ for(const v of [film,$('.yoFilm video')])v.addEventListener('play',()=>{(v===film?$('.yoFilm video'):film).pause()})
+ show(0)
+}
+
+function yoParts(en){
+ const box=$('.yoParts'),view=box.querySelector('.yoXray'),keys=box.querySelector('.yoKeys')
+ const data=en?[
+ ['Battery','82 kWh · The pack sits beneath the floor between the axles. The concept targets 600 km of CLTC range.'],
+ ['Suspension','The springs and dampers absorb wheel movement. In the bump sequence, 8 cm of wheel travel translates into 0.5 cm of body movement.'],
+ ['LiDAR','The roof sensor sends out light pulses and measures their return time to map the road ahead. The grid in the opening shot visualises that surface.'],
+ ['Cooling plate','The plate above the modules carries coolant through channels to draw heat away from the cells.']
+ ]:[
+ ['Батарея','82 кВт·ч · Блок расположен под полом между осями. Для концепта я заложил запас хода 600 км по циклу CLTC.'],
+ ['Подвеска','Пружины и амортизаторы смягчают ход колеса. В сцене с неровностью колесо поднимается на 8 см, а кузов — на 0,5 см.'],
+ ['Лидар','Датчик на крыше посылает световые импульсы и по времени их возвращения определяет расстояние до точек дороги. В первом кадре я показал её рельеф световой сеткой.'],
+ ['Охлаждение','Над модулями расположена пластина с каналами. По ним циркулирует жидкость, которая отводит тепло от ячеек батареи.']
+ ]
+ const groups=[...view.querySelectorAll('svg > g')]
+ function select(i){
+  groups.forEach((g,j)=>g.classList.toggle('on',i===j))
+  Array.from(keys.children).forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+  box.querySelector('p').textContent=data[i][1]
+ }
+ function bind(el,i){el.onpointerenter=el.onfocus=el.onclick=()=>select(i)}
+ data.forEach(([name],i)=>{
+  const b=document.createElement('button');b.type='button';b.textContent=name;bind(b,i);keys.append(b)
+  bind(groups[i],i)
+ })
+ ;[[47,53,0],[47,81,0],[22,39,1],[81,39,1],[48,7,2],[48,73,3]].forEach(([x,y,i])=>{
+  const dot=document.createElement('button');dot.type='button';dot.tabIndex=-1;dot.className='yoDot';dot.setAttribute('aria-label',data[i][0]);dot.style.left=x+'%';dot.style.top=y+'%';bind(dot,i);view.append(dot)
+ })
+ select(0)
+ const end=$('.yoOutro'),motion=matchMedia('(prefers-reduced-motion: reduce)')
+ let visible=false
+ function update(){
+  end.controls=motion.matches
+  if(visible&&!motion.matches)end.play().catch(()=>{})
+  else end.pause()
+ }
+ const obs=new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;update()})
+ motion.addEventListener('change',update);obs.observe(end)
+ const old=detail.yoRestore
+ detail.yoRestore=()=>{motion.removeEventListener('change',update);obs.disconnect();old()}
+}
+
+function removeDetail(){detail.yoRestore?.();detail.querySelectorAll('.na video,.arSet video,.cvSet video').forEach(v=>v.pause());if(selected?.items)scrollMemory.set(selected.slug,detail.scrollTop);if(detail.open)detail.close();release($('#caseBody'));$('#caseBody').replaceChildren();selected=null}
 function caseView(p){
  if(selected===p&&detail.open)return
  removeDetail();selected=p;if(p.items){gallery(p);return}
@@ -1455,7 +1756,8 @@ function caseView(p){
  const material=(n?.material||[]).map(([file,title])=>['./assets/process-'+file+'.webp',title]).concat((p.variants||[]).map(x=>[x.poster,x.title]))
  const references=material.map(([file,title])=>'<button class="material" data-image="'+file+'"><img loading="lazy" src="'+file+'" alt="'+esc(title)+'"><span>'+esc(title)+icon('up')+'</span></button>').join('')
  $('#caseBody').innerHTML='<div class="casebar"><button class="back" data-back>'+icon('back')+' '+(history.state?.collection?'К подборке':'К работам')+'</button><div class="language" role="group" aria-label="Язык сайта"><button type="button" data-lang="ru" lang="ru" aria-label="Русский">RU</button><button type="button" data-lang="en" lang="en" aria-label="English">ENG</button></div><a class="contact" target="_blank" rel="noopener" href="https://t.me/Meganers">Обсудить проект '+icon('up')+'</a></div>'
- if(p.slug==='nda')ndaCase(p)
+ if(p.slug==='yo')yoCase(p)
+ else if(p.slug==='nda')ndaCase(p)
  else if(p.slug==='album')songCase(p)
  else if(p.slug==='podcast')podcastCase(p)
  else if(p.slug==='transitions')transitionCase(p)
